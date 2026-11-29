@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-11-28T14:41:56.645Z",
+  "generatedAt": "2026-11-29T14:42:25.215Z",
   "range": {
-    "from": "2025-11-29",
-    "to": "2026-11-28"
+    "from": "2025-11-30",
+    "to": "2026-11-29"
   },
   "activity": [
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1477,10 +1473,104 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 3
+    },
+    {
+      "date": "2026-11-29",
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "e515cb5ba94c1cf14566158da70977956f3cfa5f",
+      "shortSha": "e515cb5",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Release F-Droid 1.0.332 with native detail navigation fixes",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-29T12:31:37Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e515cb5ba94c1cf14566158da70977956f3cfa5f"
+    },
+    {
+      "sha": "268fa62b1d402064ea3c31a05e4a37436399cd0e",
+      "shortSha": "268fa62",
+      "repo": "Monica-Pass/Monica",
+      "message": "Release Android 1.0.332 with native detail navigation fixes [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-29T12:31:35Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/268fa62b1d402064ea3c31a05e4a37436399cd0e"
+    },
+    {
+      "sha": "7abc6023c0cb96a61fd77ff3160e357c5d75f247",
+      "shortSha": "7abc602",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-11-29T10:35:19Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/7abc6023c0cb96a61fd77ff3160e357c5d75f247"
+    },
+    {
+      "sha": "ddf2fe6df33a1569bc9a92d09519f13a791f1a33",
+      "shortSha": "ddf2fe6",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-11-29T10:35:18Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ddf2fe6df33a1569bc9a92d09519f13a791f1a33"
+    },
+    {
+      "sha": "8ef1cd62e84456b4eef28635d7c386b70307fe84",
+      "shortSha": "8ef1cd6",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Improve F-Droid native vault reliability and autofill performance",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-29T08:43:53Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8ef1cd62e84456b4eef28635d7c386b70307fe84"
+    },
+    {
+      "sha": "d8fbdb303615b2d6b63df28991bd4738901c9893",
+      "shortSha": "d8fbdb3",
+      "repo": "Monica-Pass/Monica",
+      "message": "Improve Android native vault reliability and autofill performance [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-29T08:43:52Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d8fbdb303615b2d6b63df28991bd4738901c9893"
+    },
+    {
+      "sha": "f4097bd3e78e291edf4c104fcc14e3c476d326dc",
+      "shortSha": "f4097bd",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Include codename resource in F-Droid readiness checkout",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-28T19:35:14Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f4097bd3e78e291edf4c104fcc14e3c476d326dc"
+    },
+    {
+      "sha": "4aa49f53c8d25adbec0f291593285bb0b5f7fc47",
+      "shortSha": "4aa49f5",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Improve Android backup, MDBX integration and autofill reliability",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-28T19:33:09Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4aa49f53c8d25adbec0f291593285bb0b5f7fc47"
+    },
+    {
+      "sha": "72b64290607337fb510fcf62fedc92f041c80723",
+      "shortSha": "72b6429",
+      "repo": "Monica-Pass/Monica",
+      "message": "Improve Android backup, MDBX integration and autofill reliability [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-11-28T19:33:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/72b64290607337fb510fcf62fedc92f041c80723"
+    },
     {
       "sha": "e3e694d94fae82bd573d985710fb8cf91c5fb436",
       "shortSha": "e3e694d",
@@ -1612,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/bc0cdfb9110e595bbdfe71605e5162582589f69a"
     },
     {
-      "sha": "c633b2dd139cc50abeb784e4aaca2058c924cc6a",
-      "shortSha": "c633b2d",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-22T09:52:52Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c633b2dd139cc50abeb784e4aaca2058c924cc6a"
-    },
-    {
       "sha": "38e3f28fc7f9300f12cef90b007eb466abc276da",
       "shortSha": "38e3f28",
       "repo": "Monica-Pass/Monica-for-iOS",
@@ -1742,26 +1822,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/181e0e213e692a11fd00d5c7143037a0814a4749"
     },
     {
-      "sha": "4864b6cedd04eebc3513ef65ca12bc731d83fab5",
-      "shortSha": "4864b6c",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix persistent biometric unlock binding and prepare Android 1.0.331",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-21T12:47:56Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4864b6cedd04eebc3513ef65ca12bc731d83fab5"
-    },
-    {
-      "sha": "ec4f67bd70616d353604fe5bea62eaf3f005b5f4",
-      "shortSha": "ec4f67b",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix persistent biometric unlock binding and prepare Android 1.0.331",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-21T12:47:55Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ec4f67bd70616d353604fe5bea62eaf3f005b5f4"
-    },
-    {
       "sha": "48820d23c6d358c484a027bf3410336df1aaa578",
       "shortSha": "48820d2",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1770,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-11-21T09:55:39Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/48820d23c6d358c484a027bf3410336df1aaa578"
-    },
-    {
-      "sha": "92c734c728c01d21665d295daed1a275c1b27e67",
-      "shortSha": "92c734c",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-21T09:55:37Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/92c734c728c01d21665d295daed1a275c1b27e67"
     },
     {
       "sha": "55b6fcad97762d7298aff119c10fa8dbc7ffcf66",
@@ -1812,36 +1862,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/3b79eae241895d549e6085d5108e85b171f47480"
     },
     {
-      "sha": "ed0b5e0d2644a95697711c2aa415dd84d3920be9",
-      "shortSha": "ed0b5e0",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "docs: keep Nadeko joke without editorial prefix [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-20T14:59:04Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ed0b5e0d2644a95697711c2aa415dd84d3920be9"
-    },
-    {
-      "sha": "2a88a2a6f53f7220d07d71347eb90e1ac68c3d6f",
-      "shortSha": "2a88a2a",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: keep Nadeko joke without editorial prefix [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-20T14:58:23Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2a88a2a6f53f7220d07d71347eb90e1ac68c3d6f"
-    },
-    {
-      "sha": "dcd9fec6e84e296694354048375cec697f5686ca",
-      "shortSha": "dcd9fec",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix immediate auto-lock login and prepare emergency release 1.0.330",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-20T14:45:51Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/dcd9fec6e84e296694354048375cec697f5686ca"
-    },
-    {
       "sha": "e75948c3be5e747c6c93ba1fc8c73a07b05cabf0",
       "shortSha": "e75948c",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1870,16 +1890,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-20T10:54:09Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/dcea96f62d38b4a92306e34926e1c65fca8ae72f"
-    },
-    {
-      "sha": "2ba47be39a4c01b9f5aa8991e56bd9db29616b4e",
-      "shortSha": "2ba47be",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "docs(android): publish 1.0.329 release notes",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-20T05:46:00Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2ba47be39a4c01b9f5aa8991e56bd9db29616b4e"
     },
     {
       "sha": "b8a0078bc95e3687f86f0ed238f2a8e30395b5a1",
@@ -2120,16 +2130,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/189438881?v=4",
       "date": "2026-11-01T12:57:37Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/6fbd92b3fcbb27ce818ef51cc2495fbaedb9201d"
-    },
-    {
-      "sha": "338eb60a78e31a81cacaa064fd0c64036e8392ef",
-      "shortSha": "338eb60",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-01T09:21:17Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/338eb60a78e31a81cacaa064fd0c64036e8392ef"
     },
     {
       "sha": "e9dcf62403fbcf255d57b45bc2a03514ddbc9966",
