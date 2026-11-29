@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:29:23.756Z",
+  "updatedAt": "2026-11-29T15:56:33.709Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "size": 40075338,
-              "downloadCount": 3,
+              "downloadCount": 20,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.332/Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "contentType": "application/octet-stream"
             },
@@ -431,28 +431,28 @@
             {
               "name": "monica-extension-1.0.106.zip",
               "size": 14298226,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.106/monica-extension-1.0.106.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-extension-1.0.106.zip.sha256",
               "size": 95,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.106/monica-extension-1.0.106.zip.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6.zip",
               "size": 3923366,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.106/monica-mdbx2-host-windows-x64-0.1.6.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6.zip.sha256",
               "size": 106,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.106/monica-mdbx2-host-windows-x64-0.1.6.zip.sha256",
               "contentType": "application/octet-stream"
             }
@@ -583,28 +583,28 @@
             {
               "name": "monica-extension-1.0.105-preview-55b6fcad9776-44878107635-1.zip",
               "size": 10413994,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.105-preview-55b6fcad9776-44878107635-1.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-extension-1.0.105-preview-55b6fcad9776-44878107635-1.zip.sha256",
               "size": 130,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.105-preview-55b6fcad9776-44878107635-1.zip.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6-preview-55b6fcad9776-44878107635-1.zip",
               "size": 3767221,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.6-preview-55b6fcad9776-44878107635-1.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6-preview-55b6fcad9776-44878107635-1.zip.sha256",
               "size": 141,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.6-preview-55b6fcad9776-44878107635-1.zip.sha256",
               "contentType": "application/octet-stream"
             }
