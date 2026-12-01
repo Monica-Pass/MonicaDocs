@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-01T02:15:35.125Z",
+  "generatedAt": "2026-12-01T02:22:08.543Z",
   "range": {
     "from": "2025-12-02",
     "to": "2026-12-01"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-01",
-      "count": 11
+      "count": 12
     }
   ],
   "latest": [
+    {
+      "sha": "ac55e9e11f16f90226d280d7c03ded83747bef7b",
+      "shortSha": "ac55e9e",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: localize the sponsorship buttons in each README",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T02:21:39Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ac55e9e11f16f90226d280d7c03ded83747bef7b"
+    },
     {
       "sha": "2cfdda2c737f55196b0e54703f29e85588bf34b2",
       "shortSha": "2cfdda2",
@@ -1660,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-30T17:14:48Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6e5f4ffa3b1bcbe094e43de6a7098ac562ef9ff6"
-    },
-    {
-      "sha": "7b45394ecc8960ee53757d6af27f49404f5f33af",
-      "shortSha": "7b45394",
-      "repo": "Monica-Pass/Monica",
-      "message": "Separate OLED list cards from the pure black canvas [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:14:33Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7b45394ecc8960ee53757d6af27f49404f5f33af"
     },
     {
       "sha": "a1983a246bebe968ec8717a6f082e7f055373cc2",
