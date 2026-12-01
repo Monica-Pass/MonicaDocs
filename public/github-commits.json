@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-01T02:22:08.543Z",
+  "generatedAt": "2026-12-01T02:24:49.403Z",
   "range": {
     "from": "2025-12-02",
     "to": "2026-12-01"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-01",
-      "count": 12
+      "count": 13
     }
   ],
   "latest": [
+    {
+      "sha": "095c9ad25cf40daa100cbfb6c2f15c09f1da6749",
+      "shortSha": "095c9ad",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: load a smaller WebP preview for donation QR codes",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T02:24:21Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/095c9ad25cf40daa100cbfb6c2f15c09f1da6749"
+    },
     {
       "sha": "ac55e9e11f16f90226d280d7c03ded83747bef7b",
       "shortSha": "ac55e9e",
@@ -1650,16 +1660,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-30T17:30:17Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/55ea41b5a8dbcac803da26ce7874c216a4af48c5"
-    },
-    {
-      "sha": "c2058b5d66f3aaa720f146df4bbac0d14f1a560b",
-      "shortSha": "c2058b5",
-      "repo": "Monica-Pass/Monica",
-      "message": "Restore the live backdrop blur behind version and update dialogs [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:30:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c2058b5d66f3aaa720f146df4bbac0d14f1a560b"
     },
     {
       "sha": "6e5f4ffa3b1bcbe094e43de6a7098ac562ef9ff6",
