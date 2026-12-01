@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-01T02:26:55.018Z",
+  "generatedAt": "2026-12-01T02:29:38.403Z",
   "range": {
     "from": "2025-12-02",
     "to": "2026-12-01"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-01",
-      "count": 14
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "abd7d1001befac8652ca7d21a4075b85c6899995",
+      "shortSha": "abd7d10",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: add Material 3 badges to community and support links",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T02:29:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/abd7d1001befac8652ca7d21a4075b85c6899995"
+    },
     {
       "sha": "1cc6efc5bb60cacaad187b2c6221bcbd0a8cdcca",
       "shortSha": "1cc6efc",
@@ -1630,16 +1640,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-30T23:39:05Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e7f72d2de72d08cde78e186cf9b5ad963ab22351"
-    },
-    {
-      "sha": "bc6398160179785f219fc20932b3729f12e8930e",
-      "shortSha": "bc63981",
-      "repo": "Monica-Pass/Monica",
-      "message": "Show passkey sign-in progress and keep signing off the UI thread [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T23:38:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/bc6398160179785f219fc20932b3729f12e8930e"
     },
     {
       "sha": "9ad155487eb8c73d893f1a97cb52b099e2a469a1",
