@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-01T02:24:49.403Z",
+  "generatedAt": "2026-12-01T02:26:55.018Z",
   "range": {
     "from": "2025-12-02",
     "to": "2026-12-01"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-01",
-      "count": 13
+      "count": 14
     }
   ],
   "latest": [
+    {
+      "sha": "1cc6efc5bb60cacaad187b2c6221bcbd0a8cdcca",
+      "shortSha": "1cc6efc",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: show eight contributors per README row",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T02:26:24Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/1cc6efc5bb60cacaad187b2c6221bcbd0a8cdcca"
+    },
     {
       "sha": "095c9ad25cf40daa100cbfb6c2f15c09f1da6749",
       "shortSha": "095c9ad",
@@ -1640,16 +1650,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-30T17:57:33Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ad155487eb8c73d893f1a97cb52b099e2a469a1"
-    },
-    {
-      "sha": "e696db9b3e066b70970e72e78d9892fea0daf989",
-      "shortSha": "e696db9",
-      "repo": "Monica-Pass/Monica",
-      "message": "Animate palette, appearance and page changes without remounting the vault [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:57:23Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e696db9b3e066b70970e72e78d9892fea0daf989"
     },
     {
       "sha": "55ea41b5a8dbcac803da26ce7874c216a4af48c5",
