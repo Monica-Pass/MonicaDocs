@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-01T02:29:38.403Z",
+  "generatedAt": "2026-12-02T00:38:42.579Z",
   "range": {
-    "from": "2025-12-02",
-    "to": "2026-12-01"
+    "from": "2025-12-03",
+    "to": "2026-12-02"
   },
   "activity": [
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
     {
       "date": "2025-12-03",
       "count": 0
@@ -1477,209 +1473,223 @@
     },
     {
       "date": "2026-12-01",
-      "count": 15
+      "count": 44
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
     }
   ],
   "latest": [
     {
-      "sha": "abd7d1001befac8652ca7d21a4075b85c6899995",
-      "shortSha": "abd7d10",
+      "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
+      "shortSha": "807114f",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-01T19:28:47Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/807114f96774f3ffec67db2b9ccfb9cdff5f5fd3"
+    },
+    {
+      "sha": "6d342d68c9e66eb7df9fcb5b83e4cfea6aaaa74d",
+      "shortSha": "6d342d6",
       "repo": "Monica-Pass/Monica",
-      "message": "docs: add Material 3 badges to community and support links",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:29:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/abd7d1001befac8652ca7d21a4075b85c6899995"
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-01T19:28:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6d342d68c9e66eb7df9fcb5b83e4cfea6aaaa74d"
     },
     {
-      "sha": "1cc6efc5bb60cacaad187b2c6221bcbd0a8cdcca",
-      "shortSha": "1cc6efc",
+      "sha": "b61a796d743dc8a5f4c9f8830be3715a95ee6dbe",
+      "shortSha": "b61a796",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Offer browser login filling from an optional notification",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T18:43:43Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b61a796d743dc8a5f4c9f8830be3715a95ee6dbe"
+    },
+    {
+      "sha": "ecc1198ce9959b6b2edb18785d0cc55c86728a9f",
+      "shortSha": "ecc1198",
       "repo": "Monica-Pass/Monica",
-      "message": "docs: show eight contributors per README row",
+      "message": "Offer browser login filling from an optional notification [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:26:24Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/1cc6efc5bb60cacaad187b2c6221bcbd0a8cdcca"
+      "date": "2026-12-01T18:43:42Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ecc1198ce9959b6b2edb18785d0cc55c86728a9f"
     },
     {
-      "sha": "095c9ad25cf40daa100cbfb6c2f15c09f1da6749",
-      "shortSha": "095c9ad",
+      "sha": "afe09b81023b21bdc95e58afa6e248328ec6d45e",
+      "shortSha": "afe09b8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Group keyboard vault lists and adapt code rows to large text",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T17:30:30Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/afe09b81023b21bdc95e58afa6e248328ec6d45e"
+    },
+    {
+      "sha": "4c0ada1cee84968eee2f0c727328792f4af8a749",
+      "shortSha": "4c0ada1",
       "repo": "Monica-Pass/Monica",
-      "message": "docs: load a smaller WebP preview for donation QR codes",
+      "message": "Group keyboard vault lists and adapt code rows to large text [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:24:21Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/095c9ad25cf40daa100cbfb6c2f15c09f1da6749"
+      "date": "2026-12-01T17:30:20Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/4c0ada1cee84968eee2f0c727328792f4af8a749"
     },
     {
-      "sha": "ac55e9e11f16f90226d280d7c03ded83747bef7b",
-      "shortSha": "ac55e9e",
+      "sha": "e04b84b6e62ca69d07563766bf51014934155c62",
+      "shortSha": "e04b84b",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Refine keyboard keycaps and add upward number flicks",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T15:35:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e04b84b6e62ca69d07563766bf51014934155c62"
+    },
+    {
+      "sha": "0d2bcad5be61cbadc76b93d69f706441fc56289c",
+      "shortSha": "0d2bcad",
       "repo": "Monica-Pass/Monica",
-      "message": "docs: localize the sponsorship buttons in each README",
+      "message": "Refine keyboard keycaps and add upward number flicks [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:21:39Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ac55e9e11f16f90226d280d7c03ded83747bef7b"
+      "date": "2026-12-01T15:35:20Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/0d2bcad5be61cbadc76b93d69f706441fc56289c"
     },
     {
-      "sha": "2cfdda2c737f55196b0e54703f29e85588bf34b2",
-      "shortSha": "2cfdda2",
+      "sha": "65f827fd7c3fbf3fdd38a27b3bcc3fbd55b120af",
+      "shortSha": "65f827f",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Add temporary recent clipboard suggestion inside keyboard toolbar",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T13:38:19Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/65f827fd7c3fbf3fdd38a27b3bcc3fbd55b120af"
+    },
+    {
+      "sha": "e79058ac4e04adb6be542beb821e97465ab0b9d4",
+      "shortSha": "e79058a",
       "repo": "Monica-Pass/Monica",
-      "message": "docs: adopt Material 3 README badges",
+      "message": "Add temporary recent clipboard suggestion inside keyboard toolbar [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:15:05Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2cfdda2c737f55196b0e54703f29e85588bf34b2"
+      "date": "2026-12-01T13:38:08Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/e79058ac4e04adb6be542beb821e97465ab0b9d4"
     },
     {
-      "sha": "c1f65f480bada89523609c6dc565e2612e8fc56d",
-      "shortSha": "c1f65f4",
+      "sha": "6112f9c7015a249f3686f7fa5473cf3c03593bda",
+      "shortSha": "6112f9c",
       "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep password cards aligned when entering selection",
+      "message": "Add offline open-source license page and expressive version badge",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:05:30Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c1f65f480bada89523609c6dc565e2612e8fc56d"
+      "date": "2026-12-01T12:02:12Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6112f9c7015a249f3686f7fa5473cf3c03593bda"
     },
     {
-      "sha": "dbe7d6d20223023d4df0bf70c9a934cb05628380",
-      "shortSha": "dbe7d6d",
+      "sha": "803cb9d59ef8422650ba8a729393b850c66cade4",
+      "shortSha": "803cb9d",
       "repo": "Monica-Pass/Monica",
-      "message": "Keep password cards aligned when entering selection [skip ci]",
+      "message": "Add offline open-source license page and expressive version badge [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T02:05:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/dbe7d6d20223023d4df0bf70c9a934cb05628380"
+      "date": "2026-12-01T12:01:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/803cb9d59ef8422650ba8a729393b850c66cade4"
     },
     {
-      "sha": "296b10b2d340cf2e49b527767fc5fb39ffa4af0b",
-      "shortSha": "296b10b",
+      "sha": "9dcf70daef21c1c63545e3d3c6d2e2dc7c63c53a",
+      "shortSha": "9dcf70d",
       "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep OLED password stacks and vault cards near black",
+      "message": "Keep full wallet stack covers and persist mixed card ordering",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T01:35:14Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/296b10b2d340cf2e49b527767fc5fb39ffa4af0b"
+      "date": "2026-12-01T10:44:58Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9dcf70daef21c1c63545e3d3c6d2e2dc7c63c53a"
     },
     {
-      "sha": "ed64afa2e418bfe2350dd2dbc9214716dc8e04b7",
-      "shortSha": "ed64afa",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Add an animated native Material palette picker and per-scheme controls",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T01:35:13Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ed64afa2e418bfe2350dd2dbc9214716dc8e04b7"
-    },
-    {
-      "sha": "08021b19b0c25a166de5f12601f0c2dc83b143fe",
-      "shortSha": "08021b1",
+      "sha": "76cdf95b361aea4e06d736d9860c7f30493eb872",
+      "shortSha": "76cdf95",
       "repo": "Monica-Pass/Monica",
-      "message": "Keep OLED password stacks and vault cards near black [skip ci]",
+      "message": "Keep full wallet stack covers and persist mixed card ordering [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T01:35:00Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/08021b19b0c25a166de5f12601f0c2dc83b143fe"
+      "date": "2026-12-01T10:44:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/76cdf95b361aea4e06d736d9860c7f30493eb872"
     },
     {
-      "sha": "7ff2b6313d0a7eff6a8303595fedc2a38e01a1a3",
-      "shortSha": "7ff2b63",
+      "sha": "51bce0e3610acfc4caceff49e0e672bc7db65ea0",
+      "shortSha": "51bce0e",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign wallet stack management with drag ordering and blur",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-01T08:51:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/51bce0e3610acfc4caceff49e0e672bc7db65ea0"
+    },
+    {
+      "sha": "d9373cc47ead8183d7f638413d1d60a00c9d6542",
+      "shortSha": "d9373cc",
       "repo": "Monica-Pass/Monica",
-      "message": "Add an animated native Material palette picker and per-scheme controls [skip ci]",
+      "message": "Redesign wallet stack management with drag ordering and blur [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T01:34:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7ff2b6313d0a7eff6a8303595fedc2a38e01a1a3"
+      "date": "2026-12-01T08:51:16Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d9373cc47ead8183d7f638413d1d60a00c9d6542"
     },
     {
-      "sha": "eed79bbd50f380975d771475e72521986bd56be6",
-      "shortSha": "eed79bb",
+      "sha": "31e460c37cd2b191282295cb1dbd0371b4921453",
+      "shortSha": "31e460c",
       "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Give each Monet palette its own day and night surfaces",
+      "message": "Redesign password quick access and harden usage counts",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T00:35:43Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/eed79bbd50f380975d771475e72521986bd56be6"
+      "date": "2026-12-01T08:01:11Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/31e460c37cd2b191282295cb1dbd0371b4921453"
     },
     {
-      "sha": "3910ccab0cb01cf3b2b809c530fda41f01014a82",
-      "shortSha": "3910cca",
+      "sha": "8ab0bb9776ae7079bfd7f79651763f9be0b058fa",
+      "shortSha": "8ab0bb9",
       "repo": "Monica-Pass/Monica",
-      "message": "Give each Monet palette its own day and night surfaces [skip ci]",
+      "message": "Redesign password quick access and harden usage counts [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T00:34:31Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3910ccab0cb01cf3b2b809c530fda41f01014a82"
+      "date": "2026-12-01T08:01:00Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8ab0bb9776ae7079bfd7f79651763f9be0b058fa"
     },
     {
-      "sha": "4df4d9737d12e9e38ebad47ac886aeb554bb5ca7",
-      "shortSha": "4df4d97",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Refresh the passkey sign-in screen with Material expressive status",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T00:04:49Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4df4d9737d12e9e38ebad47ac886aeb554bb5ca7"
-    },
-    {
-      "sha": "e5615166d345bfea1d489e0e83e22ead3ed4826c",
-      "shortSha": "e561516",
+      "sha": "7533ad12a65fcbeab66a07f3a3660e478ab25a63",
+      "shortSha": "7533ad1",
       "repo": "Monica-Pass/Monica",
-      "message": "Refresh the passkey sign-in screen with Material expressive status [skip ci]",
+      "message": "docs: restore dynamic Stars and Issues badge sources [skip ci]",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-01T00:04:36Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e5615166d345bfea1d489e0e83e22ead3ed4826c"
+      "date": "2026-12-01T06:22:38Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7533ad12a65fcbeab66a07f3a3660e478ab25a63"
     },
     {
-      "sha": "e7f72d2de72d08cde78e186cf9b5ad963ab22351",
-      "shortSha": "e7f72d2",
+      "sha": "82487dec84c833b3a0a850c9f8e2d62d6cdeb0a1",
+      "shortSha": "82487de",
       "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Show passkey sign-in progress and keep signing off the UI thread",
+      "message": "Redesign color picker with live HSV canvas and hex tools",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T23:39:05Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e7f72d2de72d08cde78e186cf9b5ad963ab22351"
+      "date": "2026-12-01T04:41:04Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/82487dec84c833b3a0a850c9f8e2d62d6cdeb0a1"
     },
     {
-      "sha": "9ad155487eb8c73d893f1a97cb52b099e2a469a1",
-      "shortSha": "9ad1554",
+      "sha": "2db24d39f71e66dc684a67e72c49973e4677f42c",
+      "shortSha": "2db24d3",
       "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Animate palette, appearance and page changes without remounting the vault",
+      "message": "Preview palette adjustments live across editors",
       "authorName": "JoyinJoester",
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:57:33Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ad155487eb8c73d893f1a97cb52b099e2a469a1"
-    },
-    {
-      "sha": "55ea41b5a8dbcac803da26ce7874c216a4af48c5",
-      "shortSha": "55ea41b",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Restore the live backdrop blur behind version and update dialogs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:30:17Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/55ea41b5a8dbcac803da26ce7874c216a4af48c5"
-    },
-    {
-      "sha": "6e5f4ffa3b1bcbe094e43de6a7098ac562ef9ff6",
-      "shortSha": "6e5f4ff",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Separate OLED list cards from the pure black canvas",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:14:48Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6e5f4ffa3b1bcbe094e43de6a7098ac562ef9ff6"
-    },
-    {
-      "sha": "a1983a246bebe968ec8717a6f082e7f055373cc2",
-      "shortSha": "a1983a2",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Preserve compatible CXF passkey data and explain skipped fields",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-30T17:01:02Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a1983a246bebe968ec8717a6f082e7f055373cc2"
+      "date": "2026-12-01T04:03:23Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2db24d39f71e66dc684a67e72c49973e4677f42c"
     },
     {
       "sha": "c355f67409826e9df790a0ba00d56dc67b861b3e",
@@ -2140,16 +2150,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/50775621?v=4",
       "date": "2026-11-04T18:55:01Z",
       "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/d56c0173a0701ccaafe4eada24284f408cd86d15"
-    },
-    {
-      "sha": "297e4ef7fa6e62637593fbf4245afd59a25bfbc9",
-      "shortSha": "297e4ef",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "feat(theme): soften palette, smooth appearance switch, add genshin easter egg",
-      "authorName": "Mrmiaomrzh",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/189438881?v=4",
-      "date": "2026-11-01T14:41:57Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/297e4ef7fa6e62637593fbf4245afd59a25bfbc9"
     },
     {
       "sha": "ab8de17b3f57aef0ff3967af60510d0a91e65b25",
