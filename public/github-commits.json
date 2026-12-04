@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-04T08:30:51.754Z",
+  "generatedAt": "2026-12-04T10:13:08.192Z",
   "range": {
     "from": "2025-12-05",
     "to": "2026-12-04"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-04",
-      "count": 12
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "38db6c505fd60470c4dccfbf39841f75b9054048",
+      "shortSha": "38db6c5",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Redesign toolbar popup with Material 3 Expressive",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:12:26Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38db6c505fd60470c4dccfbf39841f75b9054048"
+    },
+    {
+      "sha": "a37b819fe9d17d75983569cb3c8509479464c617",
+      "shortSha": "a37b819",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign note editing with Material 3 Expressive",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T09:06:07Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a37b819fe9d17d75983569cb3c8509479464c617"
+    },
+    {
+      "sha": "9fc2052143c9f709ff97e6c7a9180620f0242c96",
+      "shortSha": "9fc2052",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign note editing with Material 3 Expressive [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T09:05:35Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9fc2052143c9f709ff97e6c7a9180620f0242c96"
+    },
     {
       "sha": "fdf857c139bf727bb492984c56a43fd832ab6016",
       "shortSha": "fdf857c",
@@ -1712,16 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c61cdda9c67b9bc9432d63a17d18235df9ffbb9e"
     },
     {
-      "sha": "b46b5e8804cc8fea397ec89ad807247aa18eb718",
-      "shortSha": "b46b5e8",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: reuse representative Claude UI designs [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T10:34:08Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b46b5e8804cc8fea397ec89ad807247aa18eb718"
-    },
-    {
       "sha": "4f8e141f92e1b33a9c41748abdc7112f1885d4e4",
       "shortSha": "4f8e141",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1740,16 +1760,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T10:13:13Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c7c85d880d1fdad1afbda107317700e96ec4ebe2"
-    },
-    {
-      "sha": "0ac8cd5d7c2db16da8911439a158e1149775fc0d",
-      "shortSha": "0ac8cd5",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Refine generator controls and compact M3E action menus",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T10:00:24Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/0ac8cd5d7c2db16da8911439a158e1149775fc0d"
     },
     {
       "sha": "aaa366642d70e29ba0c81073b249bfd4ca097d19",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-29T19:11:26Z",
       "url": "https://github.com/Monica-Pass/Monica-cli/commit/e925d95a871a349e814fc02ec2d28914514b27f3"
-    },
-    {
-      "sha": "5455c485be85eaadf2af2de4762c19a485d48c60",
-      "shortSha": "5455c48",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "docs: distinguish browser and Windows Host ZIP advisory scope [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-29T15:34:03Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/5455c485be85eaadf2af2de4762c19a485d48c60"
     },
     {
       "sha": "7abc6023c0cb96a61fd77ff3160e357c5d75f247",
