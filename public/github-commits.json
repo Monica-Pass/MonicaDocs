@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-04T05:27:09.932Z",
+  "generatedAt": "2026-12-04T08:30:51.754Z",
   "range": {
     "from": "2025-12-05",
     "to": "2026-12-04"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-04",
-      "count": 9
+      "count": 12
     }
   ],
   "latest": [
+    {
+      "sha": "fdf857c139bf727bb492984c56a43fd832ab6016",
+      "shortSha": "fdf857c",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Refine M3E creation flows and audit extension pages",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T08:30:24Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdf857c139bf727bb492984c56a43fd832ab6016"
+    },
+    {
+      "sha": "54398ba6c17b7525f35d6357622480c2bdcd293e",
+      "shortSha": "54398ba",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reduce vault entry UI stalls and compose overview rows lazily",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T07:59:32Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/54398ba6c17b7525f35d6357622480c2bdcd293e"
+    },
+    {
+      "sha": "b100b14f74aba78c9b3ef08f661cdf55db02b579",
+      "shortSha": "b100b14",
+      "repo": "Monica-Pass/Monica",
+      "message": "Reduce vault entry UI stalls and compose overview rows lazily [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T07:59:24Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b100b14f74aba78c9b3ef08f661cdf55db02b579"
+    },
     {
       "sha": "2dbc1c78bb000311d0013ac7cf84bace85427332",
       "shortSha": "2dbc1c7",
@@ -1702,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4f8e141f92e1b33a9c41748abdc7112f1885d4e4"
     },
     {
-      "sha": "dd50528bc94223615991f8aa623af8cb8250093f",
-      "shortSha": "dd50528",
-      "repo": "Monica-Pass/Monica",
-      "message": "fix(android): restore password list empty and search states [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T10:31:40Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/dd50528bc94223615991f8aa623af8cb8250093f"
-    },
-    {
       "sha": "c7c85d880d1fdad1afbda107317700e96ec4ebe2",
       "shortSha": "c7c85d8",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1750,16 +1770,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T08:51:56Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/525d14a9ece4c7c2899e2afdf0d144e823b12b54"
-    },
-    {
-      "sha": "63a6eb18b6944acd3c3905ea33f7dd89a8775db9",
-      "shortSha": "63a6eb1",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign generator history cards and retain generated results",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T07:59:10Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/63a6eb18b6944acd3c3905ea33f7dd89a8775db9"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-29T15:34:03Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/5455c485be85eaadf2af2de4762c19a485d48c60"
-    },
-    {
-      "sha": "8010c8b2f45e909b43998aebb17264cabe939d70",
-      "shortSha": "8010c8b",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "docs: record 1.0.106 upgrade and Android passkey release verification [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-29T15:32:03Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8010c8b2f45e909b43998aebb17264cabe939d70"
     },
     {
       "sha": "7abc6023c0cb96a61fd77ff3160e357c5d75f247",
