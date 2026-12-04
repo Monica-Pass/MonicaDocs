@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-04T10:13:08.192Z",
+  "generatedAt": "2026-12-04T11:51:46.198Z",
   "range": {
     "from": "2025-12-05",
     "to": "2026-12-04"
@@ -1477,10 +1477,90 @@
     },
     {
       "date": "2026-12-04",
-      "count": 15
+      "count": 23
     }
   ],
   "latest": [
+    {
+      "sha": "c0b95a35c8628c2ee39194f4c87c3d9f9204bdac",
+      "shortSha": "c0b95a3",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "refactor(ui): simplify creation editors and database selection",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T11:51:06Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c0b95a35c8628c2ee39194f4c87c3d9f9204bdac"
+    },
+    {
+      "sha": "57da39395e1b478415e58f3db225c5e0a098e291",
+      "shortSha": "57da393",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Animate password stack headers and turning disclosure buttons continuously",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T11:45:38Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57da39395e1b478415e58f3db225c5e0a098e291"
+    },
+    {
+      "sha": "87abeeeb8be063f8c63eaf815ab50054b9bf2629",
+      "shortSha": "87abeee",
+      "repo": "Monica-Pass/Monica",
+      "message": "Animate password stack headers and turning disclosure buttons continuously [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T11:45:30Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/87abeeeb8be063f8c63eaf815ab50054b9bf2629"
+    },
+    {
+      "sha": "5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb",
+      "shortSha": "5a887ae",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix password stack animations using the main-screen expansion setting",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:56:11Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb"
+    },
+    {
+      "sha": "81cb5af94b6893cfc15eaf6f0657f411dadf92b2",
+      "shortSha": "81cb5af",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix password stack animations using the main-screen expansion setting [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:56:04Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/81cb5af94b6893cfc15eaf6f0657f411dadf92b2"
+    },
+    {
+      "sha": "721147c44de7e855c4f3158b4009d38e99933b06",
+      "shortSha": "721147c",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "docs: point F-Droid release guidance to current branch metadata",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:30:21Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/721147c44de7e855c4f3158b4009d38e99933b06"
+    },
+    {
+      "sha": "e49f775540212f7edb8877030f2a2a79450921f4",
+      "shortSha": "e49f775",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Smooth password stack expansion and collapse with interruptible springs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:15:20Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e49f775540212f7edb8877030f2a2a79450921f4"
+    },
+    {
+      "sha": "49d0e211dc5b7140feaf452468111bfe519fd7f2",
+      "shortSha": "49d0e21",
+      "repo": "Monica-Pass/Monica",
+      "message": "Smooth password stack expansion and collapse with interruptible springs [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-04T10:15:12Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/49d0e211dc5b7140feaf452468111bfe519fd7f2"
+    },
     {
       "sha": "38db6c505fd60470c4dccfbf39841f75b9054048",
       "shortSha": "38db6c5",
@@ -1662,26 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/49e475d33b61bd35d28dc0ef3c3e18aa5cd79038"
     },
     {
-      "sha": "927a0c0470441028ad9e72bc9a9e05cea6c622f1",
-      "shortSha": "927a0c0",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Make move and storage pickers searchable by database",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T16:36:09Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/927a0c0470441028ad9e72bc9a9e05cea6c622f1"
-    },
-    {
-      "sha": "b671f2f1c2a340d92abd34ab124249242e2cd09e",
-      "shortSha": "b671f2f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Make Android move and storage pickers searchable by database [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T16:36:08Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b671f2f1c2a340d92abd34ab124249242e2cd09e"
-    },
-    {
       "sha": "a96d82c4be9801dfd1f9f320ef50428fbb8731df",
       "shortSha": "a96d82c",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1692,46 +1752,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/a96d82c4be9801dfd1f9f320ef50428fbb8731df"
     },
     {
-      "sha": "ef9e574160d59b376d650f8794604abbbf81299f",
-      "shortSha": "ef9e574",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reduce filter layout work and refine folder actions",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T14:48:54Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ef9e574160d59b376d650f8794604abbbf81299f"
-    },
-    {
-      "sha": "583c4753270143eb568606e62321314f127da610",
-      "shortSha": "583c475",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reduce filter layout work and refine folder actions [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T14:48:53Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/583c4753270143eb568606e62321314f127da610"
-    },
-    {
-      "sha": "be9b0a36af38aa0a8f02c35444c39e8960be2f64",
-      "shortSha": "be9b0a3",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Refine shared top menus and preserve interface scaling",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T13:36:18Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/be9b0a36af38aa0a8f02c35444c39e8960be2f64"
-    },
-    {
-      "sha": "a1aaa726b692e19689934b41024501d4f76c3593",
-      "shortSha": "a1aaa72",
-      "repo": "Monica-Pass/Monica",
-      "message": "Refine shared top menus and preserve interface scaling [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T13:36:04Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/a1aaa726b692e19689934b41024501d4f76c3593"
-    },
-    {
       "sha": "c61cdda9c67b9bc9432d63a17d18235df9ffbb9e",
       "shortSha": "c61cdda",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1740,16 +1760,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T12:41:31Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c61cdda9c67b9bc9432d63a17d18235df9ffbb9e"
-    },
-    {
-      "sha": "4f8e141f92e1b33a9c41748abdc7112f1885d4e4",
-      "shortSha": "4f8e141",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "fix(android): restore password list empty and search states",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T10:31:50Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4f8e141f92e1b33a9c41748abdc7112f1885d4e4"
     },
     {
       "sha": "c7c85d880d1fdad1afbda107317700e96ec4ebe2",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T09:40:29Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/aaa366642d70e29ba0c81073b249bfd4ca097d19"
-    },
-    {
-      "sha": "525d14a9ece4c7c2899e2afdf0d144e823b12b54",
-      "shortSha": "525d14a",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refresh extension with circular M3E icons and expressive surfaces",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T08:51:56Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/525d14a9ece4c7c2899e2afdf0d144e823b12b54"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
