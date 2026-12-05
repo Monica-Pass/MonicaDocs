@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T12:45:34.098Z",
+  "generatedAt": "2026-12-05T13:56:07.213Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,60 @@
     },
     {
       "date": "2026-12-05",
-      "count": 25
+      "count": 30
     }
   ],
   "latest": [
+    {
+      "sha": "6faf414a43781bed11793391b5724cb81b45117b",
+      "shortSha": "6faf414",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Support Android 333 Passkey extension material and verify retained upgrades",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T13:55:16Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6faf414a43781bed11793391b5724cb81b45117b"
+    },
+    {
+      "sha": "3265198eb1475ddc92864ca57ae32e14a4614630",
+      "shortSha": "3265198",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Accept identical URL rule copies and diagnose unreadable metadata",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T13:03:28Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/3265198eb1475ddc92864ca57ae32e14a4614630"
+    },
+    {
+      "sha": "bad5d48e240a24913f41abdf3bb37f529f005260",
+      "shortSha": "bad5d48",
+      "repo": "Monica-Pass/Monica",
+      "message": "Accept identical URL rule copies and diagnose unreadable metadata [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T13:03:18Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/bad5d48e240a24913f41abdf3bb37f529f005260"
+    },
+    {
+      "sha": "7828479e7492c2bf989dceefaf7658bd81353334",
+      "shortSha": "7828479",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Enlarge note mode selector in fullscreen editing",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:51:07Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7828479e7492c2bf989dceefaf7658bd81353334"
+    },
+    {
+      "sha": "996d5df2dde3cae6b934cbad0ca4fcf38b553d5f",
+      "shortSha": "996d5df",
+      "repo": "Monica-Pass/Monica",
+      "message": "Enlarge note mode selector in fullscreen editing [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:50:59Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/996d5df2dde3cae6b934cbad0ca4fcf38b553d5f"
+    },
     {
       "sha": "e607051136db89d86f29a884157ebcae172a49dd",
       "shortSha": "e607051",
@@ -1672,26 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/7b8de72d2911eb3c8b4e9c1673646df142f2677f"
     },
     {
-      "sha": "9abab72b86c47112f2c599c05798f45ffd7feb24",
-      "shortSha": "9abab72",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix WebDAV subfolder URL handling and configuration regressions [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T06:28:00Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/9abab72b86c47112f2c599c05798f45ffd7feb24"
-    },
-    {
-      "sha": "d67fc08f812b24083ec444c775db50a298026623",
-      "shortSha": "d67fc08",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge branch 'main' into codex/pr-197-review",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T05:58:23Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/d67fc08f812b24083ec444c775db50a298026623"
-    },
-    {
       "sha": "ffb16ed90c24fc82820a54b2ef8467fa766ef216",
       "shortSha": "ffb16ed",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1722,26 +1752,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e342133d4f8d27c9760a933ed44b8574ef8d62ef"
     },
     {
-      "sha": "f8a60c4d9b25862348740650827c7f01ce707dd2",
-      "shortSha": "f8a60c4",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Release F-Droid 1.0.333",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T12:32:25Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f8a60c4d9b25862348740650827c7f01ce707dd2"
-    },
-    {
-      "sha": "7c1572fa7269d4a3dbb3450a57c269b9b83ded18",
-      "shortSha": "7c1572f",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Align vault filter menu with the password page trailing anchor",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T12:11:14Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7c1572fa7269d4a3dbb3450a57c269b9b83ded18"
-    },
-    {
       "sha": "c0b95a35c8628c2ee39194f4c87c3d9f9204bdac",
       "shortSha": "c0b95a3",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T08:30:24Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdf857c139bf727bb492984c56a43fd832ab6016"
-    },
-    {
-      "sha": "2dbc1c78bb000311d0013ac7cf84bace85427332",
-      "shortSha": "2dbc1c7",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refine protection settings with expressive controls and concise guidance",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T05:26:45Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2dbc1c78bb000311d0013ac7cf84bace85427332"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
