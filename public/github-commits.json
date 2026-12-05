@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T15:27:39.821Z",
+  "generatedAt": "2026-12-05T17:19:42.558Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,60 @@
     },
     {
       "date": "2026-12-05",
-      "count": 36
+      "count": 44
     }
   ],
   "latest": [
+    {
+      "sha": "4dc7316d69a0e56d4b3022d91d570a2d14bc22fa",
+      "shortSha": "4dc7316",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Document 1.0.107 release verification and align nearby test label",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T17:19:12Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4dc7316d69a0e56d4b3022d91d570a2d14bc22fa"
+    },
+    {
+      "sha": "5dd0dcf1e421d0c870b38da3a5c6ff46a1fc21b2",
+      "shortSha": "5dd0dcf",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Sync reviewed Bitwarden cipher validation and partial field recovery",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:54:22Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5dd0dcf1e421d0c870b38da3a5c6ff46a1fc21b2"
+    },
+    {
+      "sha": "bc9e0ce610b24de844e970f865ea0170726cdc92",
+      "shortSha": "bc9e0ce",
+      "repo": "Monica-Pass/Monica",
+      "message": "Document PR 198 merge and completed Release verification [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:54:05Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/bc9e0ce610b24de844e970f865ea0170726cdc92"
+    },
+    {
+      "sha": "9df290ee4e8fa4d1dfddd489988bbc0a36d6b3c3",
+      "shortSha": "9df290e",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge pull request #198: validate Bitwarden ciphers and preserve unreadable fields [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:28:27Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9df290ee4e8fa4d1dfddd489988bbc0a36d6b3c3"
+    },
+    {
+      "sha": "15c092c59e4821bee5931d7b17206e7e3e1c4eb6",
+      "shortSha": "15c092c",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge main into PR #198 and preserve both release-note entries [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:28:03Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/15c092c59e4821bee5931d7b17206e7e3e1c4eb6"
+    },
     {
       "sha": "43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb",
       "shortSha": "43c7f4c",
@@ -1540,6 +1590,16 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T14:19:17Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad38e166583095baa0c35999ef33499b24a6d5ac"
+    },
+    {
+      "sha": "2691bc6f99142133e90cdf1ca8926ad1a45901e4",
+      "shortSha": "2691bc6",
+      "repo": "Monica-Pass/Monica",
+      "message": "fix(bitwarden): authenticate ciphertext and preserve compound credentials [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T14:18:32Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/2691bc6f99142133e90cdf1ca8926ad1a45901e4"
     },
     {
       "sha": "6faf414a43781bed11793391b5724cb81b45117b",
@@ -1672,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b871b1e156887874f3aad14e3ce3e8dd185383f4"
     },
     {
-      "sha": "f1cd2a76e957491245bafd60a6cd8c4801f1068c",
-      "shortSha": "f1cd2a7",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix generator sheet snap-back while dragging near full height [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T11:07:35Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f1cd2a76e957491245bafd60a6cd8c4801f1068c"
-    },
-    {
       "sha": "9fecd124db86a580dd7dd06bdf6fddac54e910a5",
       "shortSha": "9fecd12",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1692,16 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9fecd124db86a580dd7dd06bdf6fddac54e910a5"
     },
     {
-      "sha": "6431dd36f97d63eba5e47cbc6d6a4184c061772f",
-      "shortSha": "6431dd3",
-      "repo": "Monica-Pass/Monica",
-      "message": "Refine autofill picker M3E shapes and fix landscape scrolling [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T10:03:49Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/6431dd36f97d63eba5e47cbc6d6a4184c061772f"
-    },
-    {
       "sha": "35998ca799ae0990fc833bfb2358fbbe42e8b79c",
       "shortSha": "35998ca",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1710,16 +1750,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T10:02:44Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/35998ca799ae0990fc833bfb2358fbbe42e8b79c"
-    },
-    {
-      "sha": "4ad33b019dc217360926da0165a2ade121afa6c1",
-      "shortSha": "4ad33b0",
-      "repo": "Monica-Pass/Monica",
-      "message": "Protect Bitwarden updates from unreadable fields and report safe diagnostic paths [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T10:02:33Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/4ad33b019dc217360926da0165a2ade121afa6c1"
     },
     {
       "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
@@ -1750,36 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T07:07:36Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ba23cec6e5560d03b5fc0f82ea206d04795f4368"
-    },
-    {
-      "sha": "8ba72a0c3a3935517e5397046313317725005fcb",
-      "shortSha": "8ba72a0",
-      "repo": "Monica-Pass/Monica",
-      "message": "Adapt backup pages to wide screens with M3 Expressive UI [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T07:07:17Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/8ba72a0c3a3935517e5397046313317725005fcb"
-    },
-    {
-      "sha": "b23ae58f13842f7018d4e726ff890a757386734e",
-      "shortSha": "b23ae58",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Add configurable WebDAV backup folders with safe URL handling",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T06:29:18Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b23ae58f13842f7018d4e726ff890a757386734e"
-    },
-    {
-      "sha": "ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8",
-      "shortSha": "ba3c7a9",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Compact vault lists and add accessible context menus",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T05:24:36Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
