@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T03:32:32.573Z",
+  "generatedAt": "2026-12-05T05:25:20.912Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-05",
-      "count": 1
+      "count": 2
     }
   ],
   "latest": [
+    {
+      "sha": "ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8",
+      "shortSha": "ba3c7a9",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Compact vault lists and add accessible context menus",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T05:24:36Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8"
+    },
     {
       "sha": "e342133d4f8d27c9760a933ed44b8574ef8d62ef",
       "shortSha": "e342133",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T12:41:31Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c61cdda9c67b9bc9432d63a17d18235df9ffbb9e"
-    },
-    {
-      "sha": "c7c85d880d1fdad1afbda107317700e96ec4ebe2",
-      "shortSha": "c7c85d8",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "fix: serialize cold local attachment vault reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T10:13:13Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c7c85d880d1fdad1afbda107317700e96ec4ebe2"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
