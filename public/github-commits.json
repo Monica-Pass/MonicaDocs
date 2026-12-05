@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T14:36:32.329Z",
+  "generatedAt": "2026-12-05T15:25:18.281Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-05",
-      "count": 32
+      "count": 35
     }
   ],
   "latest": [
+    {
+      "sha": "c579616a199e02a4ae8b53ec318e260ad65f9d80",
+      "shortSha": "c579616",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Prepare extension 1.0.107 release",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:24:48Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c579616a199e02a4ae8b53ec318e260ad65f9d80"
+    },
+    {
+      "sha": "de425bf7ca60a76168d2d6f5e88f29accda45601",
+      "shortSha": "de425bf",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Add local Bitwarden vault remarks across selectors",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:22:19Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/de425bf7ca60a76168d2d6f5e88f29accda45601"
+    },
+    {
+      "sha": "c1e344b19439a67815ca79e2b7ac2f990deeec6b",
+      "shortSha": "c1e344b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Add local Bitwarden vault remarks across selectors [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:21:50Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c1e344b19439a67815ca79e2b7ac2f990deeec6b"
+    },
     {
       "sha": "8e144084887c33892b50691f424957598d5daa5b",
       "shortSha": "8e14408",
@@ -1732,26 +1762,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b23ae58f13842f7018d4e726ff890a757386734e"
     },
     {
-      "sha": "7b8de72d2911eb3c8b4e9c1673646df142f2677f",
-      "shortSha": "7b8de72",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge pull request #197 from DawnMoon1542/webdav-subfolder",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T06:28:50Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7b8de72d2911eb3c8b4e9c1673646df142f2677f"
-    },
-    {
-      "sha": "ffb16ed90c24fc82820a54b2ef8467fa766ef216",
-      "shortSha": "ffb16ed",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Prepare F-Droid 1.0.334 development release notes",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T05:55:06Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ffb16ed90c24fc82820a54b2ef8467fa766ef216"
-    },
-    {
       "sha": "ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8",
       "shortSha": "ba3c7a9",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T03:31:41Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e342133d4f8d27c9760a933ed44b8574ef8d62ef"
-    },
-    {
-      "sha": "c0b95a35c8628c2ee39194f4c87c3d9f9204bdac",
-      "shortSha": "c0b95a3",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "refactor(ui): simplify creation editors and database selection",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T11:51:06Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c0b95a35c8628c2ee39194f4c87c3d9f9204bdac"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
