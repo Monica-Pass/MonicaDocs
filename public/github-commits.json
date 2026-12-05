@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T06:29:16.365Z",
+  "generatedAt": "2026-12-05T07:38:06.009Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-05",
-      "count": 8
+      "count": 11
     }
   ],
   "latest": [
+    {
+      "sha": "8e8e606c8abea5c5bca1775ff4d555dc9b404646",
+      "shortSha": "8e8e606",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Add manual account picker for original-form autofill",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T07:35:48Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8e8e606c8abea5c5bca1775ff4d555dc9b404646"
+    },
+    {
+      "sha": "ba23cec6e5560d03b5fc0f82ea206d04795f4368",
+      "shortSha": "ba23cec",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Adapt backup pages to wide screens with M3 Expressive UI",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T07:07:36Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ba23cec6e5560d03b5fc0f82ea206d04795f4368"
+    },
+    {
+      "sha": "8ba72a0c3a3935517e5397046313317725005fcb",
+      "shortSha": "8ba72a0",
+      "repo": "Monica-Pass/Monica",
+      "message": "Adapt backup pages to wide screens with M3 Expressive UI [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T07:07:17Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8ba72a0c3a3935517e5397046313317725005fcb"
+    },
     {
       "sha": "b23ae58f13842f7018d4e726ff890a757386734e",
       "shortSha": "b23ae58",
@@ -1662,16 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57da39395e1b478415e58f3db225c5e0a098e291"
     },
     {
-      "sha": "87abeeeb8be063f8c63eaf815ab50054b9bf2629",
-      "shortSha": "87abeee",
-      "repo": "Monica-Pass/Monica",
-      "message": "Animate password stack headers and turning disclosure buttons continuously [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T11:45:30Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/87abeeeb8be063f8c63eaf815ab50054b9bf2629"
-    },
-    {
       "sha": "5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb",
       "shortSha": "5a887ae",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1710,16 +1730,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T10:12:26Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38db6c505fd60470c4dccfbf39841f75b9054048"
-    },
-    {
-      "sha": "a37b819fe9d17d75983569cb3c8509479464c617",
-      "shortSha": "a37b819",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign note editing with Material 3 Expressive",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T09:06:07Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a37b819fe9d17d75983569cb3c8509479464c617"
     },
     {
       "sha": "fdf857c139bf727bb492984c56a43fd832ab6016",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T15:44:29Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/a96d82c4be9801dfd1f9f320ef50428fbb8731df"
-    },
-    {
-      "sha": "c61cdda9c67b9bc9432d63a17d18235df9ffbb9e",
-      "shortSha": "c61cdda",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refine M3E dialogs and stabilize quick filters",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T12:41:31Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c61cdda9c67b9bc9432d63a17d18235df9ffbb9e"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
