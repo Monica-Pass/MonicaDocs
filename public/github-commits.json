@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T14:19:44.601Z",
+  "generatedAt": "2026-12-05T14:36:32.329Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-05",
-      "count": 31
+      "count": 32
     }
   ],
   "latest": [
+    {
+      "sha": "8e144084887c33892b50691f424957598d5daa5b",
+      "shortSha": "8e14408",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Include verified Firefox packages in release downloads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T14:35:51Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8e144084887c33892b50691f424957598d5daa5b"
+    },
     {
       "sha": "ad38e166583095baa0c35999ef33499b24a6d5ac",
       "shortSha": "ad38e16",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T11:51:06Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c0b95a35c8628c2ee39194f4c87c3d9f9204bdac"
-    },
-    {
-      "sha": "38db6c505fd60470c4dccfbf39841f75b9054048",
-      "shortSha": "38db6c5",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Redesign toolbar popup with Material 3 Expressive",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:12:26Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38db6c505fd60470c4dccfbf39841f75b9054048"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
