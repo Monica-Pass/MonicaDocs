@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T12:20:27.823Z",
+  "generatedAt": "2026-12-05T12:45:34.098Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-05",
-      "count": 21
+      "count": 25
     }
   ],
   "latest": [
+    {
+      "sha": "e607051136db89d86f29a884157ebcae172a49dd",
+      "shortSha": "e607051",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Compact binding details and recovery copy controls",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:44:10Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e607051136db89d86f29a884157ebcae172a49dd"
+    },
+    {
+      "sha": "8897644ead2c971f6bdffb4cc69cf3aa2fdfb461",
+      "shortSha": "8897644",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Smooth note Edit/Preview selection and align capsule corners",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:41:58Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8897644ead2c971f6bdffb4cc69cf3aa2fdfb461"
+    },
+    {
+      "sha": "9d560527581544771346f21dde5aa365ee736fef",
+      "shortSha": "9d56052",
+      "repo": "Monica-Pass/Monica",
+      "message": "Smooth note Edit/Preview selection and align capsule corners [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:41:48Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9d560527581544771346f21dde5aa365ee736fef"
+    },
+    {
+      "sha": "58ae80b133bcf8b3185095a24f8db4dd9a89ca51",
+      "shortSha": "58ae80b",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-05T12:38:41Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/58ae80b133bcf8b3185095a24f8db4dd9a89ca51"
+    },
     {
       "sha": "ad050f8b32940abc313bf8e38455bbd081f9a3d0",
       "shortSha": "ad050f8",
@@ -1662,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ffb16ed90c24fc82820a54b2ef8467fa766ef216"
     },
     {
-      "sha": "f501c09a1ba924e03b365cb428a1d6a755c17f3b",
-      "shortSha": "f501c09",
-      "repo": "Monica-Pass/Monica",
-      "message": "Prepare Android 1.0.334 development release notes [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T05:54:56Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f501c09a1ba924e03b365cb428a1d6a755c17f3b"
-    },
-    {
       "sha": "ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8",
       "shortSha": "ba3c7a9",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1692,16 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e342133d4f8d27c9760a933ed44b8574ef8d62ef"
     },
     {
-      "sha": "7e18c68792e508212f29639cd647d071749f6d4f",
-      "shortSha": "7e18c68",
-      "repo": "Monica-Pass/Monica",
-      "message": "feat: WebDAV 备份可选子目录开关与自定义名称",
-      "authorName": "DawnMoon1542",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/160485532?v=4",
-      "date": "2026-12-04T19:06:14Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7e18c68792e508212f29639cd647d071749f6d4f"
-    },
-    {
       "sha": "f8a60c4d9b25862348740650827c7f01ce707dd2",
       "shortSha": "f8a60c4",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1720,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T12:11:14Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7c1572fa7269d4a3dbb3450a57c269b9b83ded18"
-    },
-    {
-      "sha": "9ace6b51549c3ea75cbef51335d994d497628eec",
-      "shortSha": "9ace6b5",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep password stack layers uniform across counts and card heights",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T11:58:39Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ace6b51549c3ea75cbef51335d994d497628eec"
     },
     {
       "sha": "c0b95a35c8628c2ee39194f4c87c3d9f9204bdac",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T05:26:45Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2dbc1c78bb000311d0013ac7cf84bace85427332"
-    },
-    {
-      "sha": "fdc71c9fc0ed3e5ab7a9bee3dd6197c72f5be27d",
-      "shortSha": "fdc71c9",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Remove browser extension CLI integration",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T03:23:08Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdc71c9fc0ed3e5ab7a9bee3dd6197c72f5be27d"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
