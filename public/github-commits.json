@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T05:25:20.912Z",
+  "generatedAt": "2026-12-05T06:29:16.365Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1473,14 +1473,74 @@
     },
     {
       "date": "2026-12-04",
-      "count": 30
+      "count": 31
     },
     {
       "date": "2026-12-05",
-      "count": 2
+      "count": 8
     }
   ],
   "latest": [
+    {
+      "sha": "b23ae58f13842f7018d4e726ff890a757386734e",
+      "shortSha": "b23ae58",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Add configurable WebDAV backup folders with safe URL handling",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T06:29:18Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b23ae58f13842f7018d4e726ff890a757386734e"
+    },
+    {
+      "sha": "7b8de72d2911eb3c8b4e9c1673646df142f2677f",
+      "shortSha": "7b8de72",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge pull request #197 from DawnMoon1542/webdav-subfolder",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T06:28:50Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7b8de72d2911eb3c8b4e9c1673646df142f2677f"
+    },
+    {
+      "sha": "9abab72b86c47112f2c599c05798f45ffd7feb24",
+      "shortSha": "9abab72",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix WebDAV subfolder URL handling and configuration regressions [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T06:28:00Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9abab72b86c47112f2c599c05798f45ffd7feb24"
+    },
+    {
+      "sha": "d67fc08f812b24083ec444c775db50a298026623",
+      "shortSha": "d67fc08",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge branch 'main' into codex/pr-197-review",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T05:58:23Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d67fc08f812b24083ec444c775db50a298026623"
+    },
+    {
+      "sha": "ffb16ed90c24fc82820a54b2ef8467fa766ef216",
+      "shortSha": "ffb16ed",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Prepare F-Droid 1.0.334 development release notes",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T05:55:06Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ffb16ed90c24fc82820a54b2ef8467fa766ef216"
+    },
+    {
+      "sha": "f501c09a1ba924e03b365cb428a1d6a755c17f3b",
+      "shortSha": "f501c09",
+      "repo": "Monica-Pass/Monica",
+      "message": "Prepare Android 1.0.334 development release notes [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T05:54:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f501c09a1ba924e03b365cb428a1d6a755c17f3b"
+    },
     {
       "sha": "ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8",
       "shortSha": "ba3c7a9",
@@ -1500,6 +1560,16 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T03:31:41Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e342133d4f8d27c9760a933ed44b8574ef8d62ef"
+    },
+    {
+      "sha": "7e18c68792e508212f29639cd647d071749f6d4f",
+      "shortSha": "7e18c68",
+      "repo": "Monica-Pass/Monica",
+      "message": "feat: WebDAV 备份可选子目录开关与自定义名称",
+      "authorName": "DawnMoon1542",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/160485532?v=4",
+      "date": "2026-12-04T19:06:14Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7e18c68792e508212f29639cd647d071749f6d4f"
     },
     {
       "sha": "db572e69da807c4f4e46bc0c2484a4c6cba25668",
@@ -1612,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb"
     },
     {
-      "sha": "81cb5af94b6893cfc15eaf6f0657f411dadf92b2",
-      "shortSha": "81cb5af",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix password stack animations using the main-screen expansion setting [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:56:04Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/81cb5af94b6893cfc15eaf6f0657f411dadf92b2"
-    },
-    {
       "sha": "721147c44de7e855c4f3158b4009d38e99933b06",
       "shortSha": "721147c",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1640,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T10:15:20Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e49f775540212f7edb8877030f2a2a79450921f4"
-    },
-    {
-      "sha": "49d0e211dc5b7140feaf452468111bfe519fd7f2",
-      "shortSha": "49d0e21",
-      "repo": "Monica-Pass/Monica",
-      "message": "Smooth password stack expansion and collapse with interruptible springs [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:15:12Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/49d0e211dc5b7140feaf452468111bfe519fd7f2"
     },
     {
       "sha": "38db6c505fd60470c4dccfbf39841f75b9054048",
@@ -1672,16 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a37b819fe9d17d75983569cb3c8509479464c617"
     },
     {
-      "sha": "9fc2052143c9f709ff97e6c7a9180620f0242c96",
-      "shortSha": "9fc2052",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign note editing with Material 3 Expressive [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T09:05:35Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/9fc2052143c9f709ff97e6c7a9180620f0242c96"
-    },
-    {
       "sha": "fdf857c139bf727bb492984c56a43fd832ab6016",
       "shortSha": "fdf857c",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1692,26 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdf857c139bf727bb492984c56a43fd832ab6016"
     },
     {
-      "sha": "54398ba6c17b7525f35d6357622480c2bdcd293e",
-      "shortSha": "54398ba",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reduce vault entry UI stalls and compose overview rows lazily",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T07:59:32Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/54398ba6c17b7525f35d6357622480c2bdcd293e"
-    },
-    {
-      "sha": "b100b14f74aba78c9b3ef08f661cdf55db02b579",
-      "shortSha": "b100b14",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reduce vault entry UI stalls and compose overview rows lazily [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T07:59:24Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b100b14f74aba78c9b3ef08f661cdf55db02b579"
-    },
-    {
       "sha": "2dbc1c78bb000311d0013ac7cf84bace85427332",
       "shortSha": "2dbc1c7",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1720,26 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T05:26:45Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2dbc1c78bb000311d0013ac7cf84bace85427332"
-    },
-    {
-      "sha": "a44326123fdb44ba00234d6264491596ca8c3746",
-      "shortSha": "a443261",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Compact recent and frequent password cards",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T05:07:53Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a44326123fdb44ba00234d6264491596ca8c3746"
-    },
-    {
-      "sha": "372c5d823445d59cbd2f99c11ddb022dc6e08e28",
-      "shortSha": "372c5d8",
-      "repo": "Monica-Pass/Monica",
-      "message": "Compact recent and frequent password cards [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T05:07:45Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/372c5d823445d59cbd2f99c11ddb022dc6e08e28"
     },
     {
       "sha": "fdc71c9fc0ed3e5ab7a9bee3dd6197c72f5be27d",
