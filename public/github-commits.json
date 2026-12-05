@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T07:38:06.009Z",
+  "generatedAt": "2026-12-05T08:34:04.318Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-05",
-      "count": 11
+      "count": 12
     }
   ],
   "latest": [
+    {
+      "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
+      "shortSha": "99ee740",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Redesign editor icons with consistent semantic SVGs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T08:33:35Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/99ee740bd7423777c3ab81f1d0d4c105419dd9c6"
+    },
     {
       "sha": "8e8e606c8abea5c5bca1775ff4d555dc9b404646",
       "shortSha": "8e8e606",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-03T23:56:19Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d627ad59892e98fd64c1e51ad49b8ab7ed674202"
-    },
-    {
-      "sha": "a96d82c4be9801dfd1f9f320ef50428fbb8731df",
-      "shortSha": "a96d82c",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Fix CI dependency audits and check source build identity early",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T15:44:29Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/a96d82c4be9801dfd1f9f320ef50428fbb8731df"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
