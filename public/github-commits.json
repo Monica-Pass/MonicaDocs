@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T08:34:04.318Z",
+  "generatedAt": "2026-12-05T12:20:27.823Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,100 @@
     },
     {
       "date": "2026-12-05",
-      "count": 12
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "ad050f8b32940abc313bf8e38455bbd081f9a3d0",
+      "shortSha": "ad050f8",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Polish secondary dialogs and compact account selection",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:19:55Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad050f8b32940abc313bf8e38455bbd081f9a3d0"
+    },
+    {
+      "sha": "16bd36f710051113741887384e3819ba1c89f20b",
+      "shortSha": "16bd36f",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign scanner and Steam account controls with M3E",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:03:37Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/16bd36f710051113741887384e3819ba1c89f20b"
+    },
+    {
+      "sha": "621bdbed54522d6b853e58bd3bf9f47f7172e5ef",
+      "shortSha": "621bdbe",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign scanner and Steam account controls with M3E [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T12:02:39Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/621bdbed54522d6b853e58bd3bf9f47f7172e5ef"
+    },
+    {
+      "sha": "b871b1e156887874f3aad14e3ce3e8dd185383f4",
+      "shortSha": "b871b1e",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix generator sheet snap-back while dragging near full height",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T11:07:44Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b871b1e156887874f3aad14e3ce3e8dd185383f4"
+    },
+    {
+      "sha": "f1cd2a76e957491245bafd60a6cd8c4801f1068c",
+      "shortSha": "f1cd2a7",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix generator sheet snap-back while dragging near full height [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T11:07:35Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f1cd2a76e957491245bafd60a6cd8c4801f1068c"
+    },
+    {
+      "sha": "9fecd124db86a580dd7dd06bdf6fddac54e910a5",
+      "shortSha": "9fecd12",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Refine autofill picker M3E shapes and fix landscape scrolling",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T10:03:59Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9fecd124db86a580dd7dd06bdf6fddac54e910a5"
+    },
+    {
+      "sha": "6431dd36f97d63eba5e47cbc6d6a4184c061772f",
+      "shortSha": "6431dd3",
+      "repo": "Monica-Pass/Monica",
+      "message": "Refine autofill picker M3E shapes and fix landscape scrolling [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T10:03:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6431dd36f97d63eba5e47cbc6d6a4184c061772f"
+    },
+    {
+      "sha": "35998ca799ae0990fc833bfb2358fbbe42e8b79c",
+      "shortSha": "35998ca",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Protect Bitwarden updates from unreadable fields and report safe diagnostic paths",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T10:02:44Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/35998ca799ae0990fc833bfb2358fbbe42e8b79c"
+    },
+    {
+      "sha": "4ad33b019dc217360926da0165a2ade121afa6c1",
+      "shortSha": "4ad33b0",
+      "repo": "Monica-Pass/Monica",
+      "message": "Protect Bitwarden updates from unreadable fields and report safe diagnostic paths [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T10:02:33Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/4ad33b019dc217360926da0165a2ade121afa6c1"
+    },
     {
       "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
       "shortSha": "99ee740",
@@ -1612,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/7e18c68792e508212f29639cd647d071749f6d4f"
     },
     {
-      "sha": "db572e69da807c4f4e46bc0c2484a4c6cba25668",
-      "shortSha": "db572e6",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-04T12:35:32Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/db572e69da807c4f4e46bc0c2484a4c6cba25668"
-    },
-    {
       "sha": "f8a60c4d9b25862348740650827c7f01ce707dd2",
       "shortSha": "f8a60c4",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1630,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T12:32:25Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f8a60c4d9b25862348740650827c7f01ce707dd2"
-    },
-    {
-      "sha": "93b6a36638526efa17c380cc0f2213ec190f2411",
-      "shortSha": "93b6a36",
-      "repo": "Monica-Pass/Monica",
-      "message": "Release Android 1.0.333 [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T12:32:09Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/93b6a36638526efa17c380cc0f2213ec190f2411"
     },
     {
       "sha": "7c1572fa7269d4a3dbb3450a57c269b9b83ded18",
@@ -1652,16 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7c1572fa7269d4a3dbb3450a57c269b9b83ded18"
     },
     {
-      "sha": "f6e517dad050c2b9fb9e854d5eb5add4f1f18fd6",
-      "shortSha": "f6e517d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Align vault filter menu with the password page trailing anchor [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T12:11:08Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f6e517dad050c2b9fb9e854d5eb5add4f1f18fd6"
-    },
-    {
       "sha": "9ace6b51549c3ea75cbef51335d994d497628eec",
       "shortSha": "9ace6b5",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1672,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ace6b51549c3ea75cbef51335d994d497628eec"
     },
     {
-      "sha": "4c031e8641efa4ac95b4105b79c399b50269843b",
-      "shortSha": "4c031e8",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep password stack layers uniform across counts and card heights [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T11:58:32Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/4c031e8641efa4ac95b4105b79c399b50269843b"
-    },
-    {
       "sha": "c0b95a35c8628c2ee39194f4c87c3d9f9204bdac",
       "shortSha": "c0b95a3",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1690,46 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T11:51:06Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c0b95a35c8628c2ee39194f4c87c3d9f9204bdac"
-    },
-    {
-      "sha": "57da39395e1b478415e58f3db225c5e0a098e291",
-      "shortSha": "57da393",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Animate password stack headers and turning disclosure buttons continuously",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T11:45:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57da39395e1b478415e58f3db225c5e0a098e291"
-    },
-    {
-      "sha": "5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb",
-      "shortSha": "5a887ae",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix password stack animations using the main-screen expansion setting",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:56:11Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5a887ae1039d787d8e2fa14ad9ac8379e7fac9fb"
-    },
-    {
-      "sha": "721147c44de7e855c4f3158b4009d38e99933b06",
-      "shortSha": "721147c",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "docs: point F-Droid release guidance to current branch metadata",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:30:21Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/721147c44de7e855c4f3158b4009d38e99933b06"
-    },
-    {
-      "sha": "e49f775540212f7edb8877030f2a2a79450921f4",
-      "shortSha": "e49f775",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Smooth password stack expansion and collapse with interruptible springs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T10:15:20Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e49f775540212f7edb8877030f2a2a79450921f4"
     },
     {
       "sha": "38db6c505fd60470c4dccfbf39841f75b9054048",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T03:23:08Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdc71c9fc0ed3e5ab7a9bee3dd6197c72f5be27d"
-    },
-    {
-      "sha": "d627ad59892e98fd64c1e51ad49b8ab7ed674202",
-      "shortSha": "d627ad5",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Align provider visual regression with M3E connected groups",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-03T23:56:19Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d627ad59892e98fd64c1e51ad49b8ab7ed674202"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
