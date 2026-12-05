@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:12:40.607Z",
+  "updatedAt": "2026-12-05T17:18:22.582Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 395,
+              "downloadCount": 404,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -318,7 +318,7 @@
             {
               "name": "Monica-0.3.1-windows-x64-aot-setup.exe",
               "size": 74586181,
-              "downloadCount": 43,
+              "downloadCount": 44,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-windows-x64-aot-setup.exe",
               "contentType": "application/x-msdos-program"
             },
@@ -421,6 +421,58 @@
       "platform": "browser",
       "releases": [
         {
+          "tag": "v1.0.107",
+          "prerelease": false,
+          "name": "Monica for Extension 1.0.107",
+          "body": "# Monica for Extension 1.0.107\r\n\r\n## 中文\r\n\r\n### 更紧凑的界面与账号填充\r\n\r\n- 重新整理工具栏弹窗、项目列表、新建与编辑、设置子页和各类弹窗，采用统一的 SVG 图标、Material 3 Expressive 分组和更清晰的操作层级。列表收紧，高级选项按需展开，适配窄窗、大字号和深浅主题。\r\n- 项目操作支持右键和更多菜单，并保留键盘、触屏入口及多选；改进编辑后的焦点恢复、锁定状态与窄屏保存按钮。\r\n- 表单旁新增「选择其他账号」：在独立窗口中搜索、分页查看全部登录项，即使当前页面没有推荐项，也可以选择账号填写原表单。可选的网站关联默认不勾选；页面变化、锁定、取消或请求过期后停止填写。\r\n- 简化密码源、备份恢复、历史和结构化字段的展示。秘密字段仍需主动展开，收起后重新隐藏；保留保存、恢复及删除确认。\r\n\r\n### Passkey 与数据可靠性\r\n\r\n- 兼容 Android 1.0.333 从 Google 导入 Passkey 时保留的 PRF、credBlob 和 largeBlob 材料，支持经用户验证的 PRF、签名 credBlob 及 largeBlob 读取。涉及这些材料时，不支持的 Bitwarden／邻近传输明确拒绝，避免静默丢失字段。\r\n- Passkey 响应回执加密绑定当前解锁会话，继续核验网站、页面身份、取消和锁定状态。此次兼容不表示支持所有 WebAuthn 扩展或 largeBlob 写入。\r\n- 修复读取失败误显示为空密码库、冷启动并发读取本地附件，以及部分 Passkey 导入导出页面的问题。\r\n- 移除 CLI 联动界面和相应调用入口；Windows 通信组件及 MDBX 本机助手继续按其原有用途使用。\r\n\r\n### 下载与升级\r\n\r\n- **Chrome / Edge：** 下载 `monica-extension-1.0.107.zip`，解压后在浏览器扩展页通过开发者模式加载。升级保留原扩展 ID 和目录，先留存可独立使用的加密备份，再替换文件并重新加载扩展及网页；不要先卸载旧扩展。\r\n- **Firefox 153+：** 下载 `monica-extension-1.0.107-firefox-unsigned.xpi`，通过 `about:debugging#/runtime/this-firefox` 临时载入。此包**未签名**，退出 Firefox 后需要重新载入；普通永久安装仍需 Mozilla 签名。本次 GitHub 发布不包含 AMO 上架或签名。\r\n- 两种扩展包均提供 SHA-256 校验文件。Windows x64 通信安装组件可从 Wi-Fi 设置页下载；另附的 MDBX Host ZIP 为可选助手，无需重复安装。\r\n\r\n测试使用隔离浏览器和合成数据。实际网站、真实云账号与硬件环境存在差异；保留原始 Passkey，确认目标端可用后再处理副本。完整兼容范围见 [Passkey 说明](https://github.com/Monica-Pass/Monica-for-Extension/blob/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb/docs/PASSKEY_COMPATIBILITY.md)和 [Firefox 说明](https://github.com/Monica-Pass/Monica-for-Extension/blob/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb/docs/FIREFOX.md)。\r\n\r\n## English\r\n\r\n### Compact interface and account selection\r\n\r\n- Reorganize the toolbar popup, lists, creation and editing forms, settings pages and dialogs with consistent SVG icons, Material 3 Expressive groups and clearer actions. Compact rows and expandable advanced options accommodate narrow windows, larger text and light/dark themes.\r\n- Add right-click and more-actions menus while retaining keyboard, touch and multi-selection access. Improve focus after editing, locked states and save-button visibility.\r\n- Add **Choose another account** beside forms. Search and page through all login entries in a separate window, then fill the original form even when there are no recommended matches. Optional website association starts unchecked. Navigation, locking, cancellation or expiry stops the pending fill.\r\n- Simplify source management, backups, recovery, history and structured details. Secrets require explicit disclosure and hide again when collapsed; save, recovery and deletion confirmations remain.\r\n\r\n### Passkeys and data reliability\r\n\r\n- Preserve PRF, credBlob and largeBlob material in Passkeys imported from Google by Android 1.0.333. Support PRF after user verification, signed credBlob responses and largeBlob reads. Unsupported Bitwarden/nearby transfers reject these records instead of silently discarding material.\r\n- Encrypt Passkey completion receipts under the active unlock session, retaining website, document, cancellation and lock checks. This does not imply support for every WebAuthn extension or largeBlob writes.\r\n- Fix failed reads being displayed as an empty vault, concurrent local attachment reads during cold startup and some Passkey import/export screens.\r\n- Remove CLI integration UI and associated entry points. The Windows communication component and MDBX Native Host retain their existing roles.\r\n\r\n### Downloads and updates\r\n\r\n- **Chrome / Edge:** Extract `monica-extension-1.0.107.zip` and load it in Developer mode. For updates, retain the extension ID and directory, keep an independently usable encrypted backup, replace files and reload the extension and pages. Do not uninstall the old extension first.\r\n- **Firefox 153+:** Temporarily load `monica-extension-1.0.107-firefox-unsigned.xpi` through `about:debugging#/runtime/this-firefox`. It is **unsigned** and must be loaded again after Firefox exits. Normal permanent installation still requires Mozilla signing; this GitHub release does not include AMO publication or signing.\r\n- Both extension packages have SHA-256 sidecars. The Windows x64 communication setup is downloadable from Wi-Fi settings. The separate MDBX Host ZIP is optional and does not require a second installation.\r\n\r\nValidation uses isolated browsers and synthetic data. Websites, real cloud accounts and hardware vary. Keep original Passkeys until the destination is verified. See [Passkey compatibility](https://github.com/Monica-Pass/Monica-for-Extension/blob/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb/docs/PASSKEY_COMPATIBILITY.md) and [Firefox support](https://github.com/Monica-Pass/Monica-for-Extension/blob/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb/docs/FIREFOX.md) for scope.\r\n",
+          "publishedAt": "2026-12-05T17:17:57Z",
+          "htmlUrl": "https://github.com/Monica-Pass/Monica-for-Extension/releases/tag/v1.0.107",
+          "assets": [
+            {
+              "name": "monica-extension-1.0.107-firefox-unsigned.xpi",
+              "size": 14310721,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107-firefox-unsigned.xpi",
+              "contentType": "application/x-xpinstall"
+            },
+            {
+              "name": "monica-extension-1.0.107-firefox-unsigned.xpi.sha256",
+              "size": 112,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107-firefox-unsigned.xpi.sha256",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "name": "monica-extension-1.0.107.zip",
+              "size": 14387164,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107.zip",
+              "contentType": "application/zip"
+            },
+            {
+              "name": "monica-extension-1.0.107.zip.sha256",
+              "size": 95,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107.zip.sha256",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "name": "monica-mdbx2-host-windows-x64-0.1.6.zip",
+              "size": 3923363,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-mdbx2-host-windows-x64-0.1.6.zip",
+              "contentType": "application/zip"
+            },
+            {
+              "name": "monica-mdbx2-host-windows-x64-0.1.6.zip.sha256",
+              "size": 106,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-mdbx2-host-windows-x64-0.1.6.zip.sha256",
+              "contentType": "application/octet-stream"
+            }
+          ]
+        },
+        {
           "tag": "v1.0.106",
           "prerelease": false,
           "name": "Monica for Extension 1.0.106 · Hanekawa Tsubasa",
@@ -431,7 +483,7 @@
             {
               "name": "monica-extension-1.0.106.zip",
               "size": 14298226,
-              "downloadCount": 67,
+              "downloadCount": 69,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.106/monica-extension-1.0.106.zip",
               "contentType": "application/zip"
             },
@@ -744,7 +796,7 @@
             {
               "name": "monica-cli-1.0.101-linux-x86_64.tar.gz",
               "size": 15285321,
-              "downloadCount": 7,
+              "downloadCount": 8,
               "url": "https://github.com/Monica-Pass/Monica-cli/releases/download/v1.0.101/monica-cli-1.0.101-linux-x86_64.tar.gz",
               "contentType": "application/x-gtar"
             },
@@ -765,7 +817,7 @@
             {
               "name": "SHA256SUMS",
               "size": 308,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "url": "https://github.com/Monica-Pass/Monica-cli/releases/download/v1.0.101/SHA256SUMS",
               "contentType": "application/octet-stream"
             }
