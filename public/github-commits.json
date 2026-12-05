@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T15:25:18.281Z",
+  "generatedAt": "2026-12-05T15:27:39.821Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-05",
-      "count": 35
+      "count": 36
     }
   ],
   "latest": [
+    {
+      "sha": "43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb",
+      "shortSha": "43c7f4c",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Align Firefox acceptance with the current context menu",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T15:27:06Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb"
+    },
     {
       "sha": "c579616a199e02a4ae8b53ec318e260ad65f9d80",
       "shortSha": "c579616",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T05:24:36Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ba3c7a9cf4aa0a5f6e8c23b4ca5e28bab30f9fb8"
-    },
-    {
-      "sha": "e342133d4f8d27c9760a933ed44b8574ef8d62ef",
-      "shortSha": "e342133",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refine settings, source management and wallet artwork UI",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T03:31:41Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e342133d4f8d27c9760a933ed44b8574ef8d62ef"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
