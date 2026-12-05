@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T13:56:07.213Z",
+  "generatedAt": "2026-12-05T14:19:44.601Z",
   "range": {
     "from": "2025-12-06",
     "to": "2026-12-05"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-05",
-      "count": 30
+      "count": 31
     }
   ],
   "latest": [
+    {
+      "sha": "ad38e166583095baa0c35999ef33499b24a6d5ac",
+      "shortSha": "ad38e16",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Keep enlarged editor actions visible and repair UI regression flows",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T14:19:17Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad38e166583095baa0c35999ef33499b24a6d5ac"
+    },
     {
       "sha": "6faf414a43781bed11793391b5724cb81b45117b",
       "shortSha": "6faf414",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-04T10:12:26Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38db6c505fd60470c4dccfbf39841f75b9054048"
-    },
-    {
-      "sha": "fdf857c139bf727bb492984c56a43fd832ab6016",
-      "shortSha": "fdf857c",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refine M3E creation flows and audit extension pages",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-04T08:30:24Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/fdf857c139bf727bb492984c56a43fd832ab6016"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
