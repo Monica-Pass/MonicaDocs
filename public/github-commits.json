@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-06T05:55:07.126Z",
+  "generatedAt": "2026-12-06T14:49:44.116Z",
   "range": {
     "from": "2025-12-07",
     "to": "2026-12-06"
@@ -1473,14 +1473,114 @@
     },
     {
       "date": "2026-12-05",
-      "count": 46
+      "count": 47
     },
     {
       "date": "2026-12-06",
-      "count": 3
+      "count": 13
     }
   ],
   "latest": [
+    {
+      "sha": "aeb991669d718d31f901bf2018f52b759a40d2c3",
+      "shortSha": "aeb9916",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-06T12:38:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/aeb991669d718d31f901bf2018f52b759a40d2c3"
+    },
+    {
+      "sha": "f0b413eadc0bc9562924cc5161c9788bd4b92a60",
+      "shortSha": "f0b413e",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "fix: verify browser trust and redesign hardware key management (#200)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T10:46:22Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f0b413eadc0bc9562924cc5161c9788bd4b92a60"
+    },
+    {
+      "sha": "aea5f48134f7993e077d9a287d8203b96926a64f",
+      "shortSha": "aea5f48",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge updated sponsor documentation into main [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T10:46:10Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/aea5f48134f7993e077d9a287d8203b96926a64f"
+    },
+    {
+      "sha": "415733067b9122ee0555a585529f96a22e187ed7",
+      "shortSha": "4157330",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge PR #200: verify browser trust and redesign hardware key management [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T10:46:09Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/415733067b9122ee0555a585529f96a22e187ed7"
+    },
+    {
+      "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
+      "shortSha": "18bec59",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-06T10:30:53Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/18bec599d656bf749304e65f040bcee52f5ae1ea"
+    },
+    {
+      "sha": "296c2b92d5738519fb95e9320a3f90422ace9703",
+      "shortSha": "296c2b9",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-06T10:30:51Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/296c2b92d5738519fb95e9320a3f90422ace9703"
+    },
+    {
+      "sha": "245cfef775d1c8e87d43ebf2ba069cbcf03d0959",
+      "shortSha": "245cfef",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "fix: preserve TOTP selections and link release issues (#199)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T07:35:33Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/245cfef775d1c8e87d43ebf2ba069cbcf03d0959"
+    },
+    {
+      "sha": "7bcceb56d7c7e9a563269a2e57e36a1071f666f8",
+      "shortSha": "7bcceb5",
+      "repo": "Monica-Pass/Monica",
+      "message": "fix(android): preserve TOTP selections and link release issues (#199) [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T07:35:22Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7bcceb56d7c7e9a563269a2e57e36a1071f666f8"
+    },
+    {
+      "sha": "7696c461be8f747b7b3aaa2ea9571a46882060fb",
+      "shortSha": "7696c46",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "fix(android): refine Bitwarden settings surfaces and shared motion",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T07:11:51Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7696c461be8f747b7b3aaa2ea9571a46882060fb"
+    },
+    {
+      "sha": "bb4485dae1de9b7ddd5e3e185bcee48b17d61ae2",
+      "shortSha": "bb4485d",
+      "repo": "Monica-Pass/Monica",
+      "message": "fix(android): refine Bitwarden settings surfaces and shared motion [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T07:11:40Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/bb4485dae1de9b7ddd5e3e185bcee48b17d61ae2"
+    },
     {
       "sha": "224f6db89c7f213c458ff670b1a9981fc56f2408",
       "shortSha": "224f6db",
@@ -1510,6 +1610,16 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-06T05:27:18Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/a669d766ed7d54d56ce1657daf5b72d840474494"
+    },
+    {
+      "sha": "c1226bd5f88838b0987f0300147910986e8864e6",
+      "shortSha": "c1226bd",
+      "repo": "Monica-Pass/Monica",
+      "message": "feat(passkey): 物理密钥支持用户信任浏览器并区分请求失败原因",
+      "authorName": "PTALTS-LK",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/62936489?v=4",
+      "date": "2026-12-05T19:38:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c1226bd5f88838b0987f0300147910986e8864e6"
     },
     {
       "sha": "69839129d3b0012f5d5a6ed147216263726ff356",
@@ -1552,36 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5dd0dcf1e421d0c870b38da3a5c6ff46a1fc21b2"
     },
     {
-      "sha": "bc9e0ce610b24de844e970f865ea0170726cdc92",
-      "shortSha": "bc9e0ce",
-      "repo": "Monica-Pass/Monica",
-      "message": "Document PR 198 merge and completed Release verification [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:54:05Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/bc9e0ce610b24de844e970f865ea0170726cdc92"
-    },
-    {
-      "sha": "9df290ee4e8fa4d1dfddd489988bbc0a36d6b3c3",
-      "shortSha": "9df290e",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge pull request #198: validate Bitwarden ciphers and preserve unreadable fields [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:28:27Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/9df290ee4e8fa4d1dfddd489988bbc0a36d6b3c3"
-    },
-    {
-      "sha": "15c092c59e4821bee5931d7b17206e7e3e1c4eb6",
-      "shortSha": "15c092c",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge main into PR #198 and preserve both release-note entries [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:28:03Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/15c092c59e4821bee5931d7b17206e7e3e1c4eb6"
-    },
-    {
       "sha": "43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb",
       "shortSha": "43c7f4c",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1612,16 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/de425bf7ca60a76168d2d6f5e88f29accda45601"
     },
     {
-      "sha": "c1e344b19439a67815ca79e2b7ac2f990deeec6b",
-      "shortSha": "c1e344b",
-      "repo": "Monica-Pass/Monica",
-      "message": "Add local Bitwarden vault remarks across selectors [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:21:50Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c1e344b19439a67815ca79e2b7ac2f990deeec6b"
-    },
-    {
       "sha": "8e144084887c33892b50691f424957598d5daa5b",
       "shortSha": "8e14408",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1640,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T14:19:17Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad38e166583095baa0c35999ef33499b24a6d5ac"
-    },
-    {
-      "sha": "2691bc6f99142133e90cdf1ca8926ad1a45901e4",
-      "shortSha": "2691bc6",
-      "repo": "Monica-Pass/Monica",
-      "message": "fix(bitwarden): authenticate ciphertext and preserve compound credentials [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T14:18:32Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2691bc6f99142133e90cdf1ca8926ad1a45901e4"
     },
     {
       "sha": "6faf414a43781bed11793391b5724cb81b45117b",
@@ -1672,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/3265198eb1475ddc92864ca57ae32e14a4614630"
     },
     {
-      "sha": "bad5d48e240a24913f41abdf3bb37f529f005260",
-      "shortSha": "bad5d48",
-      "repo": "Monica-Pass/Monica",
-      "message": "Accept identical URL rule copies and diagnose unreadable metadata [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T13:03:18Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/bad5d48e240a24913f41abdf3bb37f529f005260"
-    },
-    {
       "sha": "7828479e7492c2bf989dceefaf7658bd81353334",
       "shortSha": "7828479",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T12:51:07Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7828479e7492c2bf989dceefaf7658bd81353334"
-    },
-    {
-      "sha": "996d5df2dde3cae6b934cbad0ca4fcf38b553d5f",
-      "shortSha": "996d5df",
-      "repo": "Monica-Pass/Monica",
-      "message": "Enlarge note mode selector in fullscreen editing [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T12:50:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/996d5df2dde3cae6b934cbad0ca4fcf38b553d5f"
     },
     {
       "sha": "e607051136db89d86f29a884157ebcae172a49dd",
@@ -1730,36 +1770,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T12:19:55Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad050f8b32940abc313bf8e38455bbd081f9a3d0"
-    },
-    {
-      "sha": "16bd36f710051113741887384e3819ba1c89f20b",
-      "shortSha": "16bd36f",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign scanner and Steam account controls with M3E",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T12:03:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/16bd36f710051113741887384e3819ba1c89f20b"
-    },
-    {
-      "sha": "b871b1e156887874f3aad14e3ce3e8dd185383f4",
-      "shortSha": "b871b1e",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix generator sheet snap-back while dragging near full height",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T11:07:44Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b871b1e156887874f3aad14e3ce3e8dd185383f4"
-    },
-    {
-      "sha": "9fecd124db86a580dd7dd06bdf6fddac54e910a5",
-      "shortSha": "9fecd12",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Refine autofill picker M3E shapes and fix landscape scrolling",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T10:03:59Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9fecd124db86a580dd7dd06bdf6fddac54e910a5"
     },
     {
       "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
@@ -2000,16 +2010,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-11-14T09:03:26Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/f6872a4dbbf343535ff3d51798fb5569448e1961"
-    },
-    {
-      "sha": "d48cbc54b8ef706835fc0806c056d2d0508ec300",
-      "shortSha": "d48cbc5",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-11T09:31:42Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/d48cbc54b8ef706835fc0806c056d2d0508ec300"
     },
     {
       "sha": "0c351fffdfb483b77262c50ba40261a5d4858f16",
