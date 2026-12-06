@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-05T17:19:42.558Z",
+  "generatedAt": "2026-12-06T05:55:07.126Z",
   "range": {
-    "from": "2025-12-06",
-    "to": "2026-12-05"
+    "from": "2025-12-07",
+    "to": "2026-12-06"
   },
   "activity": [
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1477,10 +1473,64 @@
     },
     {
       "date": "2026-12-05",
-      "count": 44
+      "count": 46
+    },
+    {
+      "date": "2026-12-06",
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "sha": "224f6db89c7f213c458ff670b1a9981fc56f2408",
+      "shortSha": "224f6db",
+      "repo": "Monica-Pass/Monica",
+      "message": "Polish Bitwarden vault card UI: restore expressive design",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T05:54:42Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/224f6db89c7f213c458ff670b1a9981fc56f2408"
+    },
+    {
+      "sha": "a4f014829f1040a36fc0c539316dcc2d3d418258",
+      "shortSha": "a4f0148",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Add opt-in identity autofill enhancements",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T05:27:28Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a4f014829f1040a36fc0c539316dcc2d3d418258"
+    },
+    {
+      "sha": "a669d766ed7d54d56ce1657daf5b72d840474494",
+      "shortSha": "a669d76",
+      "repo": "Monica-Pass/Monica",
+      "message": "Add opt-in identity autofill enhancements [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-06T05:27:18Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a669d766ed7d54d56ce1657daf5b72d840474494"
+    },
+    {
+      "sha": "69839129d3b0012f5d5a6ed147216263726ff356",
+      "shortSha": "6983912",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Refine Bitwarden settings cards and horizontal icon actions",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T17:38:40Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/69839129d3b0012f5d5a6ed147216263726ff356"
+    },
+    {
+      "sha": "e141bbd39cc65b7ed5b750fd24e866f6ccaacbf2",
+      "shortSha": "e141bbd",
+      "repo": "Monica-Pass/Monica",
+      "message": "Refine Bitwarden settings cards and horizontal icon actions [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-05T17:38:31Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/e141bbd39cc65b7ed5b750fd24e866f6ccaacbf2"
+    },
     {
       "sha": "4dc7316d69a0e56d4b3022d91d570a2d14bc22fa",
       "shortSha": "4dc7316",
@@ -1672,26 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8897644ead2c971f6bdffb4cc69cf3aa2fdfb461"
     },
     {
-      "sha": "9d560527581544771346f21dde5aa365ee736fef",
-      "shortSha": "9d56052",
-      "repo": "Monica-Pass/Monica",
-      "message": "Smooth note Edit/Preview selection and align capsule corners [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T12:41:48Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/9d560527581544771346f21dde5aa365ee736fef"
-    },
-    {
-      "sha": "58ae80b133bcf8b3185095a24f8db4dd9a89ca51",
-      "shortSha": "58ae80b",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-05T12:38:41Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/58ae80b133bcf8b3185095a24f8db4dd9a89ca51"
-    },
-    {
       "sha": "ad050f8b32940abc313bf8e38455bbd081f9a3d0",
       "shortSha": "ad050f8",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1710,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T12:03:37Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/16bd36f710051113741887384e3819ba1c89f20b"
-    },
-    {
-      "sha": "621bdbed54522d6b853e58bd3bf9f47f7172e5ef",
-      "shortSha": "621bdbe",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign scanner and Steam account controls with M3E [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T12:02:39Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/621bdbed54522d6b853e58bd3bf9f47f7172e5ef"
     },
     {
       "sha": "b871b1e156887874f3aad14e3ce3e8dd185383f4",
@@ -1742,16 +1762,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9fecd124db86a580dd7dd06bdf6fddac54e910a5"
     },
     {
-      "sha": "35998ca799ae0990fc833bfb2358fbbe42e8b79c",
-      "shortSha": "35998ca",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Protect Bitwarden updates from unreadable fields and report safe diagnostic paths",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T10:02:44Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/35998ca799ae0990fc833bfb2358fbbe42e8b79c"
-    },
-    {
       "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
       "shortSha": "99ee740",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T07:35:48Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8e8e606c8abea5c5bca1775ff4d555dc9b404646"
-    },
-    {
-      "sha": "ba23cec6e5560d03b5fc0f82ea206d04795f4368",
-      "shortSha": "ba23cec",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Adapt backup pages to wide screens with M3 Expressive UI",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T07:07:36Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ba23cec6e5560d03b5fc0f82ea206d04795f4368"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
