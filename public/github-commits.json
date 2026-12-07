@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-07T17:03:56.544Z",
+  "generatedAt": "2026-12-07T18:02:57.175Z",
   "range": {
     "from": "2025-12-08",
     "to": "2026-12-07"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-07",
-      "count": 13
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "f2b99e845a6408a1dae3df680f5710bcdfaf3c50",
+      "shortSha": "f2b99e8",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "fix(bitwarden): send encryptedFor and uriChecksum on cipher writes and mark failed uploads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-07T18:02:25Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f2b99e845a6408a1dae3df680f5710bcdfaf3c50"
+    },
+    {
+      "sha": "46bfbd709999236d4d52841488a2efbe352d0d98",
+      "shortSha": "46bfbd7",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: add four standalone password detail previews [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-07T17:57:42Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/46bfbd709999236d4d52841488a2efbe352d0d98"
+    },
     {
       "sha": "9b0536ff1eb52b72f33e1d45d39f353eaee6d23a",
       "shortSha": "9b0536f",
@@ -1632,16 +1652,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/040663762775d5b6637103bb44cf2077681c3169"
     },
     {
-      "sha": "aeb991669d718d31f901bf2018f52b759a40d2c3",
-      "shortSha": "aeb9916",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-06T12:38:49Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/aeb991669d718d31f901bf2018f52b759a40d2c3"
-    },
-    {
       "sha": "f0b413eadc0bc9562924cc5161c9788bd4b92a60",
       "shortSha": "f0b413e",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T08:33:35Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/99ee740bd7423777c3ab81f1d0d4c105419dd9c6"
-    },
-    {
-      "sha": "8e8e606c8abea5c5bca1775ff4d555dc9b404646",
-      "shortSha": "8e8e606",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Add manual account picker for original-form autofill",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T07:35:48Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8e8e606c8abea5c5bca1775ff4d555dc9b404646"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
