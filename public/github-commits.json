@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-07T18:02:57.175Z",
+  "generatedAt": "2026-12-08T04:12:45.536Z",
   "range": {
-    "from": "2025-12-08",
-    "to": "2026-12-07"
+    "from": "2025-12-09",
+    "to": "2026-12-08"
   },
   "activity": [
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
     {
       "date": "2025-12-09",
       "count": 0
@@ -1478,9 +1474,23 @@
     {
       "date": "2026-12-07",
       "count": 15
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1
     }
   ],
   "latest": [
+    {
+      "sha": "343bf69d1371ac6c179c4666b6357e2938752304",
+      "shortSha": "343bf69",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "fix(bitwarden): protect unconfirmed creates and checksum transferred URIs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T04:11:39Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/343bf69d1371ac6c179c4666b6357e2938752304"
+    },
     {
       "sha": "f2b99e845a6408a1dae3df680f5710bcdfaf3c50",
       "shortSha": "f2b99e8",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T12:19:55Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad050f8b32940abc313bf8e38455bbd081f9a3d0"
-    },
-    {
-      "sha": "99ee740bd7423777c3ab81f1d0d4c105419dd9c6",
-      "shortSha": "99ee740",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Redesign editor icons with consistent semantic SVGs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T08:33:35Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/99ee740bd7423777c3ab81f1d0d4c105419dd9c6"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
