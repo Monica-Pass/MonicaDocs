@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-08T04:12:45.536Z",
+  "generatedAt": "2026-12-08T07:15:01.790Z",
   "range": {
     "from": "2025-12-09",
     "to": "2026-12-08"
@@ -1477,10 +1477,60 @@
     },
     {
       "date": "2026-12-08",
-      "count": 1
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "d005d0c4870bc1361b540f2d32f5e470550d9f7c",
+      "shortSha": "d005d0c",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview Bitwarden-style database expansion motion",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T07:14:18Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d005d0c4870bc1361b540f2d32f5e470550d9f7c"
+    },
+    {
+      "sha": "85a1c9724c41f0e763f72e8f95d604af935985ec",
+      "shortSha": "85a1c97",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview KeePass creation page motion without app integration [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T06:27:53Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/85a1c9724c41f0e763f72e8f95d604af935985ec"
+    },
+    {
+      "sha": "6ba3b50a63af4172eaaec71e50f9998980f89a98",
+      "shortSha": "6ba3b50",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: refine Atelier preview with original controls and compact fields [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T05:36:32Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6ba3b50a63af4172eaaec71e50f9998980f89a98"
+    },
+    {
+      "sha": "7761289b72a66631ee5f71e601c0e0bed70ece4c",
+      "shortSha": "7761289",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix KeePass WebDAV connection invalidation after credential edits",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T05:09:02Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7761289b72a66631ee5f71e601c0e0bed70ece4c"
+    },
+    {
+      "sha": "9e3d202a05a0743351d335208eb375d53e1f5690",
+      "shortSha": "9e3d202",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix KeePass WebDAV connection invalidation after credential edits [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T05:08:27Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9e3d202a05a0743351d335208eb375d53e1f5690"
+    },
     {
       "sha": "343bf69d1371ac6c179c4666b6357e2938752304",
       "shortSha": "343bf69",
@@ -1592,16 +1642,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c8261f0f13577eef3f1b5ff2144f246560dba93e"
     },
     {
-      "sha": "0a08ba4558b0ab7cc9504aa987c3c8a243d2f501",
-      "shortSha": "0a08ba4",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign hardware security key page and apply interface scaling [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T06:59:39Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0a08ba4558b0ab7cc9504aa987c3c8a243d2f501"
-    },
-    {
       "sha": "b7b17242df8d6f1006c4498217c0fc568fd300bf",
       "shortSha": "b7b1724",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1610,16 +1650,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-07T06:05:21Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b7b17242df8d6f1006c4498217c0fc568fd300bf"
-    },
-    {
-      "sha": "0851e28b6856293454d94fed13e761af9ef278ac",
-      "shortSha": "0851e28",
-      "repo": "Monica-Pass/Monica",
-      "message": "fix(autofill): return notification users to framework fill [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T06:05:14Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0851e28b6856293454d94fed13e761af9ef278ac"
     },
     {
       "sha": "89352df7cfe8b85db8fbd87e3d80edd5a6d6493e",
@@ -1632,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/89352df7cfe8b85db8fbd87e3d80edd5a6d6493e"
     },
     {
-      "sha": "0ab2e6c39915b45f7d5849aab5667f1511d7a2d6",
-      "shortSha": "0ab2e6c",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix autofill field boundaries and OTP type inference after session audit [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T04:44:01Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0ab2e6c39915b45f7d5849aab5667f1511d7a2d6"
-    },
-    {
       "sha": "57dfe1026d010d7b387727e57ed776771609d131",
       "shortSha": "57dfe10",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1650,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-06T17:27:36Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57dfe1026d010d7b387727e57ed776771609d131"
-    },
-    {
-      "sha": "040663762775d5b6637103bb44cf2077681c3169",
-      "shortSha": "0406637",
-      "repo": "Monica-Pass/Monica",
-      "message": "fix(autofill): isolate card fields and reject readonly targets [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-06T17:27:34Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/040663762775d5b6637103bb44cf2077681c3169"
     },
     {
       "sha": "f0b413eadc0bc9562924cc5161c9788bd4b92a60",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-06T07:11:51Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7696c461be8f747b7b3aaa2ea9571a46882060fb"
-    },
-    {
-      "sha": "a4f014829f1040a36fc0c539316dcc2d3d418258",
-      "shortSha": "a4f0148",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Add opt-in identity autofill enhancements",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-06T05:27:28Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a4f014829f1040a36fc0c539316dcc2d3d418258"
     },
     {
       "sha": "4dc7316d69a0e56d4b3022d91d570a2d14bc22fa",
