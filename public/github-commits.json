@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-08T12:26:03.320Z",
+  "generatedAt": "2026-12-08T14:14:11.575Z",
   "range": {
     "from": "2025-12-09",
     "to": "2026-12-08"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-08",
-      "count": 18
+      "count": 22
     }
   ],
   "latest": [
+    {
+      "sha": "aabf3958efbc601262391f5c3a6ed9fd36662a6c",
+      "shortSha": "aabf395",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview vault form expansion and Tiga motion",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T14:13:40Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/aabf3958efbc601262391f5c3a6ed9fd36662a6c"
+    },
+    {
+      "sha": "8fc6076b2cc960f2ab643773c622eff22892a6fc",
+      "shortSha": "8fc6076",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "feat(bitwarden): support authenticated Type 7 and sealed documents",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T13:37:16Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8fc6076b2cc960f2ab643773c622eff22892a6fc"
+    },
+    {
+      "sha": "e09e0d5d9c5338d2107bba6fd0d023df9353f2df",
+      "shortSha": "e09e0d5",
+      "repo": "Monica-Pass/Monica",
+      "message": "feat(bitwarden): support authenticated Type 7 and sealed documents [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T13:37:15Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/e09e0d5d9c5338d2107bba6fd0d023df9353f2df"
+    },
+    {
+      "sha": "dbdaeaba0f0e7dcfbbc8adb43dd7f5e19eec9b73",
+      "shortSha": "dbdaeab",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: smooth preview search docking across IME height changes [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T13:18:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/dbdaeaba0f0e7dcfbbc8adb43dd7f5e19eec9b73"
+    },
     {
       "sha": "1faa9534049258bebc857a39ce127179857afd6e",
       "shortSha": "1faa953",
@@ -1570,36 +1610,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-08T08:33:59Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/f93334843cca82e01cf3f675d87b7651306e9f94"
-    },
-    {
-      "sha": "e1b6ec1b6e0209af8f92dc9bdea34ab93532e7c7",
-      "shortSha": "e1b6ec1",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge remote-tracking branch 'origin/main' into codex/pr201-review",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T08:31:51Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e1b6ec1b6e0209af8f92dc9bdea34ab93532e7c7"
-    },
-    {
-      "sha": "5bf426c59b5a984018304e4031cd0b3288379bc0",
-      "shortSha": "5bf426c",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix PR 201 transfer preservation and deletion safety [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T08:01:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/5bf426c59b5a984018304e4031cd0b3288379bc0"
-    },
-    {
-      "sha": "d005d0c4870bc1361b540f2d32f5e470550d9f7c",
-      "shortSha": "d005d0c",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview Bitwarden-style database expansion motion",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T07:14:18Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/d005d0c4870bc1361b540f2d32f5e470550d9f7c"
     },
     {
       "sha": "7761289b72a66631ee5f71e601c0e0bed70ece4c",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-06T10:30:53Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/18bec599d656bf749304e65f040bcee52f5ae1ea"
-    },
-    {
-      "sha": "245cfef775d1c8e87d43ebf2ba069cbcf03d0959",
-      "shortSha": "245cfef",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "fix: preserve TOTP selections and link release issues (#199)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-06T07:35:33Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/245cfef775d1c8e87d43ebf2ba069cbcf03d0959"
     },
     {
       "sha": "4dc7316d69a0e56d4b3022d91d570a2d14bc22fa",
