@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-08T15:58:01.447Z",
+  "generatedAt": "2026-12-08T16:11:19.637Z",
   "range": {
     "from": "2025-12-09",
     "to": "2026-12-08"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-08",
-      "count": 25
+      "count": 29
     }
   ],
   "latest": [
+    {
+      "sha": "9dce2f5885a0de1489eeca28936f10ddb9bed349",
+      "shortSha": "9dce2f5",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: tighten password and TOTP action menus",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T16:10:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9dce2f5885a0de1489eeca28936f10ddb9bed349"
+    },
+    {
+      "sha": "cecfc4bafae245da770ac5bfc2057381b150df2a",
+      "shortSha": "cecfc4b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge PR #202: preserve Bitwarden sync identity and pending writes [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T16:01:02Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/cecfc4bafae245da770ac5bfc2057381b150df2a"
+    },
+    {
+      "sha": "3658556c85348fca7a3b70d0beaec0445de019f8",
+      "shortSha": "3658556",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix Bitwarden sync identity, partial failures and pending creates (#202)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T16:00:47Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/3658556c85348fca7a3b70d0beaec0445de019f8"
+    },
     {
       "sha": "6d627f1c60eb2c98d57950d91b46196dd6633849",
       "shortSha": "6d627f1",
@@ -1582,26 +1612,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/468efc683932bd22481687d80e1bf82a90513a0d"
     },
     {
-      "sha": "59b444f55fea36dea0fb20383174ad8ff0d51787",
-      "shortSha": "59b444f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge PR #201: reviewed cross-vault mapping and transfer safety [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T09:44:28Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/59b444f55fea36dea0fb20383174ad8ff0d51787"
-    },
-    {
-      "sha": "d0ba9d12ce893e4a172f1bff5ae510070e7ddef2",
-      "shortSha": "d0ba9d1",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs(android): record PR201 final validation and F-Droid synchronization [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T09:43:36Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/d0ba9d12ce893e4a172f1bff5ae510070e7ddef2"
-    },
-    {
       "sha": "8f713afd2a3a3ca926d159d4d8421316e56eb807",
       "shortSha": "8f713af",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-06T17:27:36Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57dfe1026d010d7b387727e57ed776771609d131"
-    },
-    {
-      "sha": "f0b413eadc0bc9562924cc5161c9788bd4b92a60",
-      "shortSha": "f0b413e",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "fix: verify browser trust and redesign hardware key management (#200)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-06T10:46:22Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f0b413eadc0bc9562924cc5161c9788bd4b92a60"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
