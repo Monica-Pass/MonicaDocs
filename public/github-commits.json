@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-08T14:14:11.575Z",
+  "generatedAt": "2026-12-08T15:22:46.549Z",
   "range": {
     "from": "2025-12-09",
     "to": "2026-12-08"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-08",
-      "count": 22
+      "count": 24
     }
   ],
   "latest": [
+    {
+      "sha": "fdc8758490e32165038daa6f63c02d58db08adae",
+      "shortSha": "fdc8758",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview original detail motion and cross-vault copy confirmation",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T15:21:51Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/fdc8758490e32165038daa6f63c02d58db08adae"
+    },
+    {
+      "sha": "7e7d0e3cc3c00bf23bd873877855efebc2bfa906",
+      "shortSha": "7e7d0e3",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-08T14:55:33Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7e7d0e3cc3c00bf23bd873877855efebc2bfa906"
+    },
     {
       "sha": "aabf3958efbc601262391f5c3a6ed9fd36662a6c",
       "shortSha": "aabf395",
@@ -1590,26 +1610,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-08T09:26:56Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/c3145819feda3567b0f6a189a226055e58c6e229"
-    },
-    {
-      "sha": "be57e5cf462bfe33c02c691e8a15d065a0ec4860",
-      "shortSha": "be57e5c",
-      "repo": "Monica-Pass/Monica",
-      "message": "fix(android): observe locale for transfer rollback warnings [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T08:53:18Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/be57e5cf462bfe33c02c691e8a15d065a0ec4860"
-    },
-    {
-      "sha": "f93334843cca82e01cf3f675d87b7651306e9f94",
-      "shortSha": "f933348",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview bottom settings search while preserving original home list [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T08:33:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f93334843cca82e01cf3f675d87b7651306e9f94"
     },
     {
       "sha": "7761289b72a66631ee5f71e601c0e0bed70ece4c",
