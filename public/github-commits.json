@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T10:42:23.121Z",
+  "generatedAt": "2026-12-09T11:08:16.912Z",
   "range": {
     "from": "2025-12-10",
     "to": "2026-12-09"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-09",
-      "count": 37
+      "count": 39
     }
   ],
   "latest": [
+    {
+      "sha": "efaa16a4844b3f280de997a0253dbd857f855e77",
+      "shortSha": "efaa16a",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Upgrade Material 3 Expressive web components",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T11:03:27Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/efaa16a4844b3f280de997a0253dbd857f855e77"
+    },
+    {
+      "sha": "d449cf25b93ae683f30360cd3e97634f42d45d0d",
+      "shortSha": "d449cf2",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preserve emoji icons on Bitwarden transfers and honor screenshot settings [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T10:43:46Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d449cf25b93ae683f30360cd3e97634f42d45d0d"
+    },
     {
       "sha": "f9947cbaab5a490eafad58b8edac8300d568c673",
       "shortSha": "f9947cb",
@@ -1682,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/042a60dca4ea133406f745e5e836fa7d7ebf8fba"
     },
     {
-      "sha": "0ce89baf2b9e26a541a2b929694516283ab11967",
-      "shortSha": "0ce89ba",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview a compact Support Author page [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T06:38:19Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0ce89baf2b9e26a541a2b929694516283ab11967"
-    },
-    {
       "sha": "b989613a0d68263148dad69243acb2f6b7c3a647",
       "shortSha": "b989613",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T17:19:12Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4dc7316d69a0e56d4b3022d91d570a2d14bc22fa"
-    },
-    {
-      "sha": "43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb",
-      "shortSha": "43c7f4c",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Align Firefox acceptance with the current context menu",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:27:06Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
