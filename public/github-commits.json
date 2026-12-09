@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T00:59:17.553Z",
+  "generatedAt": "2026-12-09T03:50:36.752Z",
   "range": {
     "from": "2025-12-10",
     "to": "2026-12-09"
@@ -1477,10 +1477,60 @@
     },
     {
       "date": "2026-12-09",
-      "count": 2
+      "count": 7
     }
   ],
   "latest": [
+    {
+      "sha": "5956a5fc42d73368dda625bdcdbb387d39fc9cec",
+      "shortSha": "5956a5f",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Polish the vault workspace and slide in item sheets",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T03:49:44Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/5956a5fc42d73368dda625bdcdbb387d39fc9cec"
+    },
+    {
+      "sha": "fd923e2dfb5b851fa6f7f1367255e2c389dfc438",
+      "shortSha": "fd923e2",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Animate shared elements in the Security Analysis pull card [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T03:46:05Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/fd923e2dfb5b851fa6f7f1367255e2c389dfc438"
+    },
+    {
+      "sha": "43b7308527dd0478f813de147678fdf8d6e2ce41",
+      "shortSha": "43b7308",
+      "repo": "Monica-Pass/Monica",
+      "message": "Animate shared elements in the Security Analysis pull card [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T03:46:03Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/43b7308527dd0478f813de147678fdf8d6e2ce41"
+    },
+    {
+      "sha": "4a67d4c4d22285a408421a0bf8d5a0d947522e91",
+      "shortSha": "4a67d4c",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix security analysis pull card height jump [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T03:28:30Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4a67d4c4d22285a408421a0bf8d5a0d947522e91"
+    },
+    {
+      "sha": "00ee59f09b0412f55b332a8fc94ca9954370bc83",
+      "shortSha": "00ee59f",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix security analysis pull card height jump [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T03:28:24Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/00ee59f09b0412f55b332a8fc94ca9954370bc83"
+    },
     {
       "sha": "6fc60ebcd1099247d755155038a0314f3f4e041b",
       "shortSha": "6fc60eb",
@@ -1612,26 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8fc6076b2cc960f2ab643773c622eff22892a6fc"
     },
     {
-      "sha": "e09e0d5d9c5338d2107bba6fd0d023df9353f2df",
-      "shortSha": "e09e0d5",
-      "repo": "Monica-Pass/Monica",
-      "message": "feat(bitwarden): support authenticated Type 7 and sealed documents [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T13:37:15Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e09e0d5d9c5338d2107bba6fd0d023df9353f2df"
-    },
-    {
-      "sha": "dbdaeaba0f0e7dcfbbc8adb43dd7f5e19eec9b73",
-      "shortSha": "dbdaeab",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: smooth preview search docking across IME height changes [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T13:18:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/dbdaeaba0f0e7dcfbbc8adb43dd7f5e19eec9b73"
-    },
-    {
       "sha": "468efc683932bd22481687d80e1bf82a90513a0d",
       "shortSha": "468efc6",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1702,26 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e05876ac781dd1b4bead165163e2563fabe9b296"
     },
     {
-      "sha": "c8261f0f13577eef3f1b5ff2144f246560dba93e",
-      "shortSha": "c8261f0",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign hardware security key page and apply interface scaling",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T06:59:48Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c8261f0f13577eef3f1b5ff2144f246560dba93e"
-    },
-    {
-      "sha": "b7b17242df8d6f1006c4498217c0fc568fd300bf",
-      "shortSha": "b7b1724",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "fix(autofill): return notification users to framework fill",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T06:05:21Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b7b17242df8d6f1006c4498217c0fc568fd300bf"
-    },
-    {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
       "shortSha": "18bec59",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T14:19:17Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ad38e166583095baa0c35999ef33499b24a6d5ac"
-    },
-    {
-      "sha": "6faf414a43781bed11793391b5724cb81b45117b",
-      "shortSha": "6faf414",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Support Android 333 Passkey extension material and verify retained upgrades",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T13:55:16Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6faf414a43781bed11793391b5724cb81b45117b"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
