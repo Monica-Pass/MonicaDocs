@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T12:16:22.107Z",
+  "generatedAt": "2026-12-09T13:16:40.714Z",
   "range": {
     "from": "2025-12-10",
     "to": "2026-12-09"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-09",
-      "count": 42
+      "count": 45
     }
   ],
   "latest": [
+    {
+      "sha": "53b9013116f9545c382576c5ce7a84f0baad9817",
+      "shortSha": "53b9013",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Refine extension export, backup, and compact UI",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T13:15:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/53b9013116f9545c382576c5ce7a84f0baad9817"
+    },
+    {
+      "sha": "0ae0128091230c30d530f5f5d7ada122a1e2ddbc",
+      "shortSha": "0ae0128",
+      "repo": "Monica-Pass/Monica",
+      "message": "Review linked notes and allow verified Bitwarden return transfers [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T12:33:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/0ae0128091230c30d530f5f5d7ada122a1e2ddbc"
+    },
+    {
+      "sha": "639dcc14cbf6cfbeb24a5c977278c54b457a170a",
+      "shortSha": "639dcc1",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Review linked notes and allow verified Bitwarden return transfers",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T12:32:13Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/639dcc14cbf6cfbeb24a5c977278c54b457a170a"
+    },
     {
       "sha": "c35e3e7c6040de60ff5dc531b472dd209716d927",
       "shortSha": "c35e3e7",
@@ -1722,16 +1752,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c952dedad680869b45b1e3e97393a148a8a63cbf"
     },
     {
-      "sha": "042a60dca4ea133406f745e5e836fa7d7ebf8fba",
-      "shortSha": "042a60d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Wait for the settings search control before checking Back navigation [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T06:45:12Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/042a60dca4ea133406f745e5e836fa7d7ebf8fba"
-    },
-    {
       "sha": "b989613a0d68263148dad69243acb2f6b7c3a647",
       "shortSha": "b989613",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1740,16 +1760,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T05:32:38Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b989613a0d68263148dad69243acb2f6b7c3a647"
-    },
-    {
-      "sha": "9340115f7e86554436fe255d7f6e7a30c3d05794",
-      "shortSha": "9340115",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Smooth multi-database selector height changes [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T04:40:23Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9340115f7e86554436fe255d7f6e7a30c3d05794"
     },
     {
       "sha": "5956a5fc42d73368dda625bdcdbb387d39fc9cec",
@@ -1770,16 +1780,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-08T18:05:21Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4afb214321f1aadb22f0511edb300626525e4205"
-    },
-    {
-      "sha": "468efc683932bd22481687d80e1bf82a90513a0d",
-      "shortSha": "468efc6",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Preserve pending Bitwarden writes across partial sync reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T09:59:57Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/468efc683932bd22481687d80e1bf82a90513a0d"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
