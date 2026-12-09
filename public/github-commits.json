@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T11:08:16.912Z",
+  "generatedAt": "2026-12-09T11:27:23.367Z",
   "range": {
     "from": "2025-12-10",
     "to": "2026-12-09"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-09",
-      "count": 39
+      "count": 40
     }
   ],
   "latest": [
+    {
+      "sha": "38f377265a75bb54c45a4bc10a3d559b4e21715b",
+      "shortSha": "38f3772",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Update bundled Material Symbols to 0.50.0",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T11:25:57Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38f377265a75bb54c45a4bc10a3d559b4e21715b"
+    },
     {
       "sha": "efaa16a4844b3f280de997a0253dbd857f855e77",
       "shortSha": "efaa16a",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-06T10:30:53Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/18bec599d656bf749304e65f040bcee52f5ae1ea"
-    },
-    {
-      "sha": "4dc7316d69a0e56d4b3022d91d570a2d14bc22fa",
-      "shortSha": "4dc7316",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Document 1.0.107 release verification and align nearby test label",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T17:19:12Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4dc7316d69a0e56d4b3022d91d570a2d14bc22fa"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
