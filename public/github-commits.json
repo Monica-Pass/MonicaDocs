@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T10:14:54.036Z",
+  "generatedAt": "2026-12-09T10:42:23.121Z",
   "range": {
     "from": "2025-12-10",
     "to": "2026-12-09"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-09",
-      "count": 35
+      "count": 37
     }
   ],
   "latest": [
+    {
+      "sha": "f9947cbaab5a490eafad58b8edac8300d568c673",
+      "shortSha": "f9947cb",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Match Wi-Fi pairing button shapes to Material 3",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T10:41:45Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f9947cbaab5a490eafad58b8edac8300d568c673"
+    },
+    {
+      "sha": "1a95f34be1da465ef37acec743414a61b0235e86",
+      "shortSha": "1a95f34",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Preserve emoji icons on Bitwarden transfers and honor screenshot settings",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T10:38:26Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1a95f34be1da465ef37acec743414a61b0235e86"
+    },
     {
       "sha": "242d2750659db298b11c8e836034373221ebede5",
       "shortSha": "242d275",
@@ -1692,16 +1712,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9340115f7e86554436fe255d7f6e7a30c3d05794"
     },
     {
-      "sha": "ed114abbe78cc3882caad0c5c4fc0f6dd6d9f138",
-      "shortSha": "ed114ab",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Animate Settings search result list changes [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T04:28:32Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ed114abbe78cc3882caad0c5c4fc0f6dd6d9f138"
-    },
-    {
       "sha": "5956a5fc42d73368dda625bdcdbb387d39fc9cec",
       "shortSha": "5956a5f",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-05T15:27:06Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/43c7f4c8d46f0f8c5bc5206e06c660d3780bb3fb"
-    },
-    {
-      "sha": "c579616a199e02a4ae8b53ec318e260ad65f9d80",
-      "shortSha": "c579616",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Prepare extension 1.0.107 release",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-05T15:24:48Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c579616a199e02a4ae8b53ec318e260ad65f9d80"
     },
     {
       "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
