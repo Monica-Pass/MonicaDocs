@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-08T18:06:29.629Z",
+  "generatedAt": "2026-12-09T00:59:17.553Z",
   "range": {
-    "from": "2025-12-09",
-    "to": "2026-12-08"
+    "from": "2025-12-10",
+    "to": "2026-12-09"
   },
   "activity": [
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
     {
       "date": "2025-12-10",
       "count": 0
@@ -1477,10 +1473,54 @@
     },
     {
       "date": "2026-12-08",
-      "count": 30
+      "count": 32
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2
     }
   ],
   "latest": [
+    {
+      "sha": "6fc60ebcd1099247d755155038a0314f3f4e041b",
+      "shortSha": "6fc60eb",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "docs: record Android 334 upgrade and release acceptance",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T00:58:33Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6fc60ebcd1099247d755155038a0314f3f4e041b"
+    },
+    {
+      "sha": "8abce93ea8f05db03d6373a807a520f0dc75ce2c",
+      "shortSha": "8abce93",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: record Android 334 upgrade and release acceptance",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-09T00:58:32Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8abce93ea8f05db03d6373a807a520f0dc75ce2c"
+    },
+    {
+      "sha": "96b8b7c769f7620c3fafdd9b578e6dd277d68e81",
+      "shortSha": "96b8b7c",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Integrate Android detail, search, vault and transfer motion",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T23:05:16Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/96b8b7c769f7620c3fafdd9b578e6dd277d68e81"
+    },
+    {
+      "sha": "8e2ffb96d26323eb97bbcf269bbdc5a91c873ab4",
+      "shortSha": "8e2ffb9",
+      "repo": "Monica-Pass/Monica",
+      "message": "Integrate Android detail, search, vault and transfer motion [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-08T23:05:14Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8e2ffb96d26323eb97bbcf269bbdc5a91c873ab4"
+    },
     {
       "sha": "4afb214321f1aadb22f0511edb300626525e4205",
       "shortSha": "4afb214",
@@ -1592,26 +1632,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/dbdaeaba0f0e7dcfbbc8adb43dd7f5e19eec9b73"
     },
     {
-      "sha": "1faa9534049258bebc857a39ce127179857afd6e",
-      "shortSha": "1faa953",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview expressive code sheet and smooth dialog expansion",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T12:25:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/1faa9534049258bebc857a39ce127179857afd6e"
-    },
-    {
-      "sha": "616f337fbcbb92277fa2798ff4b69d1e28d13a22",
-      "shortSha": "616f337",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview cross-vault compatibility preservation dialog [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T10:57:02Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/616f337fbcbb92277fa2798ff4b69d1e28d13a22"
-    },
-    {
       "sha": "468efc683932bd22481687d80e1bf82a90513a0d",
       "shortSha": "468efc6",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1700,26 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-07T06:05:21Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b7b17242df8d6f1006c4498217c0fc568fd300bf"
-    },
-    {
-      "sha": "89352df7cfe8b85db8fbd87e3d80edd5a6d6493e",
-      "shortSha": "89352df",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix autofill field boundaries and OTP type inference after session audit",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-07T04:44:16Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/89352df7cfe8b85db8fbd87e3d80edd5a6d6493e"
-    },
-    {
-      "sha": "57dfe1026d010d7b387727e57ed776771609d131",
-      "shortSha": "57dfe10",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "fix(autofill): isolate card fields and reject readonly targets",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-06T17:27:36Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/57dfe1026d010d7b387727e57ed776771609d131"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
