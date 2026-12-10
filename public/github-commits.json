@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-09T19:35:46.568Z",
+  "generatedAt": "2026-12-10T05:41:54.966Z",
   "range": {
-    "from": "2025-12-10",
-    "to": "2026-12-09"
+    "from": "2025-12-11",
+    "to": "2026-12-10"
   },
   "activity": [
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
     {
       "date": "2025-12-11",
       "count": 0
@@ -1478,9 +1474,153 @@
     {
       "date": "2026-12-09",
       "count": 56
+    },
+    {
+      "date": "2026-12-10",
+      "count": 14
     }
   ],
   "latest": [
+    {
+      "sha": "c5d038fe6cbd96041ba0aa8be56fe8a5315516d9",
+      "shortSha": "c5d038f",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Use tonal surfaces in the extension toolbar popup",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T05:41:23Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c5d038fe6cbd96041ba0aa8be56fe8a5315516d9"
+    },
+    {
+      "sha": "f0042d7be004f00ed062453c50764269f7877441",
+      "shortSha": "f0042d7",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-10T03:12:00Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f0042d7be004f00ed062453c50764269f7877441"
+    },
+    {
+      "sha": "064f5c0c7cbae97050e14abe27b955fd5603c48c",
+      "shortSha": "064f5c0",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Release F-Droid 1.0.334",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T03:06:03Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/064f5c0c7cbae97050e14abe27b955fd5603c48c"
+    },
+    {
+      "sha": "c7420d0f5407130d185c0ec19155b259d8dd0bed",
+      "shortSha": "c7420d0",
+      "repo": "Monica-Pass/Monica",
+      "message": "Release Android 1.0.334 [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T03:05:51Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c7420d0f5407130d185c0ec19155b259d8dd0bed"
+    },
+    {
+      "sha": "fa1f5c7869f1def3afa21c77def039ee4c55c3a2",
+      "shortSha": "fa1f5c7",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Organize the 1.0.334 Android release notes by feature",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T02:57:23Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/fa1f5c7869f1def3afa21c77def039ee4c55c3a2"
+    },
+    {
+      "sha": "6def63b2595bd1d8bce3dcbe60fec299323d0c06",
+      "shortSha": "6def63b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Organize the 1.0.334 Android release notes by feature [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T02:57:08Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6def63b2595bd1d8bce3dcbe60fec299323d0c06"
+    },
+    {
+      "sha": "861c857f0c97df9dbd19ecb2e030663e73bd641a",
+      "shortSha": "861c857",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Stop flashing a file icon before password attachment photos",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T02:24:05Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/861c857f0c97df9dbd19ecb2e030663e73bd641a"
+    },
+    {
+      "sha": "80b86a2ef4250755879d2476875381ae2499035b",
+      "shortSha": "80b86a2",
+      "repo": "Monica-Pass/Monica",
+      "message": "Stop flashing a file icon before password attachment photos [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T02:23:46Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/80b86a2ef4250755879d2476875381ae2499035b"
+    },
+    {
+      "sha": "a782ba0a971b8457b371d98b215bd4ecbed42718",
+      "shortSha": "a782ba0",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Give detail actions, create buttons and settings search touch feedback",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T01:32:30Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a782ba0a971b8457b371d98b215bd4ecbed42718"
+    },
+    {
+      "sha": "6581d4be74043c90a923556936bc48ce1e8514fd",
+      "shortSha": "6581d4b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Give detail actions, create buttons and settings search touch feedback [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T01:32:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6581d4be74043c90a923556936bc48ce1e8514fd"
+    },
+    {
+      "sha": "3d86c1de0525b9871ceaffd1d8f4b8fb7b415eb4",
+      "shortSha": "3d86c1d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Use the list transition when opening and leaving the password editor",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T00:57:03Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/3d86c1de0525b9871ceaffd1d8f4b8fb7b415eb4"
+    },
+    {
+      "sha": "6e73cfb7fb8995efe6750f33736b07dcea3f9ca3",
+      "shortSha": "6e73cfb",
+      "repo": "Monica-Pass/Monica",
+      "message": "Use the list transition when opening and leaving the password editor [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T00:56:54Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6e73cfb7fb8995efe6750f33736b07dcea3f9ca3"
+    },
+    {
+      "sha": "f8f23132f6309f4d453e78b7a44fb3afcbb28a41",
+      "shortSha": "f8f2313",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Keep the complete password detail visible when returning from Edit",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T00:16:57Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f8f23132f6309f4d453e78b7a44fb3afcbb28a41"
+    },
+    {
+      "sha": "b0b336fcf849c5b1f6dd8d1e84e62bb9dde83d6f",
+      "shortSha": "b0b336f",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep the complete password detail visible when returning from Edit [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T00:16:48Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b0b336fcf849c5b1f6dd8d1e84e62bb9dde83d6f"
+    },
     {
       "sha": "55241de1ded1ce2e910fd2037bbe98328849bd0d",
       "shortSha": "55241de",
@@ -1542,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/b78c5dcdeab0509d90c01ee074ca3695e565040f"
     },
     {
-      "sha": "396f4f91c2c4118310be2bdb6b223128bfa5cbe0",
-      "shortSha": "396f4f9",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-09T15:00:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/396f4f91c2c4118310be2bdb6b223128bfa5cbe0"
-    },
-    {
       "sha": "4dcbe0ab7cae746d5a28dc138632588e4386ecbd",
       "shortSha": "4dcbe0a",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1560,16 +1690,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T14:25:01Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4dcbe0ab7cae746d5a28dc138632588e4386ecbd"
-    },
-    {
-      "sha": "d74a173f5f14e4e2f2848673676f06d36a7504ed",
-      "shortSha": "d74a173",
-      "repo": "Monica-Pass/Monica",
-      "message": "Wait for account groups before displaying the password editor [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T14:23:52Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/d74a173f5f14e4e2f2848673676f06d36a7504ed"
     },
     {
       "sha": "95ceeb7864c986c061509266667e7eab6046e1b9",
@@ -1582,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/95ceeb7864c986c061509266667e7eab6046e1b9"
     },
     {
-      "sha": "6cbfd5df2292329a58d7eba0d30da179046ed3ee",
-      "shortSha": "6cbfd5d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix incomplete copies and unsafe ownership changes in batch vault transfers [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T13:52:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/6cbfd5df2292329a58d7eba0d30da179046ed3ee"
-    },
-    {
       "sha": "53b9013116f9545c382576c5ce7a84f0baad9817",
       "shortSha": "53b9013",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1600,26 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T13:15:56Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/53b9013116f9545c382576c5ce7a84f0baad9817"
-    },
-    {
-      "sha": "0ae0128091230c30d530f5f5d7ada122a1e2ddbc",
-      "shortSha": "0ae0128",
-      "repo": "Monica-Pass/Monica",
-      "message": "Review linked notes and allow verified Bitwarden return transfers [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T12:33:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0ae0128091230c30d530f5f5d7ada122a1e2ddbc"
-    },
-    {
-      "sha": "639dcc14cbf6cfbeb24a5c977278c54b457a170a",
-      "shortSha": "639dcc1",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Review linked notes and allow verified Bitwarden return transfers",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T12:32:13Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/639dcc14cbf6cfbeb24a5c977278c54b457a170a"
     },
     {
       "sha": "c35e3e7c6040de60ff5dc531b472dd209716d927",
@@ -1662,16 +1752,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/efaa16a4844b3f280de997a0253dbd857f855e77"
     },
     {
-      "sha": "d449cf25b93ae683f30360cd3e97634f42d45d0d",
-      "shortSha": "d449cf2",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preserve emoji icons on Bitwarden transfers and honor screenshot settings [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T10:43:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/d449cf25b93ae683f30360cd3e97634f42d45d0d"
-    },
-    {
       "sha": "f9947cbaab5a490eafad58b8edac8300d568c673",
       "shortSha": "f9947cb",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1680,16 +1760,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T10:41:45Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f9947cbaab5a490eafad58b8edac8300d568c673"
-    },
-    {
-      "sha": "1a95f34be1da465ef37acec743414a61b0235e86",
-      "shortSha": "1a95f34",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Preserve emoji icons on Bitwarden transfers and honor screenshot settings",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T10:38:26Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1a95f34be1da465ef37acec743414a61b0235e86"
     },
     {
       "sha": "242d2750659db298b11c8e836034373221ebede5",
@@ -1712,66 +1782,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/7178e99eca5cddb09b6a9033215a64b1ee2b1c6b"
     },
     {
-      "sha": "87f7f5fd23ea6117779a2f3686842234a3dbfca2",
-      "shortSha": "87f7f5f",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Add a donation methods page to Android settings",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T09:46:55Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/87f7f5fd23ea6117779a2f3686842234a3dbfca2"
-    },
-    {
-      "sha": "7b9884e363eeead3eb2d48db7e17ec517f8430cb",
-      "shortSha": "7b9884e",
-      "repo": "Monica-Pass/Monica",
-      "message": "Add a donation methods page to Android settings [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T09:46:45Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7b9884e363eeead3eb2d48db7e17ec517f8430cb"
-    },
-    {
-      "sha": "2bbc7bfc70ae4b120539cc07c81afa392b0b34d4",
-      "shortSha": "2bbc7bf",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Remove About update row descriptions [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T09:22:00Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2bbc7bfc70ae4b120539cc07c81afa392b0b34d4"
-    },
-    {
-      "sha": "8dee26f89e4d05c1b33c2a3c37d242ba4418fd71",
-      "shortSha": "8dee26f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Remove About update row descriptions [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T09:21:50Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/8dee26f89e4d05c1b33c2a3c37d242ba4418fd71"
-    },
-    {
-      "sha": "9b2bbca7f62f1100e536c10548d1e857ad5271cf",
-      "shortSha": "9b2bbca",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Record local password and 333 in-place upgrade verification [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T08:37:46Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9b2bbca7f62f1100e536c10548d1e857ad5271cf"
-    },
-    {
-      "sha": "6e6d7572aad9033a897ecd9aae0bbd5eb6ec1b8c",
-      "shortSha": "6e6d757",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Remove the unreleased Argon2id profile from local master passwords",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T08:23:26Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6e6d7572aad9033a897ecd9aae0bbd5eb6ec1b8c"
-    },
-    {
       "sha": "5956a5fc42d73368dda625bdcdbb387d39fc9cec",
       "shortSha": "5956a5f",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T03:49:44Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/5956a5fc42d73368dda625bdcdbb387d39fc9cec"
-    },
-    {
-      "sha": "4afb214321f1aadb22f0511edb300626525e4205",
-      "shortSha": "4afb214",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Improve extension dialog and popup usability",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-08T18:05:21Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4afb214321f1aadb22f0511edb300626525e4205"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
