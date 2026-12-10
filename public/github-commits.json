@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-10T09:47:52.374Z",
+  "generatedAt": "2026-12-10T10:40:52.472Z",
   "range": {
     "from": "2025-12-11",
     "to": "2026-12-10"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-10",
-      "count": 17
+      "count": 18
     }
   ],
   "latest": [
+    {
+      "sha": "ee777d6729cbde7026ed7d098af14e08ba41d45e",
+      "shortSha": "ee777d6",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Import code images and preview OTP in credential drafts",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T10:40:20Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/ee777d6729cbde7026ed7d098af14e08ba41d45e"
+    },
     {
       "sha": "2f47457f389bc48fe5d3d263cca716ae31e05fe9",
       "shortSha": "2f47457",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T11:03:27Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/efaa16a4844b3f280de997a0253dbd857f855e77"
-    },
-    {
-      "sha": "f9947cbaab5a490eafad58b8edac8300d568c673",
-      "shortSha": "f9947cb",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Match Wi-Fi pairing button shapes to Material 3",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T10:41:45Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f9947cbaab5a490eafad58b8edac8300d568c673"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
