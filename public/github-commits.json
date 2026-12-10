@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-10T08:24:54.708Z",
+  "generatedAt": "2026-12-10T09:47:52.374Z",
   "range": {
     "from": "2025-12-11",
     "to": "2026-12-10"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-10",
-      "count": 16
+      "count": 17
     }
   ],
   "latest": [
+    {
+      "sha": "2f47457f389bc48fe5d3d263cca716ae31e05fe9",
+      "shortSha": "2f47457",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Configure inline authenticators in the password editor",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-10T09:47:15Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2f47457f389bc48fe5d3d263cca716ae31e05fe9"
+    },
     {
       "sha": "2f9860b45cfb95d83efd08ab92fb00f82bb531db",
       "shortSha": "2f9860b",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T10:41:45Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f9947cbaab5a490eafad58b8edac8300d568c673"
-    },
-    {
-      "sha": "242d2750659db298b11c8e836034373221ebede5",
-      "shortSha": "242d275",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Use Material 3 components for Wi-Fi pairing",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T10:14:25Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/242d2750659db298b11c8e836034373221ebede5"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
