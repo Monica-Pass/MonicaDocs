@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T11:42:24.048Z",
+  "generatedAt": "2026-12-11T12:06:17.823Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-11",
-      "count": 26
+      "count": 27
     }
   ],
   "latest": [
+    {
+      "sha": "6715e559881204e1968ff5a76e7457860bf42bd2",
+      "shortSha": "6715e55",
+      "repo": "Monica-Pass/Monica",
+      "message": "Give the Quick Setup preview expressive step transitions",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T12:05:48Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6715e559881204e1968ff5a76e7457860bf42bd2"
+    },
     {
       "sha": "8835fd167c130f1052470815fdc675f1b87b4cdc",
       "shortSha": "8835fd1",
@@ -1650,16 +1660,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T04:40:05Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c7e27748c3d26caa97dddf3d87725c1c0371071d"
-    },
-    {
-      "sha": "712d6e867a24389d619c368ff8cc2d361e7bf0f5",
-      "shortSha": "712d6e8",
-      "repo": "Monica-Pass/Monica",
-      "message": "Isolate unreadable Bitwarden records and safely prune large snapshots [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T04:40:03Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/712d6e867a24389d619c368ff8cc2d361e7bf0f5"
     },
     {
       "sha": "ee4295e160176a4209bdb6cca7cf9db99db1da54",
