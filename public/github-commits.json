@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T09:13:28.803Z",
+  "generatedAt": "2026-12-11T10:04:29.756Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-11",
-      "count": 20
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "976fd5d5e4dc30a13489aed3930ea1aee43aa4c6",
+      "shortSha": "976fd5d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Open each saved website separately in Android password details",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T10:03:54Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/976fd5d5e4dc30a13489aed3930ea1aee43aa4c6"
+    },
     {
       "sha": "b669eb7e67c9c16319685f7f62e72e4cb2ebb5c2",
       "shortSha": "b669eb7",
@@ -1650,16 +1660,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T01:33:26Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5322d31c23f63523ffa6a2174a2760341ec5f881"
-    },
-    {
-      "sha": "656c3e508585d5b9899ae6f23f84b9c2ef03ed9d",
-      "shortSha": "656c3e5",
-      "repo": "Monica-Pass/Monica",
-      "message": "Set the Android 1.0.335 codename to Ononoki Yotsugi [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T01:33:25Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/656c3e508585d5b9899ae6f23f84b9c2ef03ed9d"
     },
     {
       "sha": "9562a4b72ab1fe8ff5633bd7aa528094e4844357",
