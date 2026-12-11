@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T16:47:21.380Z",
+  "generatedAt": "2026-12-11T17:27:57.567Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 39
+      "count": 41
     }
   ],
   "latest": [
+    {
+      "sha": "d98bf108d28a99b6b3293413a67b8cc7a0459bab",
+      "shortSha": "d98bf10",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Refine autofill menu corners and show linked app icons",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T17:27:35Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d98bf108d28a99b6b3293413a67b8cc7a0459bab"
+    },
+    {
+      "sha": "a071f195bce6e826638fe15c2dc13fefc2f2a046",
+      "shortSha": "a071f19",
+      "repo": "Monica-Pass/Monica",
+      "message": "Refine autofill menu corners and show linked app icons",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T17:27:27Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a071f195bce6e826638fe15c2dc13fefc2f2a046"
+    },
     {
       "sha": "4fe9ba22ea1f723f9ed1842663c1535393991cb3",
       "shortSha": "4fe9ba2",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e8710d662fc201d14b2ed41ffc83e53226756fb2"
     },
     {
-      "sha": "976fd5d5e4dc30a13489aed3930ea1aee43aa4c6",
-      "shortSha": "976fd5d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Open each saved website separately in Android password details",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T10:03:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/976fd5d5e4dc30a13489aed3930ea1aee43aa4c6"
-    },
-    {
       "sha": "50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750",
       "shortSha": "50e5a74",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T07:58:03Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/647cbfb8f54e7db472200feaf7e5be09469e228d"
-    },
-    {
-      "sha": "f52a9e5e19fec02e517084185f423c4873580b24",
-      "shortSha": "f52a9e5",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep MDBX edits and attachments in sync over unreliable WebDAV connections",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T07:16:06Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f52a9e5e19fec02e517084185f423c4873580b24"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
