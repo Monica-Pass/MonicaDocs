@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T10:14:13.399Z",
+  "generatedAt": "2026-12-11T11:02:58.912Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 23
+      "count": 25
     }
   ],
   "latest": [
+    {
+      "sha": "13380a9e8abc68b4802e6a28e5e0427e4a4c800b",
+      "shortSha": "13380a9",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix recurring Passwords page crashes on stale KeePass folders",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T11:02:37Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/13380a9e8abc68b4802e6a28e5e0427e4a4c800b"
+    },
+    {
+      "sha": "a864b575af6914878f80b132a0f398d8c141451a",
+      "shortSha": "a864b57",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix recurring Passwords page crashes on stale KeePass folders",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T11:02:29Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a864b575af6914878f80b132a0f398d8c141451a"
+    },
     {
       "sha": "bdccde2d2268128567d37d65884b3f863d2cc936",
       "shortSha": "bdccde2",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b5fce4137ebada9f8b67b0bf7410bde9a6f6e3f9"
     },
     {
-      "sha": "7c239f56a806ae2f65a0ccbba3e29d27b4cfdf8f",
-      "shortSha": "7c239f5",
-      "repo": "Monica-Pass/Monica",
-      "message": "Match Edge autofill to the active website [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T02:41:32Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7c239f56a806ae2f65a0ccbba3e29d27b4cfdf8f"
-    },
-    {
       "sha": "5322d31c23f63523ffa6a2174a2760341ec5f881",
       "shortSha": "5322d31",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T01:20:38Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9562a4b72ab1fe8ff5633bd7aa528094e4844357"
-    },
-    {
-      "sha": "8762d27c94dab4bc5eeb348b76794ed0cf262a21",
-      "shortSha": "8762d27",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Enable WebAuthn PRF when registering software passkeys",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T19:13:47Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8762d27c94dab4bc5eeb348b76794ed0cf262a21"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
