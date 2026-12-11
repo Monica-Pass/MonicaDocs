@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T12:06:17.823Z",
+  "generatedAt": "2026-12-11T12:11:33.474Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 27
+      "count": 29
     }
   ],
   "latest": [
+    {
+      "sha": "e0d8fe213c58d757696ee08d497beb7aaae3530d",
+      "shortSha": "e0d8fe2",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix interrupted passkey registration and honor credential exclusions (#206)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T12:11:09Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e0d8fe213c58d757696ee08d497beb7aaae3530d"
+    },
+    {
+      "sha": "a23ec0a3da187d5d0e2afa7cf5af61d4e7a17697",
+      "shortSha": "a23ec0a",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix interrupted passkey registration and honor credential exclusions (#206)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T12:11:02Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a23ec0a3da187d5d0e2afa7cf5af61d4e7a17697"
+    },
     {
       "sha": "6715e559881204e1968ff5a76e7457860bf42bd2",
       "shortSha": "6715e55",
@@ -1642,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/136befccf60c890fbfcdc388c2b003365ea3a578"
     },
     {
-      "sha": "be1c407a26d019535c163f2db7d76bc6f087e253",
-      "shortSha": "be1c407",
-      "repo": "Monica-Pass/Monica",
-      "message": "ci(android): run checks for the Bitwarden sync fixes",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T04:49:44Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/be1c407a26d019535c163f2db7d76bc6f087e253"
-    },
-    {
       "sha": "c7e27748c3d26caa97dddf3d87725c1c0371071d",
       "shortSha": "c7e2774",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T01:33:26Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5322d31c23f63523ffa6a2174a2760341ec5f881"
-    },
-    {
-      "sha": "9562a4b72ab1fe8ff5633bd7aa528094e4844357",
-      "shortSha": "9562a4b",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Make passkey PRF opt-in and block lossy transfers",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T01:20:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9562a4b72ab1fe8ff5633bd7aa528094e4844357"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
