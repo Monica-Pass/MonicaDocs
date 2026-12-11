@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T11:02:58.912Z",
+  "generatedAt": "2026-12-11T11:42:24.048Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-11",
-      "count": 25
+      "count": 26
     }
   ],
   "latest": [
+    {
+      "sha": "8835fd167c130f1052470815fdc675f1b87b4cdc",
+      "shortSha": "8835fd1",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign the Android Quick Setup preview around Monica settings",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T11:41:50Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8835fd167c130f1052470815fdc675f1b87b4cdc"
+    },
     {
       "sha": "13380a9e8abc68b4802e6a28e5e0427e4a4c800b",
       "shortSha": "13380a9",
@@ -1660,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T03:23:47Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ee4295e160176a4209bdb6cca7cf9db99db1da54"
-    },
-    {
-      "sha": "8345b115dfa31897a848ba185b22328f2cf30818",
-      "shortSha": "8345b11",
-      "repo": "Monica-Pass/Monica",
-      "message": "Read Bitwarden password history timestamps with numeric offsets [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T03:23:45Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/8345b115dfa31897a848ba185b22328f2cf30818"
     },
     {
       "sha": "b5fce4137ebada9f8b67b0bf7410bde9a6f6e3f9",
