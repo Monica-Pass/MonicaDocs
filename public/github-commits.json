@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T13:40:26.525Z",
+  "generatedAt": "2026-12-11T14:00:49.855Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 32
+      "count": 34
     }
   ],
   "latest": [
+    {
+      "sha": "00b8b50454ca80fab45a0f9901a87fa75a601602",
+      "shortSha": "00b8b50",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Integrate the grouped Android autofill and strong password design",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T14:00:34Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/00b8b50454ca80fab45a0f9901a87fa75a601602"
+    },
+    {
+      "sha": "f55384a8b65d03e02b7fc51cf24573b7c2447cb6",
+      "shortSha": "f55384a",
+      "repo": "Monica-Pass/Monica",
+      "message": "Integrate the grouped Android autofill and strong password design",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T13:56:54Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f55384a8b65d03e02b7fc51cf24573b7c2447cb6"
+    },
     {
       "sha": "f25c39850a6d4c833056d5b3786afdfaa01935e2",
       "shortSha": "f25c398",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f52a9e5e19fec02e517084185f423c4873580b24"
     },
     {
-      "sha": "66a036f31a13e5ba6e999f2b803075ebc502fb68",
-      "shortSha": "66a036f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep MDBX edits and attachments in sync over unreliable WebDAV connections",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T07:16:02Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/66a036f31a13e5ba6e999f2b803075ebc502fb68"
-    },
-    {
       "sha": "c7e27748c3d26caa97dddf3d87725c1c0371071d",
       "shortSha": "c7e2774",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T03:23:47Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ee4295e160176a4209bdb6cca7cf9db99db1da54"
-    },
-    {
-      "sha": "b5fce4137ebada9f8b67b0bf7410bde9a6f6e3f9",
-      "shortSha": "b5fce41",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Match Edge autofill to the active website",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T02:41:34Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b5fce4137ebada9f8b67b0bf7410bde9a6f6e3f9"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
