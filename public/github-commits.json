@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T14:00:49.855Z",
+  "generatedAt": "2026-12-11T14:16:38.050Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 34
+      "count": 36
     }
   ],
   "latest": [
+    {
+      "sha": "066333f7f28b70f868d007fe9c0212809a58535b",
+      "shortSha": "066333f",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Shorten password list customization labels and help",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T14:16:20Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/066333f7f28b70f868d007fe9c0212809a58535b"
+    },
+    {
+      "sha": "6ba741402e493ab609cc57a131502e2a14edaeff",
+      "shortSha": "6ba7414",
+      "repo": "Monica-Pass/Monica",
+      "message": "Shorten password list customization labels and help",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T14:16:06Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6ba741402e493ab609cc57a131502e2a14edaeff"
+    },
     {
       "sha": "00b8b50454ca80fab45a0f9901a87fa75a601602",
       "shortSha": "00b8b50",
@@ -1642,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750"
     },
     {
-      "sha": "68f3928bd4ba063bbfeeda1854b51ff8e44e79a1",
-      "shortSha": "68f3928",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign wallet details and flag expiring cards and documents",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T08:56:17Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/68f3928bd4ba063bbfeeda1854b51ff8e44e79a1"
-    },
-    {
       "sha": "09ab2b9dcbbcb37344d38c7b9472986c82783a1f",
       "shortSha": "09ab2b9",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T04:40:05Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c7e27748c3d26caa97dddf3d87725c1c0371071d"
-    },
-    {
-      "sha": "ee4295e160176a4209bdb6cca7cf9db99db1da54",
-      "shortSha": "ee4295e",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Read Bitwarden password history timestamps with numeric offsets",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T03:23:47Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ee4295e160176a4209bdb6cca7cf9db99db1da54"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
