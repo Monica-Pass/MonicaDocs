@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T12:11:33.474Z",
+  "generatedAt": "2026-12-11T13:40:26.525Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-11",
-      "count": 29
+      "count": 32
     }
   ],
   "latest": [
+    {
+      "sha": "f25c39850a6d4c833056d5b3786afdfaa01935e2",
+      "shortSha": "f25c398",
+      "repo": "Monica-Pass/Monica",
+      "message": "Expand the Android storage picker in place",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T13:39:55Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f25c39850a6d4c833056d5b3786afdfaa01935e2"
+    },
+    {
+      "sha": "ab4ca8dd351a467d35efc318e58300f27b302f3b",
+      "shortSha": "ab4ca8d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Expand the Android storage picker in place",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T13:21:27Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ab4ca8dd351a467d35efc318e58300f27b302f3b"
+    },
+    {
+      "sha": "b1a363d288695103a713792d22fc1d20fb87c3d2",
+      "shortSha": "b1a363d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Animate transitions between storage picker pages [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T12:26:48Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b1a363d288695103a713792d22fc1d20fb87c3d2"
+    },
     {
       "sha": "e0d8fe213c58d757696ee08d497beb7aaae3530d",
       "shortSha": "e0d8fe2",
@@ -1642,26 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/66a036f31a13e5ba6e999f2b803075ebc502fb68"
     },
     {
-      "sha": "a4de42324358fce13ede1b4326db85558677c391",
-      "shortSha": "a4de423",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview the existing autofill password suggestion [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T05:13:21Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/a4de42324358fce13ede1b4326db85558677c391"
-    },
-    {
-      "sha": "136befccf60c890fbfcdc388c2b003365ea3a578",
-      "shortSha": "136befc",
-      "repo": "Monica-Pass/Monica",
-      "message": "design: preview compact grouped autofill dropdown rows [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T04:51:43Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/136befccf60c890fbfcdc388c2b003365ea3a578"
-    },
-    {
       "sha": "c7e27748c3d26caa97dddf3d87725c1c0371071d",
       "shortSha": "c7e2774",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T02:41:34Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b5fce4137ebada9f8b67b0bf7410bde9a6f6e3f9"
-    },
-    {
-      "sha": "5322d31c23f63523ffa6a2174a2760341ec5f881",
-      "shortSha": "5322d31",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Set the Android 1.0.335 codename to Ononoki Yotsugi",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T01:33:26Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5322d31c23f63523ffa6a2174a2760341ec5f881"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
