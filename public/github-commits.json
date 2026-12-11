@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T08:57:05.056Z",
+  "generatedAt": "2026-12-11T09:13:28.803Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 18
+      "count": 20
     }
   ],
   "latest": [
+    {
+      "sha": "b669eb7e67c9c16319685f7f62e72e4cb2ebb5c2",
+      "shortSha": "b669eb7",
+      "repo": "Monica-Pass/Monica",
+      "message": "Align wallet field actions with the trailing edge",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T09:12:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b669eb7e67c9c16319685f7f62e72e4cb2ebb5c2"
+    },
+    {
+      "sha": "50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750",
+      "shortSha": "50e5a74",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Align wallet field actions with the trailing edge",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T09:12:48Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750"
+    },
     {
       "sha": "68f3928bd4ba063bbfeeda1854b51ff8e44e79a1",
       "shortSha": "68f3928",
@@ -1652,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9562a4b72ab1fe8ff5633bd7aa528094e4844357"
     },
     {
-      "sha": "18a9605c82eee55b22eca11a866becba69285f1f",
-      "shortSha": "18a9605",
-      "repo": "Monica-Pass/Monica",
-      "message": "Make passkey PRF opt-in and block lossy transfers [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T01:20:37Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/18a9605c82eee55b22eca11a866becba69285f1f"
-    },
-    {
       "sha": "8762d27c94dab4bc5eeb348b76794ed0cf262a21",
       "shortSha": "8762d27",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-10T16:57:08Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/eaef25774f9ff36834da58fa4bc0d86372fec914"
-    },
-    {
-      "sha": "165f9f66de5443562a5f085ed3fea8c51c47a78c",
-      "shortSha": "165f9f6",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Prepare F-Droid 1.0.335 development release notes",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T15:21:23Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/165f9f66de5443562a5f085ed3fea8c51c47a78c"
     },
     {
       "sha": "ee777d6729cbde7026ed7d098af14e08ba41d45e",
