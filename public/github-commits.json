@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T04:50:13.530Z",
+  "generatedAt": "2026-12-11T07:16:38.425Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-11",
-      "count": 11
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "f52a9e5e19fec02e517084185f423c4873580b24",
+      "shortSha": "f52a9e5",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Keep MDBX edits and attachments in sync over unreliable WebDAV connections",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T07:16:06Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f52a9e5e19fec02e517084185f423c4873580b24"
+    },
+    {
+      "sha": "66a036f31a13e5ba6e999f2b803075ebc502fb68",
+      "shortSha": "66a036f",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep MDBX edits and attachments in sync over unreliable WebDAV connections",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T07:16:02Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/66a036f31a13e5ba6e999f2b803075ebc502fb68"
+    },
+    {
+      "sha": "a4de42324358fce13ede1b4326db85558677c391",
+      "shortSha": "a4de423",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview the existing autofill password suggestion [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T05:13:21Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a4de42324358fce13ede1b4326db85558677c391"
+    },
+    {
+      "sha": "136befccf60c890fbfcdc388c2b003365ea3a578",
+      "shortSha": "136befc",
+      "repo": "Monica-Pass/Monica",
+      "message": "design: preview compact grouped autofill dropdown rows [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T04:51:43Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/136befccf60c890fbfcdc388c2b003365ea3a578"
+    },
     {
       "sha": "be1c407a26d019535c163f2db7d76bc6f087e253",
       "shortSha": "be1c407",
@@ -1612,16 +1652,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/8ed3e0cc6ea93a4825dfd6fd71c0f1c6c6638d10"
     },
     {
-      "sha": "3d615ec9d2ee3b2c30be20f45273db42b530c24b",
-      "shortSha": "3d615ec",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-10T18:56:38Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3d615ec9d2ee3b2c30be20f45273db42b530c24b"
-    },
-    {
       "sha": "7d1a7fe799c1299270bc2059c5e87663fa342ffd",
       "shortSha": "7d1a7fe",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1632,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7d1a7fe799c1299270bc2059c5e87663fa342ffd"
     },
     {
-      "sha": "2ad28042cbf320293b3cca6bddc20cbcfcf5f79d",
-      "shortSha": "2ad2804",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep the Android autofill picker visible after typing [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T17:59:26Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2ad28042cbf320293b3cca6bddc20cbcfcf5f79d"
-    },
-    {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
       "shortSha": "eaef257",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1650,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-10T16:57:08Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/eaef25774f9ff36834da58fa4bc0d86372fec914"
-    },
-    {
-      "sha": "da5c9085643fc1a7750555ee46b1aa17bd142633",
-      "shortSha": "da5c908",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-10T16:57:06Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/da5c9085643fc1a7750555ee46b1aa17bd142633"
     },
     {
       "sha": "165f9f66de5443562a5f085ed3fea8c51c47a78c",
@@ -1730,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-10T05:41:23Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c5d038fe6cbd96041ba0aa8be56fe8a5315516d9"
-    },
-    {
-      "sha": "064f5c0c7cbae97050e14abe27b955fd5603c48c",
-      "shortSha": "064f5c0",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Release F-Droid 1.0.334",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T03:06:03Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/064f5c0c7cbae97050e14abe27b955fd5603c48c"
     },
     {
       "sha": "b78c5dcdeab0509d90c01ee074ca3695e565040f",
