@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T07:16:38.425Z",
+  "generatedAt": "2026-12-11T07:58:37.512Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-11",
-      "count": 15
+      "count": 16
     }
   ],
   "latest": [
+    {
+      "sha": "647cbfb8f54e7db472200feaf7e5be09469e228d",
+      "shortSha": "647cbfb",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Support opt-in WebAuthn PRF registration and Android 335 passkey round trips",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T07:58:03Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/647cbfb8f54e7db472200feaf7e5be09469e228d"
+    },
     {
       "sha": "f52a9e5e19fec02e517084185f423c4873580b24",
       "shortSha": "f52a9e5",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T11:25:57Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/38f377265a75bb54c45a4bc10a3d559b4e21715b"
-    },
-    {
-      "sha": "efaa16a4844b3f280de997a0253dbd857f855e77",
-      "shortSha": "efaa16a",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Upgrade Material 3 Expressive web components",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T11:03:27Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/efaa16a4844b3f280de997a0253dbd857f855e77"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
