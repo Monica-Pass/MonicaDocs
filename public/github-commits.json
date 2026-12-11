@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T15:15:20.276Z",
+  "generatedAt": "2026-12-11T16:47:21.380Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 37
+      "count": 39
     }
   ],
   "latest": [
+    {
+      "sha": "4fe9ba22ea1f723f9ed1842663c1535393991cb3",
+      "shortSha": "4fe9ba2",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Improve Android autofill field selection and prevent partial credentials",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T16:46:58Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4fe9ba22ea1f723f9ed1842663c1535393991cb3"
+    },
+    {
+      "sha": "ffc81a4181879e863c203d38476e697f1a44b6ae",
+      "shortSha": "ffc81a4",
+      "repo": "Monica-Pass/Monica",
+      "message": "Improve Android autofill field selection and prevent partial credentials",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T16:46:49Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ffc81a4181879e863c203d38476e697f1a44b6ae"
+    },
     {
       "sha": "0389c485b169ffab39edd993f9dc8983d05d6ded",
       "shortSha": "0389c48",
@@ -1652,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/976fd5d5e4dc30a13489aed3930ea1aee43aa4c6"
     },
     {
-      "sha": "b669eb7e67c9c16319685f7f62e72e4cb2ebb5c2",
-      "shortSha": "b669eb7",
-      "repo": "Monica-Pass/Monica",
-      "message": "Align wallet field actions with the trailing edge",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T09:12:49Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b669eb7e67c9c16319685f7f62e72e4cb2ebb5c2"
-    },
-    {
       "sha": "50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750",
       "shortSha": "50e5a74",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T07:16:06Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f52a9e5e19fec02e517084185f423c4873580b24"
-    },
-    {
-      "sha": "c7e27748c3d26caa97dddf3d87725c1c0371071d",
-      "shortSha": "c7e2774",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Isolate unreadable Bitwarden records and safely prune large snapshots",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T04:40:05Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c7e27748c3d26caa97dddf3d87725c1c0371071d"
     },
     {
       "sha": "eaef25774f9ff36834da58fa4bc0d86372fec914",
