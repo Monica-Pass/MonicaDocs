@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T07:58:37.512Z",
+  "generatedAt": "2026-12-11T08:57:05.056Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-11",
-      "count": 16
+      "count": 18
     }
   ],
   "latest": [
+    {
+      "sha": "68f3928bd4ba063bbfeeda1854b51ff8e44e79a1",
+      "shortSha": "68f3928",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign wallet details and flag expiring cards and documents",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T08:56:17Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/68f3928bd4ba063bbfeeda1854b51ff8e44e79a1"
+    },
+    {
+      "sha": "09ab2b9dcbbcb37344d38c7b9472986c82783a1f",
+      "shortSha": "09ab2b9",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign wallet details and flag expiring cards and documents",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T08:56:17Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/09ab2b9dcbbcb37344d38c7b9472986c82783a1f"
+    },
     {
       "sha": "647cbfb8f54e7db472200feaf7e5be09469e228d",
       "shortSha": "647cbfb",
@@ -1652,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8762d27c94dab4bc5eeb348b76794ed0cf262a21"
     },
     {
-      "sha": "8ed3e0cc6ea93a4825dfd6fd71c0f1c6c6638d10",
-      "shortSha": "8ed3e0c",
-      "repo": "Monica-Pass/Monica",
-      "message": "Enable WebAuthn PRF when registering software passkeys [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T19:13:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/8ed3e0cc6ea93a4825dfd6fd71c0f1c6c6638d10"
-    },
-    {
       "sha": "7d1a7fe799c1299270bc2059c5e87663fa342ffd",
       "shortSha": "7d1a7fe",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-10T15:21:23Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/165f9f66de5443562a5f085ed3fea8c51c47a78c"
-    },
-    {
-      "sha": "cc30faad92e4eb81060b5d6123b01d63f6a7599e",
-      "shortSha": "cc30faa",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Show logins from open KeePass vaults in the Android autofill menu",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T14:48:14Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/cc30faad92e4eb81060b5d6123b01d63f6a7599e"
     },
     {
       "sha": "ee777d6729cbde7026ed7d098af14e08ba41d45e",
