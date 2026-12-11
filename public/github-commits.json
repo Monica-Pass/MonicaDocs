@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T14:16:38.050Z",
+  "generatedAt": "2026-12-11T15:15:20.276Z",
   "range": {
     "from": "2025-12-12",
     "to": "2026-12-11"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-11",
-      "count": 36
+      "count": 37
     }
   ],
   "latest": [
+    {
+      "sha": "0389c485b169ffab39edd993f9dc8983d05d6ded",
+      "shortSha": "0389c48",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Preserve pending Bitwarden edits and keep inline autofill responsive",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-11T15:14:38Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/0389c485b169ffab39edd993f9dc8983d05d6ded"
+    },
     {
       "sha": "066333f7f28b70f868d007fe9c0212809a58535b",
       "shortSha": "066333f",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-09T12:15:38Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c35e3e7c6040de60ff5dc531b472dd209716d927"
-    },
-    {
-      "sha": "048bf52270bebe40504384564034f978e8c12886",
-      "shortSha": "048bf52",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Refine Expressive pairing and vault sheets",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-09T11:56:57Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/048bf52270bebe40504384564034f978e8c12886"
     },
     {
       "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
