@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T01:15:02.055Z",
+  "generatedAt": "2026-12-12T01:46:26.654Z",
   "range": {
     "from": "2025-12-13",
     "to": "2026-12-12"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-12",
-      "count": 4
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "661e15a6c5c5e3615bb3eea64f3de8725e0e006b",
+      "shortSha": "661e15a",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Apply new page layouts only on fresh Android installs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T01:46:17Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/661e15a6c5c5e3615bb3eea64f3de8725e0e006b"
+    },
+    {
+      "sha": "06638d76dedf8bd0705b506eff93c7309a663ec9",
+      "shortSha": "06638d7",
+      "repo": "Monica-Pass/Monica",
+      "message": "Apply new page layouts only on fresh Android installs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T01:45:54Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/06638d76dedf8bd0705b506eff93c7309a663ec9"
+    },
     {
       "sha": "af5b657d00070b60dc19234d379609267b0a78e4",
       "shortSha": "af5b657",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ab4ca8dd351a467d35efc318e58300f27b302f3b"
     },
     {
-      "sha": "b1a363d288695103a713792d22fc1d20fb87c3d2",
-      "shortSha": "b1a363d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Animate transitions between storage picker pages [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T12:26:48Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b1a363d288695103a713792d22fc1d20fb87c3d2"
-    },
-    {
       "sha": "e0d8fe213c58d757696ee08d497beb7aaae3530d",
       "shortSha": "e0d8fe2",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T10:13:44Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/bdccde2d2268128567d37d65884b3f863d2cc936"
-    },
-    {
-      "sha": "e8710d662fc201d14b2ed41ffc83e53226756fb2",
-      "shortSha": "e8710d6",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Open each saved website separately in Android password details",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T10:04:58Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e8710d662fc201d14b2ed41ffc83e53226756fb2"
     },
     {
       "sha": "647cbfb8f54e7db472200feaf7e5be09469e228d",
