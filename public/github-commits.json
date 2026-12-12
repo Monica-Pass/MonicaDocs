@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T10:27:24.111Z",
+  "generatedAt": "2026-12-12T13:09:29.629Z",
   "range": {
     "from": "2025-12-13",
     "to": "2026-12-12"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-12",
-      "count": 12
+      "count": 16
     }
   ],
   "latest": [
+    {
+      "sha": "05298e3ea2192d58cb5da327ae72d2cc8dbe72a7",
+      "shortSha": "05298e3",
+      "repo": "Monica-Pass/Monica",
+      "message": "Integrate Google Drive backups and KeePass and MDBX vaults on Android",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T13:08:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/05298e3ea2192d58cb5da327ae72d2cc8dbe72a7"
+    },
+    {
+      "sha": "a145eb2f0bfc65df5968fed8d1e5828002d94ffa",
+      "shortSha": "a145eb2",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: refresh Android security, privacy and usage guidance",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T12:12:41Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/a145eb2f0bfc65df5968fed8d1e5828002d94ffa"
+    },
+    {
+      "sha": "8f09817150ef7fb6fe9314aefea76faf4a941bdf",
+      "shortSha": "8f09817",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "docs: refresh Android security, privacy and usage guidance [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T12:12:37Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8f09817150ef7fb6fe9314aefea76faf4a941bdf"
+    },
+    {
+      "sha": "9ecce8d8e9a9919e9a4530fd4ef19166dfa647c2",
+      "shortSha": "9ecce8d",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh Android security, privacy and usage guidance [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T12:12:35Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9ecce8d8e9a9919e9a4530fd4ef19166dfa647c2"
+    },
     {
       "sha": "8b100aeb58b1b82552631e0abd59c072cf37734a",
       "shortSha": "8b100ae",
@@ -1642,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d98bf108d28a99b6b3293413a67b8cc7a0459bab"
     },
     {
-      "sha": "a071f195bce6e826638fe15c2dc13fefc2f2a046",
-      "shortSha": "a071f19",
-      "repo": "Monica-Pass/Monica",
-      "message": "Refine autofill menu corners and show linked app icons",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T17:27:27Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/a071f195bce6e826638fe15c2dc13fefc2f2a046"
-    },
-    {
       "sha": "4fe9ba22ea1f723f9ed1842663c1535393991cb3",
       "shortSha": "4fe9ba2",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1660,16 +1690,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T16:46:58Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4fe9ba22ea1f723f9ed1842663c1535393991cb3"
-    },
-    {
-      "sha": "ffc81a4181879e863c203d38476e697f1a44b6ae",
-      "shortSha": "ffc81a4",
-      "repo": "Monica-Pass/Monica",
-      "message": "Improve Android autofill field selection and prevent partial credentials",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T16:46:49Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ffc81a4181879e863c203d38476e697f1a44b6ae"
     },
     {
       "sha": "0389c485b169ffab39edd993f9dc8983d05d6ded",
@@ -1690,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T14:16:20Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/066333f7f28b70f868d007fe9c0212809a58535b"
-    },
-    {
-      "sha": "00b8b50454ca80fab45a0f9901a87fa75a601602",
-      "shortSha": "00b8b50",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Integrate the grouped Android autofill and strong password design",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T14:00:34Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/00b8b50454ca80fab45a0f9901a87fa75a601602"
     },
     {
       "sha": "bdccde2d2268128567d37d65884b3f863d2cc936",
@@ -2000,16 +2010,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-21T14:38:18Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/e60b9b1ecfde0c1cd8caff40cf49816648ae3913"
-    },
-    {
-      "sha": "181e0e213e692a11fd00d5c7143037a0814a4749",
-      "shortSha": "181e0e2",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs(readme): refresh hero banner",
-      "authorName": "zzstar101",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/42843087?v=4",
-      "date": "2026-11-21T14:29:58Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/181e0e213e692a11fd00d5c7143037a0814a4749"
     },
     {
       "sha": "0c351fffdfb483b77262c50ba40261a5d4858f16",
