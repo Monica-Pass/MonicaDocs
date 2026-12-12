@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T13:09:29.629Z",
+  "generatedAt": "2026-12-12T21:12:13.631Z",
   "range": {
     "from": "2025-12-13",
     "to": "2026-12-12"
@@ -1477,10 +1477,70 @@
     },
     {
       "date": "2026-12-12",
-      "count": 16
+      "count": 22
     }
   ],
   "latest": [
+    {
+      "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
+      "shortSha": "b11224a",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "feat: add interactive Monica UI demo gallery",
+      "authorName": "Mrmiaomrzh",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/189438881?v=4",
+      "date": "2026-12-12T21:04:50Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/b11224aeb883e00e375ea667a5b1d488b779c36c"
+    },
+    {
+      "sha": "7528dfba39892ef4d54097d3b59766cdb0238697",
+      "shortSha": "7528dfb",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Review Bitwarden device logins and copy native vault OTPs after autofill",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T19:07:12Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7528dfba39892ef4d54097d3b59766cdb0238697"
+    },
+    {
+      "sha": "2d1619b20e9039901e63adf6fc21a2f90d5281e1",
+      "shortSha": "2d1619b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Review Bitwarden device logins and copy native vault OTPs after autofill",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T19:07:11Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/2d1619b20e9039901e63adf6fc21a2f90d5281e1"
+    },
+    {
+      "sha": "90eac6019f98b500f11a6525a31070775e58a07b",
+      "shortSha": "90eac60",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-12T18:57:24Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/90eac6019f98b500f11a6525a31070775e58a07b"
+    },
+    {
+      "sha": "fda582ea4cc484782377fd2aa25e4699adf9d39b",
+      "shortSha": "fda582e",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-12T16:59:05Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/fda582ea4cc484782377fd2aa25e4699adf9d39b"
+    },
+    {
+      "sha": "cada53671b54f83f0511d5ba148764c12aa3e9c7",
+      "shortSha": "cada536",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-12T16:59:04Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/cada53671b54f83f0511d5ba148764c12aa3e9c7"
+    },
     {
       "sha": "05298e3ea2192d58cb5da327ae72d2cc8dbe72a7",
       "shortSha": "05298e3",
@@ -1632,26 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/68f6efa370e2d2b671258ebde5db928c7b3750c2"
     },
     {
-      "sha": "076a7ebacb06834cf886f61d2fa431a9dccffac2",
-      "shortSha": "076a7eb",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preserve Android vault fields across transfers and review partial Bitwarden imports",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T00:06:45Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/076a7ebacb06834cf886f61d2fa431a9dccffac2"
-    },
-    {
-      "sha": "6211948cd8ff3efcc78960103d10ddd591126370",
-      "shortSha": "6211948",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-11T20:08:26Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/6211948cd8ff3efcc78960103d10ddd591126370"
-    },
-    {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
       "shortSha": "ea99b7e",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1660,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-11T18:19:33Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/ea99b7e1646f9760b0ecce81149342f6b460604e"
-    },
-    {
-      "sha": "04f0a3fabfd71f9f339dd8808fc6642b87063cb6",
-      "shortSha": "04f0a3f",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-11T18:19:31Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/04f0a3fabfd71f9f339dd8808fc6642b87063cb6"
     },
     {
       "sha": "d98bf108d28a99b6b3293413a67b8cc7a0459bab",
@@ -1700,16 +1730,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T15:14:38Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/0389c485b169ffab39edd993f9dc8983d05d6ded"
-    },
-    {
-      "sha": "066333f7f28b70f868d007fe9c0212809a58535b",
-      "shortSha": "066333f",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Shorten password list customization labels and help",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T14:16:20Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/066333f7f28b70f868d007fe9c0212809a58535b"
     },
     {
       "sha": "bdccde2d2268128567d37d65884b3f863d2cc936",
@@ -1892,16 +1912,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/7abc6023c0cb96a61fd77ff3160e357c5d75f247"
     },
     {
-      "sha": "bc0cdfb9110e595bbdfe71605e5162582589f69a",
-      "shortSha": "bc0cdfb",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-22T09:52:54Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/bc0cdfb9110e595bbdfe71605e5162582589f69a"
-    },
-    {
       "sha": "38e3f28fc7f9300f12cef90b007eb466abc276da",
       "shortSha": "38e3f28",
       "repo": "Monica-Pass/Monica-for-iOS",
@@ -2000,16 +2010,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/42843087?v=4",
       "date": "2026-11-21T21:29:30Z",
       "url": "https://github.com/Monica-Pass/Monica-for-iOS/commit/dc843ba7af9c62cd739821d637e0befe789907d4"
-    },
-    {
-      "sha": "e60b9b1ecfde0c1cd8caff40cf49816648ae3913",
-      "shortSha": "e60b9b1",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "Merge pull request #2 from zzstar101/docs/readme-hero",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-21T14:38:18Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/e60b9b1ecfde0c1cd8caff40cf49816648ae3913"
     },
     {
       "sha": "0c351fffdfb483b77262c50ba40261a5d4858f16",
