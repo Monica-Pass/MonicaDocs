@@ -4,6 +4,8 @@ export type SidebarText = {
   guide: string;
   intro: string;
   overview: string;
+  uiGallery: string;
+  uiDemo: string;
   quickstart: string;
   policies: string;
   privacy: string;
@@ -40,6 +42,11 @@ export const createSidebar = (locale: string, text: SidebarText): DefaultTheme.S
         { text: text.overview, link: localizedPath(locale, "guide/overview") },
         { text: text.quickstart, link: localizedPath(locale, "guide/quickstart") },
       ],
+    },
+    {
+      text: text.uiGallery,
+      collapsible: true,
+      items: [{ text: text.uiDemo, link: localizedPath(locale, "guide/ui-gallery") }],
     },
     {
       text: text.policies,
@@ -87,6 +94,8 @@ const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
     guide: "指南",
     intro: "项目介绍",
     overview: "界面介绍",
+    uiGallery: "界面速览",
+    uiDemo: "互动演示",
     quickstart: "快速开始",
     policies: "政策与条款",
     privacy: "隐私权政策",
@@ -115,6 +124,8 @@ const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
     guide: "Guide",
     intro: "Project Introduction",
     overview: "Interface Overview",
+    uiGallery: "UI Gallery",
+    uiDemo: "Interactive demo",
     quickstart: "Quick Start",
     policies: "Policies & Terms",
     privacy: "Privacy Policy",
@@ -143,6 +154,8 @@ const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
     guide: "ガイド",
     intro: "プロジェクト紹介",
     overview: "機能総覧",
+    uiGallery: "UI ギャラリー",
+    uiDemo: "インタラクティブ演示",
     quickstart: "クイックスタート",
     policies: "ポリシーと規約",
     privacy: "プライバシーポリシー",
@@ -171,6 +184,8 @@ const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
     guide: "Руководство",
     intro: "О проекте",
     overview: "Обзор интерфейса",
+    uiGallery: "Обзор интерфейса (демо)",
+    uiDemo: "Интерактивное демо",
     quickstart: "Быстрый старт",
     policies: "Политики и условия",
     privacy: "Политика конфиденциальности",
@@ -199,6 +214,8 @@ const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
     guide: "Hướng dẫn",
     intro: "Giới thiệu dự án",
     overview: "Tổng quan giao diện",
+    uiGallery: "Trang giới thiệu UI",
+    uiDemo: "Bản trình diễn tương tác",
     quickstart: "Khởi động nhanh",
     policies: "Chính sách & Điều khoản",
     privacy: "Chính sách quyền riêng tư",

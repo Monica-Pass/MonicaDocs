@@ -3,7 +3,9 @@ import TeekLayoutProvider from "./components/TeekLayoutProvider.vue";
 import EcosystemLanding from "./components/EcosystemLanding.vue";
 import FriendLinks from "./components/FriendLinks.vue";
 import MonicaCloudComingSoon from "./components/MonicaCloudComingSoon.vue";
+import MonicaDemo from "./components/MonicaDemo.vue";
 import ReleaseDownload from "./components/ReleaseDownload.vue";
+import { backupSpotlightChoice } from "./spotlightGuard";
 import { h } from "vue";
 
 import "vitepress-theme-teek/index.css";
@@ -152,9 +154,11 @@ export default {
     ctx.app.component("FriendLinks", FriendLinks);
     ctx.app.component("MonicaCloudComingSoon", MonicaCloudComingSoon);
     ctx.app.component("ReleaseDownload", ReleaseDownload);
+    ctx.app.component("MonicaDemo", MonicaDemo);
 
     if (typeof window === "undefined") return;
 
+    backupSpotlightChoice();
     setupRootLocaleNavigation();
     setupBrowserLocale();
     showConsoleNotice();

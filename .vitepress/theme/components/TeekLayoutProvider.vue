@@ -9,6 +9,7 @@ import GitHubCommitsPanel from "./GitHubCommitsPanel.vue";
 import NotFound from "./404.vue";
 import MonicaHome from "./MonicaHome.vue";
 import { setupAppearanceTransition } from "../appearanceTransition";
+import { useSpotlightGuard } from "../spotlightGuard";
 
 const storageKey = "monica-docs-custom-theme-color";
 const radiusStorageKey = "monica-docs-cta-radius-v2";
@@ -238,6 +239,8 @@ onBeforeUnmount(() => observer?.disconnect());
 watch(isDark, () => {
   if (customColorActive.value) applyCustomColor(color.value);
 });
+
+useSpotlightGuard();
 </script>
 
 <template>
