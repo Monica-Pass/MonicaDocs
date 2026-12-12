@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T01:46:26.654Z",
+  "generatedAt": "2026-12-12T09:16:43.484Z",
   "range": {
     "from": "2025-12-13",
     "to": "2026-12-12"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-12",
-      "count": 6
+      "count": 8
     }
   ],
   "latest": [
+    {
+      "sha": "fb702b746b5218b906835d726e6e1606ddc7ea5c",
+      "shortSha": "fb702b7",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Integrate expressive quick setup and post-import default database choice",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T09:16:19Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/fb702b746b5218b906835d726e6e1606ddc7ea5c"
+    },
+    {
+      "sha": "880e1e67e96257bee3290d37d6720deea2655348",
+      "shortSha": "880e1e6",
+      "repo": "Monica-Pass/Monica",
+      "message": "Integrate expressive quick setup and post-import default database choice",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T09:16:04Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/880e1e67e96257bee3290d37d6720deea2655348"
+    },
     {
       "sha": "661e15a6c5c5e3615bb3eea64f3de8725e0e006b",
       "shortSha": "661e15a",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/f55384a8b65d03e02b7fc51cf24573b7c2447cb6"
     },
     {
-      "sha": "f25c39850a6d4c833056d5b3786afdfaa01935e2",
-      "shortSha": "f25c398",
-      "repo": "Monica-Pass/Monica",
-      "message": "Expand the Android storage picker in place",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T13:39:55Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f25c39850a6d4c833056d5b3786afdfaa01935e2"
-    },
-    {
       "sha": "ab4ca8dd351a467d35efc318e58300f27b302f3b",
       "shortSha": "ab4ca8d",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T12:11:09Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e0d8fe213c58d757696ee08d497beb7aaae3530d"
-    },
-    {
-      "sha": "13380a9e8abc68b4802e6a28e5e0427e4a4c800b",
-      "shortSha": "13380a9",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix recurring Passwords page crashes on stale KeePass folders",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T11:02:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/13380a9e8abc68b4802e6a28e5e0427e4a4c800b"
     },
     {
       "sha": "bdccde2d2268128567d37d65884b3f863d2cc936",
