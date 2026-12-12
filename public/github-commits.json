@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T09:16:43.484Z",
+  "generatedAt": "2026-12-12T09:42:16.490Z",
   "range": {
     "from": "2025-12-13",
     "to": "2026-12-12"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-12",
-      "count": 8
+      "count": 10
     }
   ],
   "latest": [
+    {
+      "sha": "642ce51ff23c3044f288e6d1ec5aefdde0bbddb8",
+      "shortSha": "642ce51",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix wallet popup anchors shifting card and ID detail tiles",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T09:41:59Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/642ce51ff23c3044f288e6d1ec5aefdde0bbddb8"
+    },
+    {
+      "sha": "c5cf458107fe1009efbe4973195bcd5d0a73a2dd",
+      "shortSha": "c5cf458",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix wallet popup anchors shifting card and ID detail tiles",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T09:41:51Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c5cf458107fe1009efbe4973195bcd5d0a73a2dd"
+    },
     {
       "sha": "fb702b746b5218b906835d726e6e1606ddc7ea5c",
       "shortSha": "fb702b7",
@@ -1672,16 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/00b8b50454ca80fab45a0f9901a87fa75a601602"
     },
     {
-      "sha": "f55384a8b65d03e02b7fc51cf24573b7c2447cb6",
-      "shortSha": "f55384a",
-      "repo": "Monica-Pass/Monica",
-      "message": "Integrate the grouped Android autofill and strong password design",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T13:56:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f55384a8b65d03e02b7fc51cf24573b7c2447cb6"
-    },
-    {
       "sha": "ab4ca8dd351a467d35efc318e58300f27b302f3b",
       "shortSha": "ab4ca8d",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1690,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T13:21:27Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ab4ca8dd351a467d35efc318e58300f27b302f3b"
-    },
-    {
-      "sha": "e0d8fe213c58d757696ee08d497beb7aaae3530d",
-      "shortSha": "e0d8fe2",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix interrupted passkey registration and honor credential exclusions (#206)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T12:11:09Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e0d8fe213c58d757696ee08d497beb7aaae3530d"
     },
     {
       "sha": "bdccde2d2268128567d37d65884b3f863d2cc936",
