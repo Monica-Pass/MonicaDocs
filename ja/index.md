@@ -4,7 +4,7 @@ layout: home
 
 landingFeatures:
   - title: パスワード管理
-    details: 自動入力と複数フィールドの保存に対応。AES-256 暗号化でローカルの保管庫を保護します。
+    details: "ローカルの機密フィールドには AES-256-GCM を使用します。Room はフィールド単位の暗号化であり、タイトル、URL、ユーザー名などのメタデータがすべて暗号化されるわけではありません。データベース全体の暗号化ではありません。"
     icon: <i class="ri-key-2-fill"></i>
   - title: 2FA 認証器
     details: QRコードスキャン対応のTOTP認証器を内蔵。コードの有効期限が切れる前に自動でカウントダウンし、ワンタップでコピーできます。
@@ -15,8 +15,8 @@ landingFeatures:
   - title: Material Design 3
     details: GoogleのMaterial Design 3設計ガイドラインに厳格に準拠。ダイナミックカラー構成とダークモードに対応し、純粋で広告のないUIを提供します。
     icon: <i class="ri-palette-fill"></i>
-  - title: ハードウェア級 Keystore
-    details: 暗号化キーはAndroidシステムのKeystore (TEE) によって保護され、暗号化データにハードウェアベースの安全な隔離境界を提供します。
+  - title: Android Keystore
+    details: "Android Keystore は対応する鍵情報を保護しますが、ハードウェア保護は端末に依存します。解錠後のプロセスは平文を扱います。Root、コード注入、侵害された OS での機密性は保証できません。"
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: 選べる同期とバックアップ
     details: データをローカルで管理し、必要に応じて Bitwarden や WebDAV で同期・バックアップできます。

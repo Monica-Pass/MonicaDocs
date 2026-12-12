@@ -4,7 +4,7 @@ layout: home
 
 landingFeatures:
   - title: Password Manager
-    details: Supports autofill and multiple fields, with AES-256 encryption protecting your local vault.
+    details: "Sensitive local fields use AES-256-GCM. Room storage uses field encryption; titles, websites, usernames and other metadata are not all guaranteed to be encrypted. This is not whole-database encryption."
     icon: <i class="ri-key-2-fill"></i>
   - title: 2FA Authenticator
     details: Built-in TOTP authenticator with QR code scanning. Shows a countdown and lets you copy codes with one tap.
@@ -15,8 +15,8 @@ landingFeatures:
   - title: Material Design 3
     details: Follows Google Material Design 3 guidelines. Features dynamic color themes and dark mode with a clean, ad-free interface.
     icon: <i class="ri-palette-fill"></i>
-  - title: Hardware-Level Keystore
-    details: Keys are protected by the Android Keystore System (TEE) to provide a hardware-based security boundary for your encrypted data.
+  - title: Android Keystore
+    details: "Android Keystore protects the relevant local key material; hardware backing depends on the device. An unlocked process handles plaintext. Root, injected code and a compromised operating system are outside any reliable confidentiality guarantee."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Optional sync and backup
     details: Manage data locally and choose Bitwarden or WebDAV when you need synchronization or backup.

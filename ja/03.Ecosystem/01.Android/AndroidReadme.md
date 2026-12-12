@@ -9,13 +9,13 @@ permalink: /ecosystem/AndroidReadme
 > Monica のローカルパスワード保管庫 Android クライアント  
 > Android 8.0+ · Jetpack Compose · MDBX / Bitwarden / KeePass · AutoFill · TOTP · WebDAV
 
-[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica-for-Android/total?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica/total?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/commits)
+[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/commits)
 
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://github.com/Monica-Pass/Monica/blob/main/LICENSE)
 
 ::: note 概要
 Monica for Android は、Monica パスワード保管庫エコシステムのネイティブ Android クライアントです。<mark>ローカルファースト</mark> の設計思想を採用し、Android スマートフォン上で安全かつ制御可能で、復元しやすいパスワード管理体験の提供に注力しています。
@@ -125,24 +125,22 @@ WebDAV / Encryption / Security
 - `takagi/ru/monica/repository`: データアクセスのラッパーと統合処理
 - `takagi/ru/monica/security`: 暗号化、鍵、認証
 - `takagi/ru/monica/bitwarden`: Bitwarden API、暗号化、同期、ViewModel ロジック
-- `takagi/ru/monica/autofill`: AutoFill サービスと関連フロー
+- `takagi/ru/monica/autofill_ng`: AutoFill サービスと関連フロー
 - `takagi/ru/monica/passkey`: Android 14+ Credential Provider 統合
 - `takagi/ru/monica/workers`: バックグラウンドタスク（WebDAV 自動バックアップなど）
 
-### セキュリティモデル 🔐
+### セキュリティとデータ保護
 
-- **暗号アルゴリズム**: AES-256-GCM（認証付き暗号）
-- **鍵導出**: PBKDF2-HMAC-SHA256（高反復パラメータ）
-- **ローカル保護**: マスターパスワードのハッシュと安全設定は Android Keystore が管理
-- **ネットワーク境界**: Bitwarden API 同期、WebDAV バックアップ/復元、QR コード更新時にのみ使用
+- ローカルの機密フィールドには AES-256-GCM を使用します。Room はフィールド単位の暗号化であり、タイトル、URL、ユーザー名などのメタデータがすべて暗号化されるわけではありません。データベース全体の暗号化ではありません。
+- ローカルのマスターパスワード検証と MDK のパスワード保護には PBKDF2-HMAC-SHA256 を 600,000 回使用します。KDF メタデータのない旧 100,000 回形式は、元のパスワード検証後に MDK とレコードの暗号文を維持して更新します。ローカルの Argon2id マーカーと未知のパラメータは拒否します。Bitwarden、KDBX、MDBX はそれぞれの形式と KDF に従います。
+- 暗号化 ZIP は互換 V1 が PBKDF2-HMAC-SHA256 の 100,000 回、強化 V2 が 600,000 回で、両方とも AES-256-GCM を使用します。既定は V1 で、V2 は選択が必要です。CSV は平文です。独立したバックアップとそのパスワードを保管し、復元を試してください。
+- Android Keystore は対応する鍵情報を保護しますが、ハードウェア保護は端末に依存します。解錠後のプロセスは平文を扱います。Root、コード注入、侵害された OS での機密性は保証できません。
+- ローカル利用にクラウドアカウントは不要ですが、アプリはネットワーク権限を持ちます。同期・バックアップ・更新に加え、サイトアイコンは Google S2 にドメインを、漏洩チェックは Pwned Passwords に SHA-1 の先頭 5 桁を送る場合があります。画面表示や自動処理でも通信します。
+- 鍵環境の障害時は元のデータを保持してください。元のマスターパスワードと有効な復旧情報により元の MDK を復元できる場合があります。秘密の質問によるパスワード再設定には、今回の端末ロック認証（Android 11 以降）と読み取れる元の鍵ラッパーも必要です。永久に失われた鍵は再生成できません。
 
-### ビルドと依存関係 📦
+### ビルド
 
-- **JDK**: 17+
-- **Android Studio**: 最新安定版
-- **コンパイル設定**: `compileSdk 35`、`targetSdk 34`、`minSdk 26`
-- **ビルドツール**: AGP `8.6.0`、Kotlin `2.0.21`、Compose BOM `2026.03.00`
-- **バージョン管理**: `gradle/libs.versions.toml` と `app/build.gradle` を参照
+JDK 17 とリポジトリの Gradle Wrapper を使用します。SDK、プラグイン、依存関係の版は Android プロジェクトの `app/build.gradle`、`build.gradle`、`gradle/wrapper/gradle-wrapper.properties` を参照してください。
 
 ### クイックビルドコマンド
 
@@ -208,7 +206,7 @@ Monica の設計、互換性対応、および一部機能の方向性は、以�
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica-for-Android&type=Date)](https://star-history.com/#Monica-Pass/Monica-for-Android&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica&type=Date)](https://star-history.com/#Monica-Pass/Monica&Date)
 
 ---
 
@@ -216,7 +214,7 @@ Monica の設計、互換性対応、および一部機能の方向性は、以�
 
 Copyright (c) 2025 JoyinJoester
 
-Monica for Android は [GNU General Public License v3.0](LICENSE) の下でオープンソースとして公開されています。
+Monica for Android は [GNU General Public License v3.0](https://github.com/Monica-Pass/Monica/blob/main/LICENSE) の下でオープンソースとして公開されています。
 
 ## サードパーティ製アイコン表記
 

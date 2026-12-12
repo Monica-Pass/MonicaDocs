@@ -9,13 +9,13 @@ permalink: /ecosystem/AndroidReadme
 > Ứng dụng khách Android cho kho mật khẩu cục bộ của Monica  
 > Android 8.0+ · Jetpack Compose · MDBX / Bitwarden / KeePass · AutoFill · TOTP · WebDAV
 
-[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica-for-Android/total?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica/total?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/commits)
+[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/commits)
 
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://github.com/Monica-Pass/Monica/blob/main/LICENSE)
 
 ::: note Tóm tắt
 Monica for Android là ứng dụng khách Android gốc trong hệ sinh thái kho mật khẩu Monica. Ứng dụng theo triết lý <mark>ưu tiên cục bộ</mark>, tập trung cung cấp trải nghiệm quản lý mật khẩu an toàn, có thể kiểm soát và có thể khôi phục trên điện thoại Android.
@@ -125,24 +125,22 @@ WebDAV / Encryption / Security
 - `takagi/ru/monica/repository`: đóng gói truy cập dữ liệu và tích hợp
 - `takagi/ru/monica/security`: mã hóa, khóa và xác thực
 - `takagi/ru/monica/bitwarden`: API Bitwarden, mã hóa, đồng bộ và logic ViewModel
-- `takagi/ru/monica/autofill`: dịch vụ và luồng AutoFill
+- `takagi/ru/monica/autofill_ng`: dịch vụ và luồng AutoFill
 - `takagi/ru/monica/passkey`: tích hợp Credential Provider cho Android 14+
 - `takagi/ru/monica/workers`: tác vụ nền như sao lưu WebDAV tự động
 
-### Mô hình bảo mật 🔐
+### Bảo mật và bảo vệ dữ liệu
 
-- **Thuật toán mã hóa**: AES-256-GCM (mã hóa có xác thực)
-- **Dẫn xuất khóa**: PBKDF2-HMAC-SHA256 với số vòng lặp cao
-- **Bảo vệ cục bộ**: băm mật khẩu chính và cấu hình bảo mật được quản lý bởi Android Keystore
-- **Ranh giới mạng**: chỉ dùng cho đồng bộ Bitwarden API, sao lưu/khôi phục WebDAV và cập nhật mã QR
+- Các trường nhạy cảm cục bộ dùng AES-256-GCM. Room mã hóa từng trường; tiêu đề, website, tên người dùng và siêu dữ liệu khác không được đảm bảo mã hóa toàn bộ. Đây không phải mã hóa toàn bộ cơ sở dữ liệu.
+- Xác minh mật khẩu chính cục bộ và bảo vệ MDK bằng mật khẩu dùng PBKDF2-HMAC-SHA256 với 600,000 vòng. Dữ liệu cũ 100,000 vòng không có siêu dữ liệu KDF chỉ được nâng cấp sau khi xác minh mật khẩu gốc, giữ nguyên MDK và bản mã. Dấu Argon2id cục bộ và tham số không rõ bị từ chối. Bitwarden, KDBX và MDBX có định dạng và KDF riêng.
+- ZIP mã hóa: V1 tương thích dùng PBKDF2-HMAC-SHA256 với 100,000 vòng, V2 dùng 600,000; cả hai dùng AES-256-GCM. Mặc định là V1, phải chọn V2 riêng. CSV là văn bản rõ. Giữ bản sao độc lập cùng mật khẩu và thử khôi phục.
+- Android Keystore bảo vệ vật liệu khóa tương ứng; hỗ trợ phần cứng tùy thiết bị. Tiến trình đã mở khóa xử lý văn bản rõ. Không thể đảm bảo bí mật khi có root, mã bị chèn hoặc hệ điều hành bị xâm nhập.
+- Dùng cục bộ không cần tài khoản đám mây nhưng ứng dụng có quyền mạng. Ngoài đồng bộ, sao lưu và cập nhật, biểu tượng website có thể gửi tên miền tới Google S2; kiểm tra rò rỉ gửi năm ký tự SHA-1 hệ thập lục phân đầu tiên tới Pwned Passwords. Hiển thị trang hoặc tác vụ tự động cũng có thể gửi yêu cầu.
+- Giữ dữ liệu gốc khi môi trường khóa lỗi. Mật khẩu chính gốc và vật liệu khôi phục hợp lệ có thể khôi phục MDK gốc. Khôi phục mật khẩu quên qua câu hỏi bảo mật còn cần xác nhận khóa màn hình mới (Android 11+) và bản bọc khóa gốc đọc được. Không cách nào tạo lại khóa đã mất vĩnh viễn.
 
-### Xây dựng và phụ thuộc 📦
+### Build
 
-- **JDK**: 17+
-- **Android Studio**: bản ổn định mới nhất
-- **Cấu hình biên dịch**: `compileSdk 35`, `targetSdk 34`, `minSdk 26`
-- **Công cụ build**: AGP `8.6.0`, Kotlin `2.0.21`, Compose BOM `2026.03.00`
-- **Quản lý phiên bản**: xem `gradle/libs.versions.toml` và `app/build.gradle`
+Dùng JDK 17 và Gradle Wrapper của kho mã. Xem phiên bản SDK, plugin và phụ thuộc trong `app/build.gradle`, `build.gradle` và `gradle/wrapper/gradle-wrapper.properties` của dự án Android.
 
 ### Lệnh build nhanh
 
@@ -208,7 +206,7 @@ Thiết kế, khả năng tương thích và một phần định hướng tính
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica-for-Android&type=Date)](https://star-history.com/#Monica-Pass/Monica-for-Android&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica&type=Date)](https://star-history.com/#Monica-Pass/Monica&Date)
 
 ---
 
@@ -216,7 +214,7 @@ Thiết kế, khả năng tương thích và một phần định hướng tính
 
 Copyright (c) 2025 JoyinJoester
 
-Monica for Android được phát hành mã nguồn mở theo [GNU General Public License v3.0](LICENSE).
+Monica for Android được phát hành mã nguồn mở theo [GNU General Public License v3.0](https://github.com/Monica-Pass/Monica/blob/main/LICENSE).
 
 ## Ghi chú biểu tượng bên thứ ba
 

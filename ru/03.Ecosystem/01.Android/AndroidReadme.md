@@ -9,13 +9,13 @@ permalink: /ecosystem/AndroidReadme
 > Android-клиент локального хранилища паролей Monica  
 > Android 8.0+ · Jetpack Compose · MDBX / Bitwarden / KeePass · AutoFill · TOTP · WebDAV
 
-[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica-for-Android/total?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/releases)
+[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica/total?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
-[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica-for-Android?style=flat-square)](https://github.com/Monica-Pass/Monica-for-Android/commits)
+[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/commits)
 
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://github.com/Monica-Pass/Monica/blob/main/LICENSE)
 
 ::: note Кратко
 Monica for Android — нативный Android-клиент в экосистеме хранилища паролей Monica. Он следует принципу <mark>local-first</mark> и фокусируется на безопасном, контролируемом и восстанавливаемом управлении паролями на Android.
@@ -125,24 +125,22 @@ WebDAV / Encryption / Security
 - `takagi/ru/monica/repository`: инкапсуляция и агрегирование доступа к данным
 - `takagi/ru/monica/security`: шифрование, ключи и аутентификация
 - `takagi/ru/monica/bitwarden`: Bitwarden API, шифрование, синхронизация и логика ViewModel
-- `takagi/ru/monica/autofill`: сервисы и сценарии AutoFill
+- `takagi/ru/monica/autofill_ng`: сервисы и сценарии AutoFill
 - `takagi/ru/monica/passkey`: интеграция Credential Provider для Android 14+
 - `takagi/ru/monica/workers`: фоновые задачи, например автоматический WebDAV backup
 
-### Модель безопасности 🔐
+### Безопасность и защита данных
 
-- **Шифрование**: AES-256-GCM (аутентифицированное шифрование)
-- **Вывод ключа**: PBKDF2-HMAC-SHA256 с большим числом итераций
-- **Локальная защита**: хэш мастер-пароля и настройки безопасности управляются Android Keystore
-- **Сетевая граница**: используется только для Bitwarden API sync, WebDAV backup/restore и обновления QR-кодов
+- Секретные локальные поля защищены AES-256-GCM. Room использует шифрование полей: названия, сайты, имена пользователей и другие метаданные не обязательно зашифрованы. Это не шифрование всей базы.
+- Проверка локального мастер-пароля и парольная защита MDK используют PBKDF2-HMAC-SHA256 с 600,000 итераций. Старые данные без метаданных KDF с 100,000 итераций обновляются после проверки исходного пароля, сохраняя MDK и шифротекст записей. Локальные маркеры Argon2id и неизвестные параметры отклоняются. Bitwarden, KDBX и MDBX используют собственные форматы и KDF.
+- Зашифрованный ZIP: совместимый V1 использует PBKDF2-HMAC-SHA256 со 100,000 итераций, V2 — с 600,000; оба используют AES-256-GCM. По умолчанию выбран V1, V2 выбирается отдельно. CSV содержит открытые данные. Храните независимую копию и её пароль, проверяйте восстановление.
+- Android Keystore защищает соответствующие ключевые материалы; аппаратная защита зависит от устройства. Разблокированный процесс обрабатывает открытые данные. Конфиденциальность при root, внедрении кода или взломанной ОС не гарантируется.
+- Для локального использования не нужен облачный аккаунт, но приложение имеет сетевые разрешения. Кроме синхронизации, резервирования и обновлений, загрузка значков может передавать домен Google S2, а проверка утечек — первые пять шестнадцатеричных знаков SHA-1 сервису Pwned Passwords. Запросы могут запускаться при открытии страницы или автоматически.
+- При сбое ключевой среды сохраните исходные данные. Исходный мастер-пароль и исправные материалы восстановления могут вернуть исходный MDK. Восстановление забытого пароля через секретные вопросы дополнительно требует новой проверки блокировки устройства (Android 11+) и читаемой исходной обёртки ключа. Безвозвратно потерянные ключи не воссоздаются.
 
-### Сборка и зависимости 📦
+### Сборка
 
-- **JDK**: 17+
-- **Android Studio**: последняя стабильная версия
-- **Конфигурация**: `compileSdk 35`, `targetSdk 34`, `minSdk 26`
-- **Инструменты**: AGP `8.6.0`, Kotlin `2.0.21`, Compose BOM `2026.03.00`
-- **Версии**: см. `gradle/libs.versions.toml` и `app/build.gradle`
+Используйте JDK 17 и Gradle Wrapper репозитория. Версии SDK, плагинов и зависимостей указаны в `app/build.gradle`, `build.gradle` и `gradle/wrapper/gradle-wrapper.properties` проекта Android.
 
 ### Быстрые команды
 
@@ -208,7 +206,7 @@ Android instrumentation tests (нужно устройство или эмуля
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica-for-Android&type=Date)](https://star-history.com/#Monica-Pass/Monica-for-Android&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Monica-Pass/Monica&type=Date)](https://star-history.com/#Monica-Pass/Monica&Date)
 
 ---
 
@@ -216,7 +214,7 @@ Android instrumentation tests (нужно устройство или эмуля
 
 Copyright (c) 2025 JoyinJoester
 
-Monica for Android распространяется как open source по [GNU General Public License v3.0](LICENSE).
+Monica for Android распространяется как open source по [GNU General Public License v3.0](https://github.com/Monica-Pass/Monica/blob/main/LICENSE).
 
 ## Атрибуция сторонних иконок
 
