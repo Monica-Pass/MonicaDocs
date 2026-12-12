@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-11T22:36:10.713Z",
+  "generatedAt": "2026-12-12T00:07:12.933Z",
   "range": {
-    "from": "2025-12-12",
-    "to": "2026-12-11"
+    "from": "2025-12-13",
+    "to": "2026-12-12"
   },
   "activity": [
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
     {
       "date": "2025-12-13",
       "count": 0
@@ -1478,9 +1474,33 @@
     {
       "date": "2026-12-11",
       "count": 44
+    },
+    {
+      "date": "2026-12-12",
+      "count": 2
     }
   ],
   "latest": [
+    {
+      "sha": "68f6efa370e2d2b671258ebde5db928c7b3750c2",
+      "shortSha": "68f6efa",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Preserve Android vault fields across transfers and review partial Bitwarden imports",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T00:06:53Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/68f6efa370e2d2b671258ebde5db928c7b3750c2"
+    },
+    {
+      "sha": "076a7ebacb06834cf886f61d2fa431a9dccffac2",
+      "shortSha": "076a7eb",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preserve Android vault fields across transfers and review partial Bitwarden imports",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-12T00:06:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/076a7ebacb06834cf886f61d2fa431a9dccffac2"
+    },
     {
       "sha": "6211948cd8ff3efcc78960103d10ddd591126370",
       "shortSha": "6211948",
@@ -1652,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/a23ec0a3da187d5d0e2afa7cf5af61d4e7a17697"
     },
     {
-      "sha": "6715e559881204e1968ff5a76e7457860bf42bd2",
-      "shortSha": "6715e55",
-      "repo": "Monica-Pass/Monica",
-      "message": "Give the Quick Setup preview expressive step transitions",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T12:05:48Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/6715e559881204e1968ff5a76e7457860bf42bd2"
-    },
-    {
       "sha": "13380a9e8abc68b4802e6a28e5e0427e4a4c800b",
       "shortSha": "13380a9",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T09:12:48Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/50e5a74acd6bfc89e5ae0a6c68c4b7fc4f49f750"
-    },
-    {
-      "sha": "09ab2b9dcbbcb37344d38c7b9472986c82783a1f",
-      "shortSha": "09ab2b9",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign wallet details and flag expiring cards and documents",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T08:56:17Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/09ab2b9dcbbcb37344d38c7b9472986c82783a1f"
     },
     {
       "sha": "647cbfb8f54e7db472200feaf7e5be09469e228d",
