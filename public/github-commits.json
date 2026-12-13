@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T09:22:46.306Z",
+  "generatedAt": "2026-12-13T09:49:24.953Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 12
+      "count": 13
     }
   ],
   "latest": [
+    {
+      "sha": "cf96c60937336bf57d429af7c4886e70a36fc86c",
+      "shortSha": "cf96c60",
+      "repo": "Monica-Pass/Monica",
+      "message": "Align sync status badges beside the account expand control in the preview",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T09:47:52Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/cf96c60937336bf57d429af7c4886e70a36fc86c"
+    },
     {
       "sha": "677d3cacd70fe61d1bc61c0077ff58703ce02626",
       "shortSha": "677d3ca",
@@ -1660,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-12T16:59:04Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/cada53671b54f83f0511d5ba148764c12aa3e9c7"
-    },
-    {
-      "sha": "05298e3ea2192d58cb5da327ae72d2cc8dbe72a7",
-      "shortSha": "05298e3",
-      "repo": "Monica-Pass/Monica",
-      "message": "Integrate Google Drive backups and KeePass and MDBX vaults on Android",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T13:08:56Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/05298e3ea2192d58cb5da327ae72d2cc8dbe72a7"
     },
     {
       "sha": "a145eb2f0bfc65df5968fed8d1e5828002d94ffa",
