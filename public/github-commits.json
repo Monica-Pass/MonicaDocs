@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T11:45:18.522Z",
+  "generatedAt": "2026-12-13T11:48:29.209Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 25
+      "count": 26
     }
   ],
   "latest": [
+    {
+      "sha": "867c7f26d0ccd2e8c0957431bc020ac144fe7b7a",
+      "shortSha": "867c7f2",
+      "repo": "Monica-Pass/Monica",
+      "message": "Recover LAN sync from unreadable duplicate attachments (#208)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T11:47:37Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/867c7f26d0ccd2e8c0957431bc020ac144fe7b7a"
+    },
     {
       "sha": "7b7aa9d4cc8d2ca7ad0baea1cc6e3c4ed5355523",
       "shortSha": "7b7aa9d",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T06:32:27Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/ee9c685e47a73b55cc17572c347e33a2bb077904"
-    },
-    {
-      "sha": "1de2fd38dcd561b6e9e820ee17809aeaf0c978ce",
-      "shortSha": "1de2fd3",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview native Bitwarden and Steam approval sheets from account screens",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T05:54:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/1de2fd38dcd561b6e9e820ee17809aeaf0c978ce"
     },
     {
       "sha": "79d164d6c968dad4cce9b9f0f2389767b67550bd",
