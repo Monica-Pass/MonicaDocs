@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T10:50:09.025Z",
+  "generatedAt": "2026-12-13T10:56:34.577Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 17
+      "count": 18
     }
   ],
   "latest": [
+    {
+      "sha": "021aa99a59b5fbbee2549ed16960834b8d5e8834",
+      "shortSha": "021aa99",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Filter autofill suggestions before copying and bound popup frame waits",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T10:55:58Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/021aa99a59b5fbbee2549ed16960834b8d5e8834"
+    },
     {
       "sha": "49c57505c828e741670549e42fc25f70e672a05d",
       "shortSha": "49c5750",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-10T09:47:15Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2f47457f389bc48fe5d3d263cca716ae31e05fe9"
-    },
-    {
-      "sha": "2f9860b45cfb95d83efd08ab92fb00f82bb531db",
-      "shortSha": "2f9860b",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Use the rounded Material focus ring for filter chips",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T08:24:26Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2f9860b45cfb95d83efd08ab92fb00f82bb531db"
     },
     {
       "sha": "b78c5dcdeab0509d90c01ee074ca3695e565040f",
