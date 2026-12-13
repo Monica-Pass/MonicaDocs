@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T17:12:48.870Z",
+  "generatedAt": "2026-12-13T17:45:04.631Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 39
+      "count": 40
     }
   ],
   "latest": [
+    {
+      "sha": "64bed5b06895a3783e21f09d89221afc08bc6f78",
+      "shortSha": "64bed5b",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Prioritize site matches, defer other logins and simplify vault rows",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T17:44:02Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/64bed5b06895a3783e21f09d89221afc08bc6f78"
+    },
     {
       "sha": "d2677e002125dc2f84f1c62990b5b463d7e22140",
       "shortSha": "d2677e0",
@@ -1730,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T10:40:51Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2"
-    },
-    {
-      "sha": "1b3ea8e2d4026a362d296d08f2ecff6a44b22adb",
-      "shortSha": "1b3ea8e",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Keep vault actions full-sized on first paint and focus keyboard menus immediately",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:52:04Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/1b3ea8e2d4026a362d296d08f2ecff6a44b22adb"
     },
     {
       "sha": "1606391fef5e5b54db7271b8212aefd8d6d407b5",
