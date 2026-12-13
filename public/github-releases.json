@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:47:18.485Z",
+  "updatedAt": "2026-12-13T19:46:02.312Z",
   "repos": [
     {
       "id": "android",
@@ -19,14 +19,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1129,
+              "downloadCount": 1160,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.334-26121012-97.APK",
               "size": 38527860,
-              "downloadCount": 33,
+              "downloadCount": 37,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-armeabi-v7a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             }
@@ -43,14 +43,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 919,
+              "downloadCount": 921,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.333-26120412-01.APK",
               "size": 37859693,
-              "downloadCount": 20,
+              "downloadCount": 22,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-armeabi-v7a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             }
@@ -67,14 +67,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "size": 40075338,
-              "downloadCount": 755,
+              "downloadCount": 757,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.332/Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.332-26112912-01-passkey-patch.APK",
               "size": 37501634,
-              "downloadCount": 21,
+              "downloadCount": 23,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.332/Monica-Android-armeabi-v7a-1.0.332-26112912-01-passkey-patch.APK",
               "contentType": "application/octet-stream"
             }
@@ -91,14 +91,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.331-26112612-00.APK",
               "size": 39489790,
-              "downloadCount": 615,
+              "downloadCount": 618,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.331/Monica-Android-arm64-v8a-1.0.331-26112612-00.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.331-26112612-00.APK",
               "size": 36981622,
-              "downloadCount": 15,
+              "downloadCount": 17,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.331/Monica-Android-armeabi-v7a-1.0.331-26112612-00.APK",
               "contentType": "application/octet-stream"
             }
@@ -115,14 +115,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.330-26112012-01.APK",
               "size": 37084383,
-              "downloadCount": 786,
+              "downloadCount": 788,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.330/Monica-Android-arm64-v8a-1.0.330-26112012-01.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.330-26112012-01.APK",
               "size": 34576215,
-              "downloadCount": 22,
+              "downloadCount": 24,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.330/Monica-Android-armeabi-v7a-1.0.330-26112012-01.APK",
               "contentType": "application/octet-stream"
             }
@@ -139,14 +139,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.329-26112012-93.APK",
               "size": 37084383,
-              "downloadCount": 224,
+              "downloadCount": 226,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.329/Monica-Android-arm64-v8a-1.0.329-26112012-93.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.329-26112012-93.APK",
               "size": 34576215,
-              "downloadCount": 10,
+              "downloadCount": 12,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.329/Monica-Android-armeabi-v7a-1.0.329-26112012-93.APK",
               "contentType": "application/octet-stream"
             }
@@ -163,14 +163,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "size": 37212287,
-              "downloadCount": 585,
+              "downloadCount": 587,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.328/Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.328-26111712-04.APK",
               "size": 34704119,
-              "downloadCount": 34,
+              "downloadCount": 36,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.328/Monica-Android-armeabi-v7a-1.0.328-26111712-04.APK",
               "contentType": "application/octet-stream"
             }
@@ -187,7 +187,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.327-26111312-88.APK",
               "size": 36591942,
-              "downloadCount": 640,
+              "downloadCount": 642,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.327/Monica-Android-arm64-v8a-1.0.327-26111312-88.APK",
               "contentType": "application/octet-stream"
             },
@@ -325,7 +325,7 @@
             {
               "name": "Monica-0.3.1-windows-x64-jit-setup.exe",
               "size": 100783467,
-              "downloadCount": 116,
+              "downloadCount": 117,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
@@ -663,7 +663,7 @@
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6-preview-c2e2cf2d37c3-49125363384-1.zip",
               "size": 3923123,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.6-preview-c2e2cf2d37c3-49125363384-1.zip",
               "contentType": "application/zip"
             },
