@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T18:08:13.635Z",
+  "generatedAt": "2026-12-13T18:47:24.629Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-13",
-      "count": 41
+      "count": 45
     }
   ],
   "latest": [
+    {
+      "sha": "f44788bb35e97cf2545e3dda4576ce71d158277b",
+      "shortSha": "f44788b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T18:35:36Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f44788bb35e97cf2545e3dda4576ce71d158277b"
+    },
+    {
+      "sha": "b2558107763e1b1b74da46e703017e19576815b7",
+      "shortSha": "b255810",
+      "repo": "Monica-Pass/Monica",
+      "message": "Verify vault transfers, reconcile Bitwarden creates and bound MDBX retries",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T18:34:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b2558107763e1b1b74da46e703017e19576815b7"
+    },
+    {
+      "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
+      "shortSha": "881c0b3",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Verify vault transfers, reconcile Bitwarden creates and bound MDBX retries",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T18:31:28Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/881c0b39ae125278b89ec1fa44334fb92a2d40c5"
+    },
+    {
+      "sha": "7ca90c80d20d6fdae2a08ea457a2ac37be2b8e75",
+      "shortSha": "7ca90c8",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-13T18:29:17Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7ca90c80d20d6fdae2a08ea457a2ac37be2b8e75"
+    },
     {
       "sha": "4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4",
       "shortSha": "4c18916",
@@ -1692,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aaaf37f4235eff66488db3355b337a19296cb539"
     },
     {
-      "sha": "64f2ba9bfcbbb59cd3316de61661ef68ab31139b",
-      "shortSha": "64f2ba9",
-      "repo": "Monica-Pass/Monica",
-      "message": "Unify system autofill menu insets and tighten nested corners",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:02:26Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/64f2ba9bfcbbb59cd3316de61661ef68ab31139b"
-    },
-    {
       "sha": "f997db220b730a4e7be9f73f99ff55e2a87aeb9a",
       "shortSha": "f997db2",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1712,16 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f997db220b730a4e7be9f73f99ff55e2a87aeb9a"
     },
     {
-      "sha": "49c57505c828e741670549e42fc25f70e672a05d",
-      "shortSha": "49c5750",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview a gesture-driven account and sync overview in the settings dock",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T10:49:08Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/49c57505c828e741670549e42fc25f70e672a05d"
-    },
-    {
       "sha": "1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2",
       "shortSha": "1722feb",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1730,16 +1750,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T10:41:41Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2"
-    },
-    {
-      "sha": "57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2",
-      "shortSha": "57fe5b4",
-      "repo": "Monica-Pass/Monica",
-      "message": "Show actual autofill status and offer a verified HyperOS settings shortcut",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T10:40:51Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2"
     },
     {
       "sha": "1606391fef5e5b54db7271b8212aefd8d6d407b5",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T12:12:37Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8f09817150ef7fb6fe9314aefea76faf4a941bdf"
-    },
-    {
-      "sha": "8b26740f4652cc7b3b75c526b982ae021fa8c7fb",
-      "shortSha": "8b26740",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Restore storage picker expansion in the password editor",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T10:26:53Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8b26740f4652cc7b3b75c526b982ae021fa8c7fb"
     },
     {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
