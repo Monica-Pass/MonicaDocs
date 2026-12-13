@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T09:06:55.653Z",
+  "generatedAt": "2026-12-13T09:22:46.306Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 11
+      "count": 12
     }
   ],
   "latest": [
+    {
+      "sha": "677d3cacd70fe61d1bc61c0077ff58703ce02626",
+      "shortSha": "677d3ca",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Align native backup ZIP with the browser engine and pin Rust 1.88 for host builds",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T09:21:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/677d3cacd70fe61d1bc61c0077ff58703ce02626"
+    },
     {
       "sha": "a6b46ffdbe2398eeeec94a4ae4f1eb564e2b7063",
       "shortSha": "a6b46ff",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-10T06:24:16Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/18ec96eeee46ed70ae483784ea900a9043306f38"
-    },
-    {
-      "sha": "c5d038fe6cbd96041ba0aa8be56fe8a5315516d9",
-      "shortSha": "c5d038f",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Use tonal surfaces in the extension toolbar popup",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T05:41:23Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c5d038fe6cbd96041ba0aa8be56fe8a5315516d9"
     },
     {
       "sha": "b78c5dcdeab0509d90c01ee074ca3695e565040f",
