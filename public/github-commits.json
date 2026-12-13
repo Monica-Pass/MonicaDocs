@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T09:49:24.953Z",
+  "generatedAt": "2026-12-13T09:52:46.684Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 13
+      "count": 14
     }
   ],
   "latest": [
+    {
+      "sha": "1b3ea8e2d4026a362d296d08f2ecff6a44b22adb",
+      "shortSha": "1b3ea8e",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Keep vault actions full-sized on first paint and focus keyboard menus immediately",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T09:52:04Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/1b3ea8e2d4026a362d296d08f2ecff6a44b22adb"
+    },
     {
       "sha": "cf96c60937336bf57d429af7c4886e70a36fc86c",
       "shortSha": "cf96c60",
@@ -1820,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-10T08:24:26Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/2f9860b45cfb95d83efd08ab92fb00f82bb531db"
-    },
-    {
-      "sha": "18ec96eeee46ed70ae483784ea900a9043306f38",
-      "shortSha": "18ec96e",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Use tonal surfaces throughout the extension manager",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-10T06:24:16Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/18ec96eeee46ed70ae483784ea900a9043306f38"
     },
     {
       "sha": "b78c5dcdeab0509d90c01ee074ca3695e565040f",
