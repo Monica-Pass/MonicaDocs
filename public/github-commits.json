@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T10:44:04.140Z",
+  "generatedAt": "2026-12-13T10:50:09.025Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 15
+      "count": 17
     }
   ],
   "latest": [
+    {
+      "sha": "49c57505c828e741670549e42fc25f70e672a05d",
+      "shortSha": "49c5750",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview a gesture-driven account and sync overview in the settings dock",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T10:49:08Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/49c57505c828e741670549e42fc25f70e672a05d"
+    },
+    {
+      "sha": "1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2",
+      "shortSha": "1722feb",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Show actual autofill status and offer a verified HyperOS settings shortcut",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T10:41:41Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2"
+    },
     {
       "sha": "57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2",
       "shortSha": "57fe5b4",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/2d1619b20e9039901e63adf6fc21a2f90d5281e1"
     },
     {
-      "sha": "90eac6019f98b500f11a6525a31070775e58a07b",
-      "shortSha": "90eac60",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-12T18:57:24Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/90eac6019f98b500f11a6525a31070775e58a07b"
-    },
-    {
       "sha": "fda582ea4cc484782377fd2aa25e4699adf9d39b",
       "shortSha": "fda582e",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1740,16 +1750,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T01:46:17Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/661e15a6c5c5e3615bb3eea64f3de8725e0e006b"
-    },
-    {
-      "sha": "af5b657d00070b60dc19234d379609267b0a78e4",
-      "shortSha": "af5b657",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Choose a default database for new items in the Android ALL view",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T01:14:42Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/af5b657d00070b60dc19234d379609267b0a78e4"
     },
     {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
