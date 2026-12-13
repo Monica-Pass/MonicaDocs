@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T06:34:32.213Z",
+  "generatedAt": "2026-12-13T06:59:59.153Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 4
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "a75412198fe43173cc82ce03cb4d7cd766f31dbc",
+      "shortSha": "a754121",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview compact Android accounts and sync with expandable provider cards and a floating add button",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T06:58:36Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a75412198fe43173cc82ce03cb4d7cd766f31dbc"
+    },
+    {
+      "sha": "9c7d2916ba2a2c42c79738dd10586569e88b5d60",
+      "shortSha": "9c7d291",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Support signed Bitwarden v2 accounts and sealed personal vault items on F-Droid",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T06:32:54Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9c7d2916ba2a2c42c79738dd10586569e88b5d60"
+    },
     {
       "sha": "ee9c685e47a73b55cc17572c347e33a2bb077904",
       "shortSha": "ee9c685",
@@ -1652,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/642ce51ff23c3044f288e6d1ec5aefdde0bbddb8"
     },
     {
-      "sha": "c5cf458107fe1009efbe4973195bcd5d0a73a2dd",
-      "shortSha": "c5cf458",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix wallet popup anchors shifting card and ID detail tiles",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T09:41:51Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c5cf458107fe1009efbe4973195bcd5d0a73a2dd"
-    },
-    {
       "sha": "fb702b746b5218b906835d726e6e1606ddc7ea5c",
       "shortSha": "fb702b7",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-11T18:19:33Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/ea99b7e1646f9760b0ecce81149342f6b460604e"
-    },
-    {
-      "sha": "d98bf108d28a99b6b3293413a67b8cc7a0459bab",
-      "shortSha": "d98bf10",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Refine autofill menu corners and show linked app icons",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T17:27:35Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d98bf108d28a99b6b3293413a67b8cc7a0459bab"
     },
     {
       "sha": "0389c485b169ffab39edd993f9dc8983d05d6ded",
