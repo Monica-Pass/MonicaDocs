@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T15:16:07.946Z",
+  "generatedAt": "2026-12-13T17:12:48.870Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-13",
-      "count": 36
+      "count": 39
     }
   ],
   "latest": [
+    {
+      "sha": "d2677e002125dc2f84f1c62990b5b463d7e22140",
+      "shortSha": "d2677e0",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Trim per-frame resources and release detached vault rows after search",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T17:12:02Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d2677e002125dc2f84f1c62990b5b463d7e22140"
+    },
+    {
+      "sha": "7becb451bc4b390ae6fc49665edfe4af2533d7bf",
+      "shortSha": "7becb45",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: identify Monica on public homepages and detail Google data handling",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T15:52:18Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/7becb451bc4b390ae6fc49665edfe4af2533d7bf"
+    },
+    {
+      "sha": "541669c0867524ab9e894a61ae308ecdfaacdeda",
+      "shortSha": "541669c",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: link Monica policies from home and explain Google Drive access in five languages",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T15:40:41Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/541669c0867524ab9e894a61ae308ecdfaacdeda"
+    },
     {
       "sha": "3237dc682963e36e8741316b1fdd2af3f48f3b4f",
       "shortSha": "3237dc6",
@@ -1712,16 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/1b3ea8e2d4026a362d296d08f2ecff6a44b22adb"
     },
     {
-      "sha": "677d3cacd70fe61d1bc61c0077ff58703ce02626",
-      "shortSha": "677d3ca",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Align native backup ZIP with the browser engine and pin Rust 1.88 for host builds",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:21:56Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/677d3cacd70fe61d1bc61c0077ff58703ce02626"
-    },
-    {
       "sha": "1606391fef5e5b54db7271b8212aefd8d6d407b5",
       "shortSha": "1606391",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1862,16 +1882,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/807114f96774f3ffec67db2b9ccfb9cdff5f5fd3"
     },
     {
-      "sha": "c355f67409826e9df790a0ba00d56dc67b861b3e",
-      "shortSha": "c355f67",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-30T11:47:59Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/c355f67409826e9df790a0ba00d56dc67b861b3e"
-    },
-    {
       "sha": "341c4c008807885a86e0a1b7bcce232b9c439026",
       "shortSha": "341c4c0",
       "repo": "Monica-Pass/Monica-cli",
@@ -1900,16 +1910,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-11-29T19:11:26Z",
       "url": "https://github.com/Monica-Pass/Monica-cli/commit/e925d95a871a349e814fc02ec2d28914514b27f3"
-    },
-    {
-      "sha": "7abc6023c0cb96a61fd77ff3160e357c5d75f247",
-      "shortSha": "7abc602",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-11-29T10:35:19Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/7abc6023c0cb96a61fd77ff3160e357c5d75f247"
     },
     {
       "sha": "38e3f28fc7f9300f12cef90b007eb466abc276da",
