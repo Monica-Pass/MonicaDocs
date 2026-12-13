@@ -1,6 +1,7 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+description: Monica is an open-source Android password manager. Save passwords, generate two-factor authentication codes and manage private notes on your device without an account. In the standard edition, you can authorize Google Drive to back up and restore your data or sync database files you select.
 privacyLabel: Privacy Policy
 termsLabel: Terms of Service
 contactLabel: Contact the developer

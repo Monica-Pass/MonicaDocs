@@ -1,6 +1,7 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+description: Monica là trình quản lý mật khẩu mã nguồn mở cho Android. Bạn có thể lưu mật khẩu, tạo mã xác thực hai yếu tố và quản lý ghi chú riêng tư trên thiết bị mà không cần đăng ký. Trên bản tiêu chuẩn, bạn có thể cấp quyền truy cập Google Drive để sao lưu, khôi phục dữ liệu hoặc đồng bộ các tệp cơ sở dữ liệu đã chọn.
 privacyLabel: Chính sách quyền riêng tư
 termsLabel: Điều khoản dịch vụ
 contactLabel: Liên hệ nhà phát triển

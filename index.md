@@ -1,6 +1,7 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+description: Monica 是一款开源的 Android 密码管理器。你可以在设备上保存密码、生成双重验证代码和管理私密笔记，无需注册账号。普通版还可在你授权后连接 Google Drive，备份和恢复数据，或同步你指定的数据库文件。
 privacyLabel: 隐私权政策
 termsLabel: 服务条款
 contactLabel: 联系开发者

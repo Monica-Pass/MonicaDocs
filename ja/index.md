@@ -1,6 +1,7 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+description: Monica は Android 向けのオープンソースのパスワード管理アプリです。アカウント登録なしで、端末にパスワードを保存し、二段階認証コードを生成し、非公開のメモを管理できます。通常版では、Google Drive へのアクセスを許可すると、データのバックアップと復元、選択したデータベースファイルの同期ができます。
 privacyLabel: プライバシーポリシー
 termsLabel: 利用規約
 contactLabel: 開発者に連絡

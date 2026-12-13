@@ -3,12 +3,12 @@ import { computed } from 'vue';
 import { useData, withBase } from 'vitepress';
 
 const { lang, frontmatter } = useData();
-const copy: Record<string, { eyebrow: string; title: string; description: string; primary: string; secondary: string; note: string; section: string; sectionTitle: string; sectionText: string; security: string; securityTitle: string; securityText: string; explore: string; cloud: string; screen: string }> = {
-  'zh-CN': { eyebrow: '本地优先的密码管理器', title: '把数字生活，\n安心交给自己。', description: '密码、验证码和私密信息，都有一个妥善安放的地方。Monica 以本地优先和开源设计，让安全回归你的掌控。', primary: '下载 Monica', secondary: '探索 Monica 生态', note: '开源 · 本地优先 · 为 Android 而设计', section: 'EVERYDAY ESSENTIALS', sectionTitle: '重要的，都放在一起。', sectionText: '从日常登录到私密资料，让安全管理自然融入每一天。', security: 'BUILT FOR PRIVACY', securityTitle: '你的数据，\n由你做主。', securityText: '本地加密保护你的保险箱。需要时，你也可以自主选择使用 Bitwarden 或 WebDAV 进行同步与备份。', explore: '了解安全与使用指南', cloud: 'Monica Cloud · 开发中', screen: 'Monica 应用界面' },
-  'en-US': { eyebrow: 'A local-first password manager', title: 'Your digital life,\nin your hands.', description: 'A thoughtful home for your passwords, verification codes, and private information. Open source and local-first, Monica puts you in control.', primary: 'Download Monica', secondary: 'Explore the ecosystem', note: 'Open source · Local-first · Made for Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Everything important, together.', sectionText: 'From everyday sign-ins to private information, make security part of your routine.', security: 'BUILT FOR PRIVACY', securityTitle: 'Your data.\nYour choice.', securityText: 'Local encryption protects your vault. When you need it, choose Bitwarden or WebDAV for synchronization and backup.', explore: 'Explore the guide', cloud: 'Monica Cloud · Coming soon', screen: 'Monica app interface' },
-  'ja-JP': { eyebrow: 'ローカルファーストのパスワード管理', title: 'デジタルの暮らしを、\n自分の手に。', description: 'パスワード、認証コード、プライベートな情報をひとつの場所に。オープンソースの Monica が、大切なデータの管理を支えます。', primary: 'Monica をダウンロード', secondary: 'エコシステムを見る', note: 'オープンソース · ローカル優先 · Android 向け', section: 'EVERYDAY ESSENTIALS', sectionTitle: '大切なものを、ひとつに。', sectionText: '毎日のログインからプライベートな情報まで、安全な管理をもっと身近に。', security: 'BUILT FOR PRIVACY', securityTitle: 'あなたのデータは、\nあなたのもの。', securityText: 'ローカル暗号化で保管庫を保護。必要に応じて Bitwarden や WebDAV による同期・バックアップを選べます。', explore: 'ガイドを見る', cloud: 'Monica Cloud · 開発中', screen: 'Monica のアプリ画面' },
-  'ru-RU': { eyebrow: 'Локальный менеджер паролей', title: 'Ваша цифровая жизнь —\nв ваших руках.', description: 'Пароли, коды подтверждения и личные данные в одном месте. Monica с открытым исходным кодом помогает вам контролировать свои данные.', primary: 'Скачать Monica', secondary: 'Экосистема Monica', note: 'Открытый код · Локально · Для Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Всё важное — вместе.', sectionText: 'От ежедневного входа в аккаунты до личных заметок: безопасность становится привычной.', security: 'BUILT FOR PRIVACY', securityTitle: 'Ваши данные.\nВаш выбор.', securityText: 'Локальное шифрование защищает хранилище. При необходимости вы можете выбрать Bitwarden или WebDAV для синхронизации и резервного копирования.', explore: 'Открыть руководство', cloud: 'Monica Cloud · В разработке', screen: 'Интерфейс приложения Monica' },
-  'vi-VN': { eyebrow: 'Trình quản lý mật khẩu ưu tiên cục bộ', title: 'Cuộc sống số,\ntrong tay bạn.', description: 'Một nơi dành cho mật khẩu, mã xác thực và thông tin riêng tư. Monica mã nguồn mở giúp bạn chủ động kiểm soát dữ liệu của mình.', primary: 'Tải Monica', secondary: 'Khám phá hệ sinh thái', note: 'Mã nguồn mở · Ưu tiên cục bộ · Dành cho Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Mọi điều quan trọng, cùng một nơi.', sectionText: 'Từ đăng nhập hàng ngày đến thông tin riêng tư, bảo mật trở nên thật tự nhiên.', security: 'BUILT FOR PRIVACY', securityTitle: 'Dữ liệu của bạn.\nLựa chọn của bạn.', securityText: 'Mã hóa cục bộ bảo vệ kho dữ liệu. Khi cần, bạn có thể chọn Bitwarden hoặc WebDAV để đồng bộ và sao lưu.', explore: 'Xem hướng dẫn', cloud: 'Monica Cloud · Đang phát triển', screen: 'Giao diện ứng dụng Monica' },
+const copy: Record<string, { eyebrow: string; primary: string; secondary: string; note: string; section: string; sectionTitle: string; sectionText: string; security: string; securityTitle: string; securityText: string; explore: string; cloud: string; screen: string }> = {
+  'zh-CN': { eyebrow: '本地优先的密码管理器', primary: '下载 Monica', secondary: '探索 Monica 生态', note: '开源 · 本地优先 · 为 Android 而设计', section: 'EVERYDAY ESSENTIALS', sectionTitle: '重要的，都放在一起。', sectionText: '从日常登录到私密资料，让安全管理自然融入每一天。', security: 'BUILT FOR PRIVACY', securityTitle: '你的数据，\n由你做主。', securityText: '本地加密保护你的保险箱。需要时，你也可以自主选择使用 Bitwarden 或 WebDAV 进行同步与备份。', explore: '了解安全与使用指南', cloud: 'Monica Cloud · 开发中', screen: 'Monica 应用界面' },
+  'en-US': { eyebrow: 'A local-first password manager', primary: 'Download Monica', secondary: 'Explore the ecosystem', note: 'Open source · Local-first · Made for Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Everything important, together.', sectionText: 'From everyday sign-ins to private information, make security part of your routine.', security: 'BUILT FOR PRIVACY', securityTitle: 'Your data.\nYour choice.', securityText: 'Local encryption protects your vault. When you need it, choose Bitwarden or WebDAV for synchronization and backup.', explore: 'Explore the guide', cloud: 'Monica Cloud · Coming soon', screen: 'Monica app interface' },
+  'ja-JP': { eyebrow: 'ローカルファーストのパスワード管理', primary: 'Monica をダウンロード', secondary: 'エコシステムを見る', note: 'オープンソース · ローカル優先 · Android 向け', section: 'EVERYDAY ESSENTIALS', sectionTitle: '大切なものを、ひとつに。', sectionText: '毎日のログインからプライベートな情報まで、安全な管理をもっと身近に。', security: 'BUILT FOR PRIVACY', securityTitle: 'あなたのデータは、\nあなたのもの。', securityText: 'ローカル暗号化で保管庫を保護。必要に応じて Bitwarden や WebDAV による同期・バックアップを選べます。', explore: 'ガイドを見る', cloud: 'Monica Cloud · 開発中', screen: 'Monica のアプリ画面' },
+  'ru-RU': { eyebrow: 'Локальный менеджер паролей', primary: 'Скачать Monica', secondary: 'Экосистема Monica', note: 'Открытый код · Локально · Для Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Всё важное — вместе.', sectionText: 'От ежедневного входа в аккаунты до личных заметок: безопасность становится привычной.', security: 'BUILT FOR PRIVACY', securityTitle: 'Ваши данные.\nВаш выбор.', securityText: 'Локальное шифрование защищает хранилище. При необходимости вы можете выбрать Bitwarden или WebDAV для синхронизации и резервного копирования.', explore: 'Открыть руководство', cloud: 'Monica Cloud · В разработке', screen: 'Интерфейс приложения Monica' },
+  'vi-VN': { eyebrow: 'Trình quản lý mật khẩu ưu tiên cục bộ', primary: 'Tải Monica', secondary: 'Khám phá hệ sinh thái', note: 'Mã nguồn mở · Ưu tiên cục bộ · Dành cho Android', section: 'EVERYDAY ESSENTIALS', sectionTitle: 'Mọi điều quan trọng, cùng một nơi.', sectionText: 'Từ đăng nhập hàng ngày đến thông tin riêng tư, bảo mật trở nên thật tự nhiên.', security: 'BUILT FOR PRIVACY', securityTitle: 'Dữ liệu của bạn.\nLựa chọn của bạn.', securityText: 'Mã hóa cục bộ bảo vệ kho dữ liệu. Khi cần, bạn có thể chọn Bitwarden hoặc WebDAV để đồng bộ và sao lưu.', explore: 'Xem hướng dẫn', cloud: 'Monica Cloud · Đang phát triển', screen: 'Giao diện ứng dụng Monica' },
 };
 const t = computed(() => copy[lang.value] || copy['en-US']);
 const prefix = computed(() => ({ 'zh-CN': '', 'en-US': '/en', 'ja-JP': '/ja', 'ru-RU': '/ru', 'vi-VN': '/vi' }[lang.value] ?? '/en'));
@@ -21,8 +21,8 @@ const icons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-palett
     <section class="mh-hero mh-wrap">
       <div class="mh-intro">
         <div class="mh-eyebrow"><span class="mh-dot"></span>{{ t.eyebrow }}</div>
-        <h1>{{ t.title }}</h1>
-        <p class="mh-description">{{ t.description }}</p>
+        <h1>Monica</h1>
+        <p class="mh-description">{{ frontmatter.description }}</p>
         <div class="mh-actions">
           <a class="mh-button mh-button-primary" :href="withBase(`${prefix}/download.html`)">{{ t.primary }} <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
           <a class="mh-button mh-button-secondary" :href="withBase(`${prefix}/ecosystem.html`)">{{ t.secondary }} <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
@@ -41,7 +41,7 @@ const icons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-palett
         <div class="mh-phone"><img :src="withBase(`/Overview/${screenshot}/GeneratorPage.jpg`)" :alt="t.screen" /></div>
         <div class="mh-floating mh-floating-lock"><i class="ri-lock-2-fill"></i></div>
         <div class="mh-floating mh-floating-key"><i class="ri-key-2-line"></i></div>
-        <div class="mh-art-caption"><span>MONICA PASS</span><span>01 / 03</span></div>
+        <div class="mh-art-caption"><span>Monica</span></div>
       </div>
     </section>
     <div class="mh-strip"><div class="mh-wrap mh-strip-inner"><span><i class="ri-lock-password-line"></i> AES-256</span><span><i class="ri-smartphone-line"></i> Android Keystore</span><span><i class="ri-code-s-slash-line"></i> Open Source</span><span><i class="ri-fingerprint-line"></i> Local First</span></div></div>
@@ -50,7 +50,12 @@ const icons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-palett
       <div class="mh-feature-grid"><article v-for="(feature, index) in frontmatter.landingFeatures" :key="feature.title" class="mh-feature"><div class="mh-feature-top"><span class="mh-feature-icon"><i :class="icons[index]" aria-hidden="true"></i></span><span class="mh-number">0{{ index + 1 }}</span></div><h3>{{ feature.title }}</h3><p>{{ feature.details }}</p></article></div>
     </section>
     <section class="mh-security mh-wrap"><div class="mh-security-panel"><div class="mh-security-symbol" aria-hidden="true"><div><i class="ri-shield-keyhole-line"></i></div><span>PRIVATE BY DESIGN</span></div><div class="mh-security-copy"><p class="mh-kicker">{{ t.security }} <span>— 02</span></p><h2>{{ t.securityTitle }}</h2><p>{{ t.securityText }}</p><a :href="withBase(`${prefix}/guide/intro.html`)">{{ t.explore }} <i class="ri-arrow-right-line"></i></a></div></div></section>
-    <div class="mh-bottom mh-wrap"><span>MONICA PASS <span class="mh-bottom-star">✳</span></span><a :href="withBase('/login')">{{ t.cloud }} <i class="ri-arrow-right-up-line"></i></a></div>
+    <div class="mh-bottom mh-wrap">
+      <span>Monica</span>
+      <a :href="withBase(`${prefix}/ecosystem/MonicaCloudReadme.html`)">
+        {{ t.cloud }} <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+      </a>
+    </div>
   </div>
 </template>
 
@@ -93,11 +98,9 @@ const icons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-palett
 
 /* Motion stays subtle, and is only enabled when the visitor permits it. */
 @media (prefers-reduced-motion: no-preference) {
-  .mh-intro > * {
+  .mh-actions, .mh-note {
     animation: mh-enter 650ms cubic-bezier(.2, .7, .2, 1) both;
   }
-  .mh-intro h1 { animation-delay: 80ms; }
-  .mh-description { animation-delay: 160ms; }
   .mh-actions { animation-delay: 240ms; }
   .mh-note { animation-delay: 320ms; }
   .mh-art { animation: mh-enter 800ms 120ms cubic-bezier(.2, .7, .2, 1) both; }
