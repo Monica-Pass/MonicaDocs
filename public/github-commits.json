@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T15:04:59.917Z",
+  "generatedAt": "2026-12-13T15:16:07.946Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 35
+      "count": 36
     }
   ],
   "latest": [
+    {
+      "sha": "3237dc682963e36e8741316b1fdd2af3f48f3b4f",
+      "shortSha": "3237dc6",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview the Android security center and saved domain comparison",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T15:14:15Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/3237dc682963e36e8741316b1fdd2af3f48f3b4f"
+    },
     {
       "sha": "c2e2cf2d37c368f59482b2615619611c59ca58da",
       "shortSha": "c2e2cf2",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T09:52:04Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/1b3ea8e2d4026a362d296d08f2ecff6a44b22adb"
-    },
-    {
-      "sha": "cf96c60937336bf57d429af7c4886e70a36fc86c",
-      "shortSha": "cf96c60",
-      "repo": "Monica-Pass/Monica",
-      "message": "Align sync status badges beside the account expand control in the preview",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:47:52Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/cf96c60937336bf57d429af7c4886e70a36fc86c"
     },
     {
       "sha": "677d3cacd70fe61d1bc61c0077ff58703ce02626",
