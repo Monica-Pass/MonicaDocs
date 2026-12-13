@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T11:48:29.209Z",
+  "generatedAt": "2026-12-13T11:49:37.205Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 26
+      "count": 27
     }
   ],
   "latest": [
+    {
+      "sha": "9de36b933c26b9354b042b78ba87d735e70cccb0",
+      "shortSha": "9de36b9",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep settings navigation visible and mirror swipe gestures in the Arabic preview",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T11:48:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9de36b933c26b9354b042b78ba87d735e70cccb0"
+    },
     {
       "sha": "867c7f26d0ccd2e8c0957431bc020ac144fe7b7a",
       "shortSha": "867c7f2",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T06:32:54Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9c7d2916ba2a2c42c79738dd10586569e88b5d60"
-    },
-    {
-      "sha": "ee9c685e47a73b55cc17572c347e33a2bb077904",
-      "shortSha": "ee9c685",
-      "repo": "Monica-Pass/Monica",
-      "message": "Support signed Bitwarden v2 accounts and sealed personal vault items on Android",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T06:32:27Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ee9c685e47a73b55cc17572c347e33a2bb077904"
     },
     {
       "sha": "79d164d6c968dad4cce9b9f0f2389767b67550bd",
