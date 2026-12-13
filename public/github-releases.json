@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:26:59.381Z",
+  "updatedAt": "2026-12-13T23:21:01.334Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1163,
+              "downloadCount": 1164,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -43,7 +43,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 921,
+              "downloadCount": 922,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -431,7 +431,7 @@
             {
               "name": "monica-extension-1.0.107-firefox-unsigned.xpi",
               "size": 14310721,
-              "downloadCount": 19,
+              "downloadCount": 23,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107-firefox-unsigned.xpi",
               "contentType": "application/x-xpinstall"
             },
