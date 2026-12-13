@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T13:14:17.792Z",
+  "generatedAt": "2026-12-13T14:15:55.664Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 32
+      "count": 33
     }
   ],
   "latest": [
+    {
+      "sha": "762ec9560a3cf910816f2a6779cba0af27b37195",
+      "shortSha": "762ec95",
+      "repo": "Monica-Pass/Monica",
+      "message": "Support Bitwarden v2 personal password and KDF changes and portable sealed items",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T14:13:04Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/762ec9560a3cf910816f2a6779cba0af27b37195"
+    },
     {
       "sha": "6d9c1b8eaa52d50caf2f76c6a0077c249d234026",
       "shortSha": "6d9c1b8",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T09:05:22Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1606391fef5e5b54db7271b8212aefd8d6d407b5"
-    },
-    {
-      "sha": "b983b7de211e0a3089d00828ec97c66c6d796bf6",
-      "shortSha": "b983b7d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix the overlapping Add button and system Back in Wallet trash",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:05:00Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b983b7de211e0a3089d00828ec97c66c6d796bf6"
     },
     {
       "sha": "9c7d2916ba2a2c42c79738dd10586569e88b5d60",
