@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T09:52:46.684Z",
+  "generatedAt": "2026-12-13T10:44:04.140Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 14
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2",
+      "shortSha": "57fe5b4",
+      "repo": "Monica-Pass/Monica",
+      "message": "Show actual autofill status and offer a verified HyperOS settings shortcut",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T10:40:51Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/57fe5b4bb5c5ad510c95a6a7142172d4998aa7d2"
+    },
     {
       "sha": "1b3ea8e2d4026a362d296d08f2ecff6a44b22adb",
       "shortSha": "1b3ea8e",
@@ -1670,16 +1680,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-12T16:59:05Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/fda582ea4cc484782377fd2aa25e4699adf9d39b"
-    },
-    {
-      "sha": "cada53671b54f83f0511d5ba148764c12aa3e9c7",
-      "shortSha": "cada536",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-12T16:59:04Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/cada53671b54f83f0511d5ba148764c12aa3e9c7"
     },
     {
       "sha": "a145eb2f0bfc65df5968fed8d1e5828002d94ffa",
