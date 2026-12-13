@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T00:14:08.926Z",
+  "generatedAt": "2026-12-13T05:55:03.561Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 1
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "sha": "1de2fd38dcd561b6e9e820ee17809aeaf0c978ce",
+      "shortSha": "1de2fd3",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview native Bitwarden and Steam approval sheets from account screens",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T05:54:07Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/1de2fd38dcd561b6e9e820ee17809aeaf0c978ce"
+    },
+    {
+      "sha": "79d164d6c968dad4cce9b9f0f2389767b67550bd",
+      "shortSha": "79d164d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Keep autofill verification with the host through rotation and revoke stale KeePass reads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T00:16:41Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/79d164d6c968dad4cce9b9f0f2389767b67550bd"
+    },
     {
       "sha": "40c0f5929397271ba071f282e185faa4b4ccd8b9",
       "shortSha": "40c0f59",
@@ -1662,16 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/661e15a6c5c5e3615bb3eea64f3de8725e0e006b"
     },
     {
-      "sha": "06638d76dedf8bd0705b506eff93c7309a663ec9",
-      "shortSha": "06638d7",
-      "repo": "Monica-Pass/Monica",
-      "message": "Apply new page layouts only on fresh Android installs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T01:45:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/06638d76dedf8bd0705b506eff93c7309a663ec9"
-    },
-    {
       "sha": "af5b657d00070b60dc19234d379609267b0a78e4",
       "shortSha": "af5b657",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-11T17:27:35Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d98bf108d28a99b6b3293413a67b8cc7a0459bab"
-    },
-    {
-      "sha": "4fe9ba22ea1f723f9ed1842663c1535393991cb3",
-      "shortSha": "4fe9ba2",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Improve Android autofill field selection and prevent partial credentials",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-11T16:46:58Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/4fe9ba22ea1f723f9ed1842663c1535393991cb3"
     },
     {
       "sha": "0389c485b169ffab39edd993f9dc8983d05d6ded",
