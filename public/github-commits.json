@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T14:15:55.664Z",
+  "generatedAt": "2026-12-13T15:04:59.917Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 33
+      "count": 35
     }
   ],
   "latest": [
+    {
+      "sha": "c2e2cf2d37c368f59482b2615619611c59ca58da",
+      "shortSha": "c2e2cf2",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Honor Bitwarden prelogin settings and link account actions to the selected web vault",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T15:03:35Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/c2e2cf2d37c368f59482b2615619611c59ca58da"
+    },
+    {
+      "sha": "6b85e9cdc2282e3314ee6ff782ee34617a67fad8",
+      "shortSha": "6b85e9c",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Support Bitwarden v2 personal password and KDF changes and portable sealed items",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T14:14:02Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6b85e9cdc2282e3314ee6ff782ee34617a67fad8"
+    },
     {
       "sha": "762ec9560a3cf910816f2a6779cba0af27b37195",
       "shortSha": "762ec95",
@@ -1702,16 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/677d3cacd70fe61d1bc61c0077ff58703ce02626"
     },
     {
-      "sha": "a6b46ffdbe2398eeeec94a4ae4f1eb564e2b7063",
-      "shortSha": "a6b46ff",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Separate confirmed saves from refreshes and preserve drafts and popup matches",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:06:06Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/a6b46ffdbe2398eeeec94a4ae4f1eb564e2b7063"
-    },
-    {
       "sha": "1606391fef5e5b54db7271b8212aefd8d6d407b5",
       "shortSha": "1606391",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1800,16 +1810,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T10:26:53Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8b26740f4652cc7b3b75c526b982ae021fa8c7fb"
-    },
-    {
-      "sha": "642ce51ff23c3044f288e6d1ec5aefdde0bbddb8",
-      "shortSha": "642ce51",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix wallet popup anchors shifting card and ID detail tiles",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T09:41:59Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/642ce51ff23c3044f288e6d1ec5aefdde0bbddb8"
     },
     {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
