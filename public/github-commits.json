@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T11:03:21.736Z",
+  "generatedAt": "2026-12-13T11:14:53.488Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 21
+      "count": 22
     }
   ],
   "latest": [
+    {
+      "sha": "27c3515d673dd39d017fecec07386c48f47f4df3",
+      "shortSha": "27c3515",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep the sync dock heading continuous and preview Steam login requests",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T11:13:53Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/27c3515d673dd39d017fecec07386c48f47f4df3"
+    },
     {
       "sha": "aaaf37f4235eff66488db3355b337a19296cb539",
       "shortSha": "aaaf37f",
@@ -1680,16 +1690,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T00:16:41Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/79d164d6c968dad4cce9b9f0f2389767b67550bd"
-    },
-    {
-      "sha": "40c0f5929397271ba071f282e185faa4b4ccd8b9",
-      "shortSha": "40c0f59",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep autofill verification with the host through rotation and revoke stale KeePass reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T00:13:36Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/40c0f5929397271ba071f282e185faa4b4ccd8b9"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
