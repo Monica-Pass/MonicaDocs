@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T18:47:24.629Z",
+  "generatedAt": "2026-12-13T19:19:51.513Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 45
+      "count": 47
     }
   ],
   "latest": [
+    {
+      "sha": "b4faa0b4cceb80246a08b1676240e5b5b4797dc2",
+      "shortSha": "b4faa0b",
+      "repo": "Monica-Pass/Monica",
+      "message": "Remember Google Drive backup passwords per account and verify interrupted captures and uploads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T19:19:13Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b4faa0b4cceb80246a08b1676240e5b5b4797dc2"
+    },
+    {
+      "sha": "b654ce5cefb639a8ca9ffc4c3e11dd62577a66b1",
+      "shortSha": "b654ce5",
+      "repo": "Monica-Pass/Monica",
+      "message": "Verify Android preview publication with the built-in Actions client before notifying docs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T19:14:23Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b654ce5cefb639a8ca9ffc4c3e11dd62577a66b1"
+    },
     {
       "sha": "f44788bb35e97cf2545e3dda4576ce71d158277b",
       "shortSha": "f44788b",
@@ -1672,16 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/9de36b933c26b9354b042b78ba87d735e70cccb0"
     },
     {
-      "sha": "867c7f26d0ccd2e8c0957431bc020ac144fe7b7a",
-      "shortSha": "867c7f2",
-      "repo": "Monica-Pass/Monica",
-      "message": "Recover LAN sync from unreadable duplicate attachments (#208)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:47:37Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/867c7f26d0ccd2e8c0957431bc020ac144fe7b7a"
-    },
-    {
       "sha": "7b7aa9d4cc8d2ca7ad0baea1cc6e3c4ed5355523",
       "shortSha": "7b7aa9d",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T11:17:59Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/172be6db40a72c788c69dfa7866551c298dc6b41"
-    },
-    {
-      "sha": "27c3515d673dd39d017fecec07386c48f47f4df3",
-      "shortSha": "27c3515",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep the sync dock heading continuous and preview Steam login requests",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:13:53Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/27c3515d673dd39d017fecec07386c48f47f4df3"
     },
     {
       "sha": "aaaf37f4235eff66488db3355b337a19296cb539",
