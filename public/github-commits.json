@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T10:59:18.643Z",
+  "generatedAt": "2026-12-13T11:03:21.736Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-13",
-      "count": 19
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "aaaf37f4235eff66488db3355b337a19296cb539",
+      "shortSha": "aaaf37f",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Unify system autofill menu insets and tighten nested corners",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T11:02:39Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aaaf37f4235eff66488db3355b337a19296cb539"
+    },
+    {
+      "sha": "64f2ba9bfcbbb59cd3316de61661ef68ab31139b",
+      "shortSha": "64f2ba9",
+      "repo": "Monica-Pass/Monica",
+      "message": "Unify system autofill menu insets and tighten nested corners",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T11:02:26Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/64f2ba9bfcbbb59cd3316de61661ef68ab31139b"
+    },
     {
       "sha": "f997db220b730a4e7be9f73f99ff55e2a87aeb9a",
       "shortSha": "f997db2",
@@ -1692,16 +1712,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7528dfba39892ef4d54097d3b59766cdb0238697"
     },
     {
-      "sha": "2d1619b20e9039901e63adf6fc21a2f90d5281e1",
-      "shortSha": "2d1619b",
-      "repo": "Monica-Pass/Monica",
-      "message": "Review Bitwarden device logins and copy native vault OTPs after autofill",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T19:07:11Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2d1619b20e9039901e63adf6fc21a2f90d5281e1"
-    },
-    {
       "sha": "fda582ea4cc484782377fd2aa25e4699adf9d39b",
       "shortSha": "fda582e",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1760,16 +1770,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T09:16:19Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/fb702b746b5218b906835d726e6e1606ddc7ea5c"
-    },
-    {
-      "sha": "661e15a6c5c5e3615bb3eea64f3de8725e0e006b",
-      "shortSha": "661e15a",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Apply new page layouts only on fresh Android installs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T01:46:17Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/661e15a6c5c5e3615bb3eea64f3de8725e0e006b"
     },
     {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
