@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T17:45:04.631Z",
+  "generatedAt": "2026-12-13T18:08:13.635Z",
   "range": {
     "from": "2025-12-14",
     "to": "2026-12-13"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-13",
-      "count": 40
+      "count": 41
     }
   ],
   "latest": [
+    {
+      "sha": "4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4",
+      "shortSha": "4c18916",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Guide partial login fills and verify popup and editor transitions in real browsers",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T18:07:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4"
+    },
     {
       "sha": "64bed5b06895a3783e21f09d89221afc08bc6f78",
       "shortSha": "64bed5b",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T10:58:42Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f997db220b730a4e7be9f73f99ff55e2a87aeb9a"
-    },
-    {
-      "sha": "021aa99a59b5fbbee2549ed16960834b8d5e8834",
-      "shortSha": "021aa99",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Filter autofill suggestions before copying and bound popup frame waits",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T10:55:58Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/021aa99a59b5fbbee2549ed16960834b8d5e8834"
     },
     {
       "sha": "49c57505c828e741670549e42fc25f70e672a05d",
