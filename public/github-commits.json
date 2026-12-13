@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-12T21:12:13.631Z",
+  "generatedAt": "2026-12-13T00:14:08.926Z",
   "range": {
-    "from": "2025-12-13",
-    "to": "2026-12-12"
+    "from": "2025-12-14",
+    "to": "2026-12-13"
   },
   "activity": [
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1478,9 +1474,23 @@
     {
       "date": "2026-12-12",
       "count": 22
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1
     }
   ],
   "latest": [
+    {
+      "sha": "40c0f5929397271ba071f282e185faa4b4ccd8b9",
+      "shortSha": "40c0f59",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep autofill verification with the host through rotation and revoke stale KeePass reads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T00:13:36Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/40c0f5929397271ba071f282e185faa4b4ccd8b9"
+    },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
       "shortSha": "b11224a",
@@ -1670,16 +1680,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T01:14:42Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/af5b657d00070b60dc19234d379609267b0a78e4"
-    },
-    {
-      "sha": "011b655f601536757674ed28dfb01b3358dc2920",
-      "shortSha": "011b655",
-      "repo": "Monica-Pass/Monica",
-      "message": "Choose a default database for new items in the Android ALL view",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T01:14:23Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/011b655f601536757674ed28dfb01b3358dc2920"
     },
     {
       "sha": "68f6efa370e2d2b671258ebde5db928c7b3750c2",
