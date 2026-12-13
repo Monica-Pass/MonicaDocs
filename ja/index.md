@@ -1,6 +1,9 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+privacyLabel: プライバシーポリシー
+termsLabel: 利用規約
+contactLabel: 開発者に連絡
 
 landingFeatures:
   - title: パスワード管理
@@ -19,6 +22,6 @@ landingFeatures:
     details: "Android Keystore は対応する鍵情報を保護しますが、ハードウェア保護は端末に依存します。解錠後のプロセスは平文を扱います。Root、コード注入、侵害された OS での機密性は保証できません。"
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: 選べる同期とバックアップ
-    details: データをローカルで管理し、必要に応じて Bitwarden や WebDAV で同期・バックアップできます。
+    details: Bitwarden や WebDAV を利用できます。Android 通常版では、Google Drive へのアクセスを許可すると、データのバックアップと復元、データベースファイルの同期もできます。
     icon: <i class="ri-cloud-off-fill"></i>
 ---

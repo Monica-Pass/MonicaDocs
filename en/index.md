@@ -1,6 +1,9 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+privacyLabel: Privacy Policy
+termsLabel: Terms of Service
+contactLabel: Contact the developer
 
 landingFeatures:
   - title: Password Manager
@@ -19,6 +22,6 @@ landingFeatures:
     details: "Android Keystore protects the relevant local key material; hardware backing depends on the device. An unlocked process handles plaintext. Root, injected code and a compromised operating system are outside any reliable confidentiality guarantee."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Optional sync and backup
-    details: Manage data locally and choose Bitwarden or WebDAV when you need synchronization or backup.
+    details: Choose Bitwarden or WebDAV, or connect Google Drive in the standard Android edition to back up and restore your data and sync database files.
     icon: <i class="ri-cloud-off-fill"></i>
 ---

@@ -1,6 +1,9 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+privacyLabel: 隐私权政策
+termsLabel: 服务条款
+contactLabel: 联系开发者
 
 landingFeatures:
   - title: 密码管理
@@ -19,6 +22,6 @@ landingFeatures:
     details: "Android Keystore 保护相应本地密钥材料，硬件支持取决于设备。解锁后的进程需要处理明文；不能承诺 Root、系统注入或受控设备仍然安全。"
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: 自主同步与备份
-    details: 本地优先管理数据，并可按需使用 Bitwarden 或 WebDAV 进行同步与备份。
+    details: 可按需使用 Bitwarden 或 WebDAV。Android 普通版还可在你授权后通过 Google Drive 备份、恢复数据和同步数据库文件。
     icon: <i class="ri-cloud-off-fill"></i>
 ---

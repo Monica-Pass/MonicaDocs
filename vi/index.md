@@ -1,6 +1,9 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+privacyLabel: Chính sách quyền riêng tư
+termsLabel: Điều khoản dịch vụ
+contactLabel: Liên hệ nhà phát triển
 
 landingFeatures:
   - title: Quản lý mật khẩu
@@ -19,6 +22,6 @@ landingFeatures:
     details: "Android Keystore bảo vệ vật liệu khóa tương ứng; hỗ trợ phần cứng tùy thiết bị. Tiến trình đã mở khóa xử lý văn bản rõ. Không thể đảm bảo bí mật khi có root, mã bị chèn hoặc hệ điều hành bị xâm nhập."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Đồng bộ và sao lưu tùy chọn
-    details: Quản lý dữ liệu cục bộ và chọn Bitwarden hoặc WebDAV để đồng bộ và sao lưu khi cần.
+    details: Bạn có thể dùng Bitwarden hoặc WebDAV. Trên bản Android tiêu chuẩn, bạn còn có thể cấp quyền cho Monica dùng Google Drive để sao lưu, khôi phục dữ liệu và đồng bộ tệp cơ sở dữ liệu.
     icon: <i class="ri-cloud-off-fill"></i>
 ---

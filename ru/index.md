@@ -1,6 +1,9 @@
 ---
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
+privacyLabel: Политика конфиденциальности
+termsLabel: Условия использования
+contactLabel: Связаться с разработчиком
 
 landingFeatures:
   - title: Менеджер паролей
@@ -19,6 +22,6 @@ landingFeatures:
     details: "Android Keystore защищает соответствующие ключевые материалы; аппаратная защита зависит от устройства. Разблокированный процесс обрабатывает открытые данные. Конфиденциальность при root, внедрении кода или взломанной ОС не гарантируется."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Синхронизация на ваш выбор
-    details: Управляйте данными локально и при необходимости используйте Bitwarden или WebDAV для синхронизации и резервного копирования.
+    details: Используйте Bitwarden или WebDAV. В обычной версии для Android можно также подключить Google Drive для резервного копирования, восстановления данных и синхронизации файлов баз данных.
     icon: <i class="ri-cloud-off-fill"></i>
 ---
