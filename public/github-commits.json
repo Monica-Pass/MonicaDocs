@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-13T22:58:00.264Z",
+  "generatedAt": "2026-12-14T02:23:31.531Z",
   "range": {
-    "from": "2025-12-14",
-    "to": "2026-12-13"
+    "from": "2025-12-15",
+    "to": "2026-12-14"
   },
   "activity": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
     {
       "date": "2025-12-15",
       "count": 0
@@ -1477,10 +1473,44 @@
     },
     {
       "date": "2026-12-13",
-      "count": 48
+      "count": 49
+    },
+    {
+      "date": "2026-12-14",
+      "count": 2
     }
   ],
   "latest": [
+    {
+      "sha": "c95d2658ea3769ee71478fbd6d5e27c5d06e7d91",
+      "shortSha": "c95d265",
+      "repo": "Monica-Pass/Monica",
+      "message": "Target Android 17 and verify local network access and opt-in predictive back",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-14T02:19:41Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c95d2658ea3769ee71478fbd6d5e27c5d06e7d91"
+    },
+    {
+      "sha": "15ba778b275aab3efd7b09eec4eceb492b0d9203",
+      "shortSha": "15ba778",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Limit sync reads to changed rows, finalize batch commits once and fix encrypted merges and search",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-14T01:12:28Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/15ba778b275aab3efd7b09eec4eceb492b0d9203"
+    },
+    {
+      "sha": "b73aeb87b17dbd9332ee34492d64ba3afa478bb0",
+      "shortSha": "b73aeb8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reconcile Bitwarden OTP formats and restore Android regression checks",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-13T23:01:51Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b73aeb87b17dbd9332ee34492d64ba3afa478bb0"
+    },
     {
       "sha": "43e3ef8081e5cd4c3c0c085d8794a885e8e5045e",
       "shortSha": "43e3ef8",
@@ -1672,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/570c6e3e5658f838a0e0f9f69caa02faa87f2df1"
     },
     {
-      "sha": "2b4516434bfdf9f6fc5418d1e39a6281272ceb8a",
-      "shortSha": "2b45164",
-      "repo": "Monica-Pass/Monica",
-      "message": "Design a reusable Material 3 Expressive delete dialog in the native preview",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T12:31:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2b4516434bfdf9f6fc5418d1e39a6281272ceb8a"
-    },
-    {
       "sha": "db18aba05e5e180bfe364f7bfaa129c97038d11b",
       "shortSha": "db18aba",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1820,16 +1840,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-12T12:12:41Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/a145eb2f0bfc65df5968fed8d1e5828002d94ffa"
-    },
-    {
-      "sha": "8f09817150ef7fb6fe9314aefea76faf4a941bdf",
-      "shortSha": "8f09817",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "docs: refresh Android security, privacy and usage guidance [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T12:12:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8f09817150ef7fb6fe9314aefea76faf4a941bdf"
     },
     {
       "sha": "ea99b7e1646f9760b0ecce81149342f6b460604e",
@@ -2410,16 +2420,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-08-31T15:31:48Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/1457390ed1e212e50244ab9eef2a9c24b35de0c0"
-    },
-    {
-      "sha": "73e0c899d023d450aa5f68e4915fc16b930fbab0",
-      "shortSha": "73e0c89",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "chore: ignore Android smoke build outputs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T15:25:34Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/73e0c899d023d450aa5f68e4915fc16b930fbab0"
     },
     {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
