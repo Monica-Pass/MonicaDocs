@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-14T16:52:19.071Z",
+  "generatedAt": "2026-12-14T20:45:29.091Z",
   "range": {
     "from": "2025-12-15",
     "to": "2026-12-14"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-14",
-      "count": 8
+      "count": 11
     }
   ],
   "latest": [
+    {
+      "sha": "36fbf8b812d60ad42a94a141440b8096a8dda012",
+      "shortSha": "36fbf8b",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "fix(ui): keep the KeePass policy boxes usable at 1280x800",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-14T20:44:53Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/36fbf8b812d60ad42a94a141440b8096a8dda012"
+    },
+    {
+      "sha": "5fabe818bf7e8a598fd63acca17ee24c3f47c413",
+      "shortSha": "5fabe81",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "ci(release): build packages beside the quality gate and reuse the Check verdict",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-14T20:44:53Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/5fabe818bf7e8a598fd63acca17ee24c3f47c413"
+    },
+    {
+      "sha": "f57b4ff9d3c27d24096a9492e3f475d3bfce7bf7",
+      "shortSha": "f57b4ff",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-14T20:02:13Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f57b4ff9d3c27d24096a9492e3f475d3bfce7bf7"
+    },
     {
       "sha": "91d340ed80e473de2fb37144fca149859dddcc56",
       "shortSha": "91d340e",
@@ -1740,16 +1770,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T13:13:25Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6d9c1b8eaa52d50caf2f76c6a0077c249d234026"
-    },
-    {
-      "sha": "e5839c28ec72e5ab4d44c5ca4fa6ad1c01d448a8",
-      "shortSha": "e5839c2",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview icon-only swipe actions with progressive resistance and velocity-aware return",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T13:13:11Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e5839c28ec72e5ab4d44c5ca4fa6ad1c01d448a8"
     },
     {
       "sha": "570c6e3e5658f838a0e0f9f69caa02faa87f2df1",
@@ -2280,26 +2300,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
       "date": "2026-10-20T06:40:35Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/6dbaa455cc1d0592dbcccad7c7bc8e4b39d58e90"
-    },
-    {
-      "sha": "fe4855c721110cfe80678b17f57940796fa8444d",
-      "shortSha": "fe4855c",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "perf(ci): cut redundant checkout, restore and Linux setup work (#73)",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-10-20T04:57:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/fe4855c721110cfe80678b17f57940796fa8444d"
-    },
-    {
-      "sha": "2cc44947d92d8e69b58387b0df49f6cca7b09606",
-      "shortSha": "2cc4494",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "release: bump version to 0.3.1 (#72)",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-10-20T04:57:18Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/2cc44947d92d8e69b58387b0df49f6cca7b09606"
     },
     {
       "sha": "b388636f95ac5b0a0d930be2eeba2481d503ddf7",
