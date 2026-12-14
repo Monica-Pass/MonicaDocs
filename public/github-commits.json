@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-14T14:18:20.275Z",
+  "generatedAt": "2026-12-14T14:21:01.902Z",
   "range": {
     "from": "2025-12-15",
     "to": "2026-12-14"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-14",
-      "count": 5
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "eae1a73c1852564f7d0a375cff4bf70bf2ed8549",
+      "shortSha": "eae1a73",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "release: bump version to 0.4.0",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-14T14:20:31Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/eae1a73c1852564f7d0a375cff4bf70bf2ed8549"
+    },
     {
       "sha": "b6df8166caad1c5fd23b16cbda12d0ab855a79ce",
       "shortSha": "b6df816",
@@ -2290,16 +2300,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
       "date": "2026-10-20T04:08:06Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/23b9b8e32500c72ae75dbefe27f3a5ac8d07ef73"
-    },
-    {
-      "sha": "0848cf9cbe8edfe03436c8a3c7e74e64fb523a4a",
-      "shortSha": "0848cf9",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "Bump Microsoft.Data.Sqlite from 10.0.8 to 10.0.13 (#66)",
-      "authorName": "dependabot[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
-      "date": "2026-10-20T03:52:42Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/0848cf9cbe8edfe03436c8a3c7e74e64fb523a4a"
     },
     {
       "sha": "b388636f95ac5b0a0d930be2eeba2481d503ddf7",
