@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-14T02:23:31.531Z",
+  "generatedAt": "2026-12-14T14:18:20.275Z",
   "range": {
     "from": "2025-12-15",
     "to": "2026-12-14"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-14",
-      "count": 2
+      "count": 5
     }
   ],
   "latest": [
+    {
+      "sha": "b6df8166caad1c5fd23b16cbda12d0ab855a79ce",
+      "shortSha": "b6df816",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "feat: upgrade Avalonia 12.2.1/deps, align Android parity (Waves 1-4), and retire Timeline",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-14T14:17:47Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b6df8166caad1c5fd23b16cbda12d0ab855a79ce"
+    },
+    {
+      "sha": "a3279046543e76719f18819e77889db61f738f70",
+      "shortSha": "a327904",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Stream title index rebuilds, accelerate commit ancestry and read snapshot sizes without loading payloads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-14T03:36:56Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/a3279046543e76719f18819e77889db61f738f70"
+    },
+    {
+      "sha": "778faad5036efdd74b69dc1eda08e15d9b0ac30c",
+      "shortSha": "778faad",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Target Android 17 and verify local network access and opt-in predictive back",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-14T02:21:20Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/778faad5036efdd74b69dc1eda08e15d9b0ac30c"
+    },
     {
       "sha": "c95d2658ea3769ee71478fbd6d5e27c5d06e7d91",
       "shortSha": "c95d265",
@@ -1810,16 +1840,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/189438881?v=4",
       "date": "2026-12-12T21:04:50Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/b11224aeb883e00e375ea667a5b1d488b779c36c"
-    },
-    {
-      "sha": "7528dfba39892ef4d54097d3b59766cdb0238697",
-      "shortSha": "7528dfb",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Review Bitwarden device logins and copy native vault OTPs after autofill",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-12T19:07:12Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/7528dfba39892ef4d54097d3b59766cdb0238697"
     },
     {
       "sha": "fda582ea4cc484782377fd2aa25e4699adf9d39b",
@@ -2282,16 +2302,6 @@
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/0848cf9cbe8edfe03436c8a3c7e74e64fb523a4a"
     },
     {
-      "sha": "1669ee30aeb73cbf3b65d65946e9103e302c84e6",
-      "shortSha": "1669ee3",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "Bump xunit.runner.visualstudio from 3.1.4 to 4.0.1 (#64)",
-      "authorName": "dependabot[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
-      "date": "2026-10-20T03:52:30Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/1669ee30aeb73cbf3b65d65946e9103e302c84e6"
-    },
-    {
       "sha": "b388636f95ac5b0a0d930be2eeba2481d503ddf7",
       "shortSha": "b388636",
       "repo": "Monica-Pass/Monica-cli",
@@ -2410,16 +2420,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-08-31T15:41:56Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/88058b9fab85d0d11b13a6c5a16e9b69b933a61d"
-    },
-    {
-      "sha": "1457390ed1e212e50244ab9eef2a9c24b35de0c0",
-      "shortSha": "1457390",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "docs: close MDBX3 long operations task",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T15:31:48Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/1457390ed1e212e50244ab9eef2a9c24b35de0c0"
     },
     {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
