@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T06:05:43.122Z",
+  "generatedAt": "2026-12-15T07:47:43.156Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-15",
-      "count": 3
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "68ad277e58966e5c9f2524ae1a0c623d10db83e1",
+      "shortSha": "68ad277",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Support category selection for file imports and Wi-Fi sync",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T07:46:55Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/68ad277e58966e5c9f2524ae1a0c623d10db83e1"
+    },
+    {
+      "sha": "8933dc84224c11c43e97ed58e6ea05247ab39a32",
+      "shortSha": "8933dc8",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "docs: align MDBX upgrade rules and client guides with runtime and Monica bindings",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T07:42:50Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/8933dc84224c11c43e97ed58e6ea05247ab39a32"
+    },
+    {
+      "sha": "a026c0269e9305621d46c2ba13a4afcb58a196f6",
+      "shortSha": "a026c02",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Group MDBX history and add redacted revision comparisons and guarded restores",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T06:46:35Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/a026c0269e9305621d46c2ba13a4afcb58a196f6"
+    },
     {
       "sha": "b788e48b2d68c73299985048491ea35850a11bbb",
       "shortSha": "b788e48",
@@ -1850,16 +1880,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T11:02:39Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aaaf37f4235eff66488db3355b337a19296cb539"
-    },
-    {
-      "sha": "f997db220b730a4e7be9f73f99ff55e2a87aeb9a",
-      "shortSha": "f997db2",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Separate provider sync outcomes from refresh errors and discard stale session results",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T10:58:42Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f997db220b730a4e7be9f73f99ff55e2a87aeb9a"
     },
     {
       "sha": "1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2",
@@ -2400,26 +2420,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-08-31T16:01:09Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/5cf8af697727095654884e0a76bec6ca12d0ce6b"
-    },
-    {
-      "sha": "2c1d5fc6925d9149ed0d0847514a9cb2133ae140",
-      "shortSha": "2c1d5fc",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "docs: mark MDBX3 implementation complete",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T15:51:35Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/2c1d5fc6925d9149ed0d0847514a9cb2133ae140"
-    },
-    {
-      "sha": "25652cdbbf2b86f09e96ecf1eada4071562ac02d",
-      "shortSha": "25652cd",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "test: make MDBX3 Android smoke release-selectable",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T15:46:31Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/25652cdbbf2b86f09e96ecf1eada4071562ac02d"
     },
     {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
