@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:29:51.489Z",
+  "updatedAt": "2026-12-15T15:30:35.090Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1380,
+              "downloadCount": 1386,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
