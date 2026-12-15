@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-14T20:45:29.091Z",
+  "generatedAt": "2026-12-15T06:05:43.122Z",
   "range": {
-    "from": "2025-12-15",
-    "to": "2026-12-14"
+    "from": "2025-12-16",
+    "to": "2026-12-15"
   },
   "activity": [
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
     {
       "date": "2025-12-16",
       "count": 0
@@ -1478,9 +1474,43 @@
     {
       "date": "2026-12-14",
       "count": 11
+    },
+    {
+      "date": "2026-12-15",
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "sha": "b788e48b2d68c73299985048491ea35850a11bbb",
+      "shortSha": "b788e48",
+      "repo": "Monica-Pass/Monica",
+      "message": "Import 1Password 1PUX archives with custom fields, history and attachments",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T06:05:11Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b788e48b2d68c73299985048491ea35850a11bbb"
+    },
+    {
+      "sha": "0b10da70e34a907c1f6d85bef6d888dc85108b86",
+      "shortSha": "0b10da7",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Import 1Password 1PUX archives with custom fields, history and attachments",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T06:05:11Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/0b10da70e34a907c1f6d85bef6d888dc85108b86"
+    },
+    {
+      "sha": "e01aa4859c5fb8d0d3bef5d0a48ee280736dd86c",
+      "shortSha": "e01aa48",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Harden sync replay and tag merges, compact attachment deltas and page local searches",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T04:38:44Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/e01aa4859c5fb8d0d3bef5d0a48ee280736dd86c"
+    },
     {
       "sha": "36fbf8b812d60ad42a94a141440b8096a8dda012",
       "shortSha": "36fbf8b",
@@ -1752,16 +1782,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6b85e9cdc2282e3314ee6ff782ee34617a67fad8"
     },
     {
-      "sha": "762ec9560a3cf910816f2a6779cba0af27b37195",
-      "shortSha": "762ec95",
-      "repo": "Monica-Pass/Monica",
-      "message": "Support Bitwarden v2 personal password and KDF changes and portable sealed items",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T14:13:04Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/762ec9560a3cf910816f2a6779cba0af27b37195"
-    },
-    {
       "sha": "6d9c1b8eaa52d50caf2f76c6a0077c249d234026",
       "shortSha": "6d9c1b8",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1870,16 +1890,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T06:32:54Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9c7d2916ba2a2c42c79738dd10586569e88b5d60"
-    },
-    {
-      "sha": "79d164d6c968dad4cce9b9f0f2389767b67550bd",
-      "shortSha": "79d164d",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep autofill verification with the host through rotation and revoke stale KeePass reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T00:16:41Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/79d164d6c968dad4cce9b9f0f2389767b67550bd"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
@@ -2410,16 +2420,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-08-31T15:46:31Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/25652cdbbf2b86f09e96ecf1eada4071562ac02d"
-    },
-    {
-      "sha": "88058b9fab85d0d11b13a6c5a16e9b69b933a61d",
-      "shortSha": "88058b9",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "docs: align MDBX3 artifact provenance",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T15:41:56Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/88058b9fab85d0d11b13a6c5a16e9b69b933a61d"
     },
     {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
