@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T15:10:59.530Z",
+  "generatedAt": "2026-12-15T15:30:36.220Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-15",
-      "count": 31
+      "count": 33
     }
   ],
   "latest": [
+    {
+      "sha": "83524c477f330e21017877fb6c6521fd3a9de6e4",
+      "shortSha": "83524c4",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reuse the new-item database reveal in Move and Copy",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T15:29:39Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/83524c477f330e21017877fb6c6521fd3a9de6e4"
+    },
+    {
+      "sha": "a0041990d8bd1c4c8fc3053149cc2e1fff73358d",
+      "shortSha": "a004199",
+      "repo": "Monica-Pass/Monica",
+      "message": "Reuse the new-item database reveal in Move and Copy",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T15:29:38Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/a0041990d8bd1c4c8fc3053149cc2e1fff73358d"
+    },
     {
       "sha": "7d597cfdac10a541eeaceb16bdf361b24478587d",
       "shortSha": "7d597cf",
@@ -1882,16 +1902,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/778faad5036efdd74b69dc1eda08e15d9b0ac30c"
     },
     {
-      "sha": "c95d2658ea3769ee71478fbd6d5e27c5d06e7d91",
-      "shortSha": "c95d265",
-      "repo": "Monica-Pass/Monica",
-      "message": "Target Android 17 and verify local network access and opt-in predictive back",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-14T02:19:41Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c95d2658ea3769ee71478fbd6d5e27c5d06e7d91"
-    },
-    {
       "sha": "15ba778b275aab3efd7b09eec4eceb492b0d9203",
       "shortSha": "15ba778",
       "repo": "Monica-Pass/Mdbx",
@@ -1910,16 +1920,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T23:01:51Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b73aeb87b17dbd9332ee34492d64ba3afa478bb0"
-    },
-    {
-      "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
-      "shortSha": "881c0b3",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Verify vault transfers, reconcile Bitwarden creates and bound MDBX retries",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T18:31:28Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/881c0b39ae125278b89ec1fa44334fb92a2d40c5"
     },
     {
       "sha": "4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4",
