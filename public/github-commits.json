@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T10:18:30.453Z",
+  "generatedAt": "2026-12-15T11:33:20.866Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-15",
-      "count": 16
+      "count": 20
     }
   ],
   "latest": [
+    {
+      "sha": "528a62d61f8527089b8f21837a89585df90ff6eb",
+      "shortSha": "528a62d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Add Google Authenticator QR transfers and verified plaintext TOTP CSV export (#212)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T11:32:35Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/528a62d61f8527089b8f21837a89585df90ff6eb"
+    },
+    {
+      "sha": "7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a",
+      "shortSha": "7a2f2eb",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Preserve the frozen UniFFI checksum for upgrade_vault",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T11:16:29Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a"
+    },
+    {
+      "sha": "8b9c57de63ad611359b6c974f5869f7693781e52",
+      "shortSha": "8b9c57d",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Write MDBX-3 vaults and directly upgrade legacy formats on verified open",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T11:08:54Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/8b9c57de63ad611359b6c974f5869f7693781e52"
+    },
+    {
+      "sha": "845d06d5558212fc2510a239debc6923b7737e76",
+      "shortSha": "845d06d",
+      "repo": "Monica-Pass/Monica-Cloud",
+      "message": "docs: use the published release image tag",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-15T10:58:36Z",
+      "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/845d06d5558212fc2510a239debc6923b7737e76"
+    },
     {
       "sha": "2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76",
       "shortSha": "2aeb694",
@@ -1790,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T19:14:23Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/b654ce5cefb639a8ca9ffc4c3e11dd62577a66b1"
-    },
-    {
-      "sha": "f44788bb35e97cf2545e3dda4576ce71d158277b",
-      "shortSha": "f44788b",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge remote-tracking branch 'origin/main'",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T18:35:36Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f44788bb35e97cf2545e3dda4576ce71d158277b"
     },
     {
       "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
@@ -2412,26 +2442,6 @@
       "url": "https://github.com/Monica-Pass/Monica-cli/commit/982049b9fb3fed82b53384e4c92f5bae6acc9ca4"
     },
     {
-      "sha": "d1d3cc4fdff4e33fcb70099b3e7df36eeae43ba4",
-      "shortSha": "d1d3cc4",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "Merge pull request #5 from Monica-Pass/codex/mdbx3-build-id",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-09-03T23:06:59Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/d1d3cc4fdff4e33fcb70099b3e7df36eeae43ba4"
-    },
-    {
-      "sha": "90005c8c608c952093a4522ffa507a562e2e39a4",
-      "shortSha": "90005c8",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "build: preserve MDBX3 GNU build IDs when stripping Android libraries",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-09-03T22:49:38Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/90005c8c608c952093a4522ffa507a562e2e39a4"
-    },
-    {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
       "shortSha": "f7575ef",
       "repo": "Monica-Pass/Monica-CE",
@@ -2470,16 +2480,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-08-09T17:58:58Z",
       "url": "https://github.com/Monica-Pass/Monica-CE/commit/f06913866794679cbb795fb7cfe9e77fa5a49f47"
-    },
-    {
-      "sha": "db44d3fbb806152b2f5b6db7559c5076b5144abc",
-      "shortSha": "db44d3f",
-      "repo": "Monica-Pass/Monica-Cloud",
-      "message": "fix.图标不居中的问题",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-08-05T09:51:35Z",
-      "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/db44d3fbb806152b2f5b6db7559c5076b5144abc"
     }
   ]
 }
