@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T07:47:43.156Z",
+  "generatedAt": "2026-12-15T08:08:05.162Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 6
+      "count": 7
     }
   ],
   "latest": [
+    {
+      "sha": "2ee48e809bb823a1294a1aba871902c1b16d5a02",
+      "shortSha": "2ee48e8",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: guide Monica MDBX integration from the shipped bindings and mark legacy specs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T08:07:25Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/2ee48e809bb823a1294a1aba871902c1b16d5a02"
+    },
     {
       "sha": "68ad277e58966e5c9f2524ae1a0c623d10db83e1",
       "shortSha": "68ad277",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T15:40:41Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/541669c0867524ab9e894a61ae308ecdfaacdeda"
-    },
-    {
-      "sha": "3237dc682963e36e8741316b1fdd2af3f48f3b4f",
-      "shortSha": "3237dc6",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview the Android security center and saved domain comparison",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T15:14:15Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3237dc682963e36e8741316b1fdd2af3f48f3b4f"
     },
     {
       "sha": "c2e2cf2d37c368f59482b2615619611c59ca58da",
