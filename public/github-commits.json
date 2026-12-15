@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T08:27:23.917Z",
+  "generatedAt": "2026-12-15T09:02:27.186Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-15",
-      "count": 9
+      "count": 12
     }
   ],
   "latest": [
+    {
+      "sha": "3f335e52223b25e912bcf4a7c811c227009b947a",
+      "shortSha": "3f335e5",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Update edited login indexes in place and narrow popup and trash searches",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T09:01:31Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/3f335e52223b25e912bcf4a7c811c227009b947a"
+    },
+    {
+      "sha": "06901d1703d2514b661af0df8989003467e4d0ba",
+      "shortSha": "06901d1",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "Preserve branch ancestry, compare Android history fields and restore entry location",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T08:54:12Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/06901d1703d2514b661af0df8989003467e4d0ba"
+    },
+    {
+      "sha": "5439c89f526727b13bac58c0d1c48118691c1457",
+      "shortSha": "5439c89",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Integrate security center, account sync and login reviews with live notification fallback",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T08:33:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5439c89f526727b13bac58c0d1c48118691c1457"
+    },
     {
       "sha": "1b146268ef9140ba77e9dc01b18857be147bd694",
       "shortSha": "1b14626",
@@ -1852,16 +1882,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/db18aba05e5e180bfe364f7bfaa129c97038d11b"
     },
     {
-      "sha": "7b7aa9d4cc8d2ca7ad0baea1cc6e3c4ed5355523",
-      "shortSha": "7b7aa9d",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Benchmark first and repeat popup document loads in isolated Chrome profiles",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:44:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/7b7aa9d4cc8d2ca7ad0baea1cc6e3c4ed5355523"
-    },
-    {
       "sha": "22aabeb798a05a76ecf91663355a3bc42d6fcf57",
       "shortSha": "22aabeb",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1900,16 +1920,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T09:05:22Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1606391fef5e5b54db7271b8212aefd8d6d407b5"
-    },
-    {
-      "sha": "9c7d2916ba2a2c42c79738dd10586569e88b5d60",
-      "shortSha": "9c7d291",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Support signed Bitwarden v2 accounts and sealed personal vault items on F-Droid",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T06:32:54Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9c7d2916ba2a2c42c79738dd10586569e88b5d60"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
@@ -2410,16 +2420,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-09-03T22:49:38Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/90005c8c608c952093a4522ffa507a562e2e39a4"
-    },
-    {
-      "sha": "5cf8af697727095654884e0a76bec6ca12d0ce6b",
-      "shortSha": "5cf8af6",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "build: enforce MDBX2 capability parity",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-08-31T16:01:09Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/5cf8af697727095654884e0a76bec6ca12d0ce6b"
     },
     {
       "sha": "f7575ef7bab57a71e80d4fb8259f0e5494c8fb1a",
