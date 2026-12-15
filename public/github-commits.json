@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T09:02:27.186Z",
+  "generatedAt": "2026-12-15T09:36:03.700Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 12
+      "count": 13
     }
   ],
   "latest": [
+    {
+      "sha": "d634e2b23d57993a51ac2a69d8fed39495c88625",
+      "shortSha": "d634e2b",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Avoid repeated group scans, search normalization and confirmed save updates",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T09:35:13Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d634e2b23d57993a51ac2a69d8fed39495c88625"
+    },
     {
       "sha": "3f335e52223b25e912bcf4a7c811c227009b947a",
       "shortSha": "3f335e5",
@@ -1870,16 +1880,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T13:09:38Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/570c6e3e5658f838a0e0f9f69caa02faa87f2df1"
-    },
-    {
-      "sha": "db18aba05e5e180bfe364f7bfaa129c97038d11b",
-      "shortSha": "db18aba",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Precompute M3E shape paths to reduce repeat popup startup time",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T12:08:00Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/db18aba05e5e180bfe364f7bfaa129c97038d11b"
     },
     {
       "sha": "22aabeb798a05a76ecf91663355a3bc42d6fcf57",
