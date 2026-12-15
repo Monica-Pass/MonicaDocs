@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T08:17:05.620Z",
+  "generatedAt": "2026-12-15T08:27:23.917Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 8
+      "count": 9
     }
   ],
   "latest": [
+    {
+      "sha": "1b146268ef9140ba77e9dc01b18857be147bd694",
+      "shortSha": "1b14626",
+      "repo": "Monica-Pass/Monica",
+      "message": "Integrate security center, account sync and login reviews with live notification fallback",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T08:26:27Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/1b146268ef9140ba77e9dc01b18857be147bd694"
+    },
     {
       "sha": "929e21d6e6e23f59e22aa12cd92853a5163a1946",
       "shortSha": "929e21d",
@@ -1740,16 +1750,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T18:31:28Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/881c0b39ae125278b89ec1fa44334fb92a2d40c5"
-    },
-    {
-      "sha": "7ca90c80d20d6fdae2a08ea457a2ac37be2b8e75",
-      "shortSha": "7ca90c8",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-13T18:29:17Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7ca90c80d20d6fdae2a08ea457a2ac37be2b8e75"
     },
     {
       "sha": "4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4",
