@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T12:58:17.447Z",
+  "generatedAt": "2026-12-15T13:01:15.918Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 25
+      "count": 26
     }
   ],
   "latest": [
+    {
+      "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
+      "shortSha": "e326993",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Upgrade the Windows helper to 0.1.7 and verify the MDBX3 executable in both packages",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T12:58:52Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e3269935c9527965b98fbaf728441f5b656305b0"
+    },
     {
       "sha": "5ad012ab6e642e2f46ec7dd2f5152afee2c47064",
       "shortSha": "5ad012a",
@@ -1900,16 +1910,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T17:44:02Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/64bed5b06895a3783e21f09d89221afc08bc6f78"
-    },
-    {
-      "sha": "d2677e002125dc2f84f1c62990b5b463d7e22140",
-      "shortSha": "d2677e0",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Trim per-frame resources and release detached vault rows after search",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T17:12:02Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d2677e002125dc2f84f1c62990b5b463d7e22140"
     },
     {
       "sha": "7becb451bc4b390ae6fc49665edfe4af2533d7bf",
