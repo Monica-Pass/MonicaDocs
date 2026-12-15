@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T13:01:15.918Z",
+  "generatedAt": "2026-12-15T14:05:59.993Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-15",
-      "count": 26
+      "count": 29
     }
   ],
   "latest": [
+    {
+      "sha": "72564e61ae4a8de4a0bb22622072a017f5cad25f",
+      "shortSha": "72564e6",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Keep merged Bitwarden sync requests from reporting success and retry interrupted downloads once",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T14:05:15Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/72564e61ae4a8de4a0bb22622072a017f5cad25f"
+    },
+    {
+      "sha": "c55e906a9e800e7241bb3820538dda8cdc81531c",
+      "shortSha": "c55e906",
+      "repo": "Monica-Pass/Monica",
+      "message": "Keep merged Bitwarden sync requests from reporting success and retry interrupted downloads once",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T14:05:13Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c55e906a9e800e7241bb3820538dda8cdc81531c"
+    },
+    {
+      "sha": "8d7eb8d56d6567e4fc4804f416d5cdd0b8d9cc8d",
+      "shortSha": "8d7eb8d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reuse scoped password search data, refresh literal field matches and narrow vault and autofill reads",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T13:15:28Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8d7eb8d56d6567e4fc4804f416d5cdd0b8d9cc8d"
+    },
     {
       "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
       "shortSha": "e326993",
@@ -1872,16 +1902,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/43e3ef8081e5cd4c3c0c085d8794a885e8e5045e"
     },
     {
-      "sha": "b4faa0b4cceb80246a08b1676240e5b5b4797dc2",
-      "shortSha": "b4faa0b",
-      "repo": "Monica-Pass/Monica",
-      "message": "Remember Google Drive backup passwords per account and verify interrupted captures and uploads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T19:19:13Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b4faa0b4cceb80246a08b1676240e5b5b4797dc2"
-    },
-    {
       "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
       "shortSha": "881c0b3",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1940,26 +1960,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T14:14:02Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6b85e9cdc2282e3314ee6ff782ee34617a67fad8"
-    },
-    {
-      "sha": "22aabeb798a05a76ecf91663355a3bc42d6fcf57",
-      "shortSha": "22aabeb",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Recover LAN sync from unreadable duplicate attachments (#208)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:37:45Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/22aabeb798a05a76ecf91663355a3bc42d6fcf57"
-    },
-    {
-      "sha": "aaaf37f4235eff66488db3355b337a19296cb539",
-      "shortSha": "aaaf37f",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Unify system autofill menu insets and tighten nested corners",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:02:39Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aaaf37f4235eff66488db3355b337a19296cb539"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
