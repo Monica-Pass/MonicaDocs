@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T15:30:36.220Z",
+  "generatedAt": "2026-12-15T16:35:19.298Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-15",
-      "count": 33
+      "count": 35
     }
   ],
   "latest": [
+    {
+      "sha": "b89a6a4ec7b181d228e0a50ca6d2361e604d35ad",
+      "shortSha": "b89a6a4",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign Android attachment previews around the file content",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T16:33:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b89a6a4ec7b181d228e0a50ca6d2361e604d35ad"
+    },
+    {
+      "sha": "a16fe599d5c09944eab0a86bf64032c14bb801a7",
+      "shortSha": "a16fe59",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign Android attachment previews around the file content",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T16:33:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a16fe599d5c09944eab0a86bf64032c14bb801a7"
+    },
     {
       "sha": "83524c477f330e21017877fb6c6521fd3a9de6e4",
       "shortSha": "83524c4",
@@ -1832,16 +1852,6 @@
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/5fabe818bf7e8a598fd63acca17ee24c3f47c413"
     },
     {
-      "sha": "f57b4ff9d3c27d24096a9492e3f475d3bfce7bf7",
-      "shortSha": "f57b4ff",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-14T20:02:13Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f57b4ff9d3c27d24096a9492e3f475d3bfce7bf7"
-    },
-    {
       "sha": "91d340ed80e473de2fb37144fca149859dddcc56",
       "shortSha": "91d340e",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1910,16 +1920,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-14T01:12:28Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/15ba778b275aab3efd7b09eec4eceb492b0d9203"
-    },
-    {
-      "sha": "b73aeb87b17dbd9332ee34492d64ba3afa478bb0",
-      "shortSha": "b73aeb8",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reconcile Bitwarden OTP formats and restore Android regression checks",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T23:01:51Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b73aeb87b17dbd9332ee34492d64ba3afa478bb0"
     },
     {
       "sha": "4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4",
