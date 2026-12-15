@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T11:33:20.866Z",
+  "generatedAt": "2026-12-15T11:40:43.569Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 20
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "9e879b06e9a174ac5f474b29d5f078f5f511b4f1",
+      "shortSha": "9e879b0",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Support Android-compatible ML-DSA and P-384 passkeys with vault-aware registration and verified backup state",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T11:39:57Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/9e879b06e9a174ac5f474b29d5f078f5f511b4f1"
+    },
     {
       "sha": "528a62d61f8527089b8f21837a89585df90ff6eb",
       "shortSha": "528a62d",
@@ -1920,16 +1930,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T13:13:25Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6d9c1b8eaa52d50caf2f76c6a0077c249d234026"
-    },
-    {
-      "sha": "570c6e3e5658f838a0e0f9f69caa02faa87f2df1",
-      "shortSha": "570c6e3",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Support Bitwarden v2 accounts and verified sealed transfers",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T13:09:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/570c6e3e5658f838a0e0f9f69caa02faa87f2df1"
     },
     {
       "sha": "22aabeb798a05a76ecf91663355a3bc42d6fcf57",
