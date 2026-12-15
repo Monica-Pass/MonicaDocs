@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T14:05:59.993Z",
+  "generatedAt": "2026-12-15T15:10:59.530Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-15",
-      "count": 29
+      "count": 31
     }
   ],
   "latest": [
+    {
+      "sha": "7d597cfdac10a541eeaceb16bdf361b24478587d",
+      "shortSha": "7d597cf",
+      "repo": "Monica-Pass/Monica",
+      "message": "Restore Bitwarden and Steam login approvals",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T15:03:54Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7d597cfdac10a541eeaceb16bdf361b24478587d"
+    },
+    {
+      "sha": "d9cba8b21946d8eb25d923d6ed554008903111f7",
+      "shortSha": "d9cba8b",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Restore Bitwarden and Steam login approvals",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T15:03:54Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d9cba8b21946d8eb25d923d6ed554008903111f7"
+    },
     {
       "sha": "72564e61ae4a8de4a0bb22622072a017f5cad25f",
       "shortSha": "72564e6",
@@ -1892,16 +1912,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b73aeb87b17dbd9332ee34492d64ba3afa478bb0"
     },
     {
-      "sha": "43e3ef8081e5cd4c3c0c085d8794a885e8e5045e",
-      "shortSha": "43e3ef8",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reconcile Bitwarden OTP formats and require passing Android unit tests",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T22:57:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/43e3ef8081e5cd4c3c0c085d8794a885e8e5045e"
-    },
-    {
       "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
       "shortSha": "881c0b3",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1950,16 +1960,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T15:40:41Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/541669c0867524ab9e894a61ae308ecdfaacdeda"
-    },
-    {
-      "sha": "6b85e9cdc2282e3314ee6ff782ee34617a67fad8",
-      "shortSha": "6b85e9c",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Support Bitwarden v2 personal password and KDF changes and portable sealed items",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T14:14:02Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6b85e9cdc2282e3314ee6ff782ee34617a67fad8"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
