@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:42:57.948Z",
+  "updatedAt": "2026-12-15T03:00:10.389Z",
   "repos": [
     {
       "id": "android",
@@ -19,14 +19,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1179,
+              "downloadCount": 1304,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.334-26121012-97.APK",
               "size": 38527860,
-              "downloadCount": 37,
+              "downloadCount": 42,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-armeabi-v7a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             }
@@ -43,7 +43,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 923,
+              "downloadCount": 927,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -67,7 +67,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "size": 40075338,
-              "downloadCount": 757,
+              "downloadCount": 758,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.332/Monica-Android-arm64-v8a-1.0.332-26112912-01-passkey-patch.APK",
               "contentType": "application/octet-stream"
             },
@@ -266,6 +266,51 @@
       "platform": "windows",
       "releases": [
         {
+          "tag": "v0.5.0",
+          "prerelease": false,
+          "name": "Monica 0.5.0",
+          "body": "**Full Changelog**: https://github.com/Monica-Pass/Monica-by-Avalonia/compare/v0.3.1...v0.5.0",
+          "publishedAt": "2026-12-15T01:04:41Z",
+          "htmlUrl": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/tag/v0.5.0",
+          "assets": [
+            {
+              "name": "Monica-0.5.0-linux-x64-jit.deb",
+              "size": 93194378,
+              "downloadCount": 1,
+              "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-linux-x64-jit.deb",
+              "contentType": "application/x-debian-package"
+            },
+            {
+              "name": "Monica-0.5.0-osx-arm64-jit.dmg",
+              "size": 127570293,
+              "downloadCount": 1,
+              "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-osx-arm64-jit.dmg",
+              "contentType": "application/x-apple-diskimage"
+            },
+            {
+              "name": "Monica-0.5.0-osx-x64-jit.dmg",
+              "size": 133714342,
+              "downloadCount": 1,
+              "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-osx-x64-jit.dmg",
+              "contentType": "application/x-apple-diskimage"
+            },
+            {
+              "name": "Monica-0.5.0-windows-x64-jit-setup.exe",
+              "size": 102078276,
+              "downloadCount": 4,
+              "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-windows-x64-jit-setup.exe",
+              "contentType": "application/x-msdos-program"
+            },
+            {
+              "name": "SHA256SUMS",
+              "size": 394,
+              "downloadCount": 2,
+              "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/SHA256SUMS",
+              "contentType": "application/octet-stream"
+            }
+          ]
+        },
+        {
           "tag": "v0.3.1",
           "prerelease": true,
           "name": "Monica 0.3.1",
@@ -276,63 +321,63 @@
             {
               "name": "Monica-0.3.1-linux-x64-aot.deb",
               "size": 59914420,
-              "downloadCount": 8,
+              "downloadCount": 9,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-linux-x64-aot.deb",
               "contentType": "application/x-debian-package"
             },
             {
               "name": "Monica-0.3.1-linux-x64-jit.deb",
               "size": 92469632,
-              "downloadCount": 8,
+              "downloadCount": 9,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-linux-x64-jit.deb",
               "contentType": "application/x-debian-package"
             },
             {
               "name": "Monica-0.3.1-osx-arm64-aot.dmg",
               "size": 73545306,
-              "downloadCount": 6,
+              "downloadCount": 7,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-osx-arm64-aot.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.1-osx-arm64-jit.dmg",
               "size": 125525518,
-              "downloadCount": 10,
+              "downloadCount": 11,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-osx-arm64-jit.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.1-osx-x64-aot.dmg",
               "size": 78946564,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-osx-x64-aot.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.1-osx-x64-jit.dmg",
               "size": 131784910,
-              "downloadCount": 9,
+              "downloadCount": 10,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-osx-x64-jit.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.1-windows-x64-aot-setup.exe",
               "size": 74586181,
-              "downloadCount": 54,
+              "downloadCount": 56,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-windows-x64-aot-setup.exe",
               "contentType": "application/x-msdos-program"
             },
             {
               "name": "Monica-0.3.1-windows-x64-jit-setup.exe",
               "size": 100783467,
-              "downloadCount": 123,
+              "downloadCount": 128,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/Monica-0.3.1-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
             {
               "name": "SHA256SUMS",
               "size": 788,
-              "downloadCount": 5,
+              "downloadCount": 6,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.1/SHA256SUMS",
               "contentType": "application/octet-stream"
             }
@@ -349,63 +394,63 @@
             {
               "name": "Monica-0.3.0-linux-x64-aot.deb",
               "size": 57443436,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-linux-x64-aot.deb",
               "contentType": "application/x-debian-package"
             },
             {
               "name": "Monica-0.3.0-linux-x64-jit.deb",
               "size": 90110340,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-linux-x64-jit.deb",
               "contentType": "application/x-debian-package"
             },
             {
               "name": "Monica-0.3.0-osx-arm64-aot.dmg",
               "size": 71042776,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-osx-arm64-aot.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.0-osx-arm64-jit.dmg",
               "size": 122659683,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-osx-arm64-jit.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.0-osx-x64-aot.dmg",
               "size": 75991388,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-osx-x64-aot.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.0-osx-x64-jit.dmg",
               "size": 129409539,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-osx-x64-jit.dmg",
               "contentType": "application/x-apple-diskimage"
             },
             {
               "name": "Monica-0.3.0-windows-x64-aot-setup.exe",
               "size": 71807046,
-              "downloadCount": 30,
+              "downloadCount": 31,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-windows-x64-aot-setup.exe",
               "contentType": "application/x-msdos-program"
             },
             {
               "name": "Monica-0.3.0-windows-x64-jit-setup.exe",
               "size": 98900579,
-              "downloadCount": 19,
+              "downloadCount": 20,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/Monica-0.3.0-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
             {
               "name": "SHA256SUMS",
               "size": 788,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.3.0/SHA256SUMS",
               "contentType": "application/octet-stream"
             }
@@ -445,7 +490,7 @@
             {
               "name": "monica-extension-1.0.107.zip",
               "size": 14387164,
-              "downloadCount": 89,
+              "downloadCount": 99,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107.zip",
               "contentType": "application/zip"
             },
@@ -459,7 +504,7 @@
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6.zip",
               "size": 3923363,
-              "downloadCount": 27,
+              "downloadCount": 37,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-mdbx2-host-windows-x64-0.1.6.zip",
               "contentType": "application/zip"
             },
@@ -635,7 +680,7 @@
             {
               "name": "monica-extension-1.0.107-firefox-unsigned-preview-c2e2cf2d37c3-49125363384-1.xpi",
               "size": 10762995,
-              "downloadCount": 0,
+              "downloadCount": 3,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.107-firefox-unsigned-preview-c2e2cf2d37c3-49125363384-1.xpi",
               "contentType": "application/x-xpinstall"
             },
