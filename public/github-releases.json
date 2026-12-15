@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:00:10.389Z",
+  "updatedAt": "2026-12-15T06:34:02.270Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1304,
+              "downloadCount": 1348,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -297,7 +297,7 @@
             {
               "name": "Monica-0.5.0-windows-x64-jit-setup.exe",
               "size": 102078276,
-              "downloadCount": 4,
+              "downloadCount": 5,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
@@ -680,7 +680,7 @@
             {
               "name": "monica-extension-1.0.107-firefox-unsigned-preview-c2e2cf2d37c3-49125363384-1.xpi",
               "size": 10762995,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.107-firefox-unsigned-preview-c2e2cf2d37c3-49125363384-1.xpi",
               "contentType": "application/x-xpinstall"
             },
@@ -694,7 +694,7 @@
             {
               "name": "monica-extension-1.0.107-preview-c2e2cf2d37c3-49125363384-1.zip",
               "size": 10840483,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.107-preview-c2e2cf2d37c3-49125363384-1.zip",
               "contentType": "application/zip"
             },
@@ -708,7 +708,7 @@
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6-preview-c2e2cf2d37c3-49125363384-1.zip",
               "size": 3923123,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.6-preview-c2e2cf2d37c3-49125363384-1.zip",
               "contentType": "application/zip"
             },
