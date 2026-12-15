@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T09:36:03.700Z",
+  "generatedAt": "2026-12-15T10:18:30.453Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-15",
-      "count": 13
+      "count": 16
     }
   ],
   "latest": [
+    {
+      "sha": "2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76",
+      "shortSha": "2aeb694",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Support ML-DSA and P-384 Android passkeys with vault-aware negotiation and counter protection",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T10:17:38Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76"
+    },
+    {
+      "sha": "ecee96d66f38baac16b0e5e001bed04605a894ca",
+      "shortSha": "ecee96d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Support ML-DSA and P-384 Android passkeys with vault-aware negotiation and counter protection",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T10:17:22Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ecee96d66f38baac16b0e5e001bed04605a894ca"
+    },
+    {
+      "sha": "de835b174c0071585c859f3c71b32bf23dc226ea",
+      "shortSha": "de835b1",
+      "repo": "Monica-Pass/Monica-Cloud",
+      "message": "feat: production-ready Monica Cloud",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-15T09:42:32Z",
+      "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/de835b174c0071585c859f3c71b32bf23dc226ea"
+    },
     {
       "sha": "d634e2b23d57993a51ac2a69d8fed39495c88625",
       "shortSha": "d634e2b",
@@ -1772,16 +1802,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/f44788bb35e97cf2545e3dda4576ce71d158277b"
     },
     {
-      "sha": "b2558107763e1b1b74da46e703017e19576815b7",
-      "shortSha": "b255810",
-      "repo": "Monica-Pass/Monica",
-      "message": "Verify vault transfers, reconcile Bitwarden creates and bound MDBX retries",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T18:34:07Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b2558107763e1b1b74da46e703017e19576815b7"
-    },
-    {
       "sha": "881c0b39ae125278b89ec1fa44334fb92a2d40c5",
       "shortSha": "881c0b3",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1910,16 +1930,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T10:41:41Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2"
-    },
-    {
-      "sha": "1606391fef5e5b54db7271b8212aefd8d6d407b5",
-      "shortSha": "1606391",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix the overlapping Add button and system Back in Wallet trash",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T09:05:22Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1606391fef5e5b54db7271b8212aefd8d6d407b5"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
@@ -2470,16 +2480,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-08-05T09:51:35Z",
       "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/db44d3fbb806152b2f5b6db7559c5076b5144abc"
-    },
-    {
-      "sha": "85b7e48b92eadb3531418df09387f9472f8f4794",
-      "shortSha": "85b7e48",
-      "repo": "Monica-Pass/Monica-Cloud",
-      "message": "Update README.md",
-      "authorName": "XMZO",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/50775621?v=4",
-      "date": "2026-07-24T12:32:19Z",
-      "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/85b7e48b92eadb3531418df09387f9472f8f4794"
     }
   ]
 }
