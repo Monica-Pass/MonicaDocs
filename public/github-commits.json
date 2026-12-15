@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T11:40:43.569Z",
+  "generatedAt": "2026-12-15T12:22:37.388Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-15",
-      "count": 21
+      "count": 23
     }
   ],
   "latest": [
+    {
+      "sha": "f12b76f91fa724e200352a9d5224bc313f80d7a8",
+      "shortSha": "f12b76f",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Align the extension codename with Ononoki Yotsugi and preserve passkey safety during file transfers",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T12:21:37Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f12b76f91fa724e200352a9d5224bc313f80d7a8"
+    },
+    {
+      "sha": "9ed292b6bc042d434a74cb69c6ec92ed19f7e989",
+      "shortSha": "9ed292b",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Add Google Authenticator QR transfers and verified plaintext TOTP CSV export (#212)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T11:50:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ed292b6bc042d434a74cb69c6ec92ed19f7e989"
+    },
     {
       "sha": "9e879b06e9a174ac5f474b29d5f078f5f511b4f1",
       "shortSha": "9e879b0",
@@ -1922,16 +1942,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6b85e9cdc2282e3314ee6ff782ee34617a67fad8"
     },
     {
-      "sha": "6d9c1b8eaa52d50caf2f76c6a0077c249d234026",
-      "shortSha": "6d9c1b8",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Normalize Markdown line endings in cross-platform build identities",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T13:13:25Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6d9c1b8eaa52d50caf2f76c6a0077c249d234026"
-    },
-    {
       "sha": "22aabeb798a05a76ecf91663355a3bc42d6fcf57",
       "shortSha": "22aabeb",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1950,16 +1960,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T11:02:39Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aaaf37f4235eff66488db3355b337a19296cb539"
-    },
-    {
-      "sha": "1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2",
-      "shortSha": "1722feb",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Show actual autofill status and offer a verified HyperOS settings shortcut",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T10:41:41Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/1722feb3ba2014e7610cdf0b99dd2a28aeacd3c2"
     },
     {
       "sha": "b11224aeb883e00e375ea667a5b1d488b779c36c",
