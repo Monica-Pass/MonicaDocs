@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:23:02.900Z",
+  "updatedAt": "2026-12-15T14:29:51.489Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1377,
+              "downloadCount": 1380,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -297,7 +297,7 @@
             {
               "name": "Monica-0.5.0-windows-x64-jit-setup.exe",
               "size": 102078276,
-              "downloadCount": 6,
+              "downloadCount": 7,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
