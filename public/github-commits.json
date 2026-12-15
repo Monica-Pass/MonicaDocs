@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T08:08:05.162Z",
+  "generatedAt": "2026-12-15T08:17:05.620Z",
   "range": {
     "from": "2025-12-16",
     "to": "2026-12-15"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-15",
-      "count": 7
+      "count": 8
     }
   ],
   "latest": [
+    {
+      "sha": "929e21d6e6e23f59e22aa12cd92853a5163a1946",
+      "shortSha": "929e21d",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Reuse vault search and site indexes and refresh manager items by record revision",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-15T08:16:28Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/929e21d6e6e23f59e22aa12cd92853a5163a1946"
+    },
     {
       "sha": "2ee48e809bb823a1294a1aba871902c1b16d5a02",
       "shortSha": "2ee48e8",
@@ -1860,16 +1870,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T11:37:45Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/22aabeb798a05a76ecf91663355a3bc42d6fcf57"
-    },
-    {
-      "sha": "172be6db40a72c788c69dfa7866551c298dc6b41",
-      "shortSha": "172be6d",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Unify source cards and keep queue and connection status accurate",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T11:17:59Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/172be6db40a72c788c69dfa7866551c298dc6b41"
     },
     {
       "sha": "aaaf37f4235eff66488db3355b337a19296cb539",
