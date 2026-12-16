@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T07:30:40.532Z",
+  "generatedAt": "2026-12-16T07:31:23.867Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 9
+      "count": 10
     }
   ],
   "latest": [
+    {
+      "sha": "acd69f1853eb00b37267a2bac633c11f287128ea",
+      "shortSha": "acd69f1",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "fix(bitwarden): handle passkey creationDate as plain ISO timestamp (#91)",
+      "authorName": "Fl4tsnark",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/290362849?v=4",
+      "date": "2026-12-16T07:30:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/acd69f1853eb00b37267a2bac633c11f287128ea"
+    },
     {
       "sha": "9a5f64f2a1624cfa5c21e2d14d5ea53690b2bbff",
       "shortSha": "9a5f64f",
@@ -2380,16 +2390,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
       "date": "2026-10-20T07:10:11Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b2460724245d5aeb450c4ecc64cdbabc73b2af7a"
-    },
-    {
-      "sha": "e2ad6c62f62e84143467214b61de12700b160e5d",
-      "shortSha": "e2ad6c6",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "Bump Microsoft.Identity.Client and Microsoft.Identity.Client.Extensions.Msal (#69)",
-      "authorName": "dependabot[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
-      "date": "2026-10-20T06:41:14Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/e2ad6c62f62e84143467214b61de12700b160e5d"
     },
     {
       "sha": "b388636f95ac5b0a0d930be2eeba2481d503ddf7",
