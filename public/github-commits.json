@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T08:29:03.209Z",
+  "generatedAt": "2026-12-16T09:18:34.297Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 13
+      "count": 15
     }
   ],
   "latest": [
+    {
+      "sha": "aadc3a849a7a266a63af57dc9374e97e059e32da",
+      "shortSha": "aadc3a8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Unify Android identity verification and deletion dialogs with smooth error transitions",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T09:17:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aadc3a849a7a266a63af57dc9374e97e059e32da"
+    },
+    {
+      "sha": "2e98fcccf8a1d99a010ef9648fb29bcd98e382e5",
+      "shortSha": "2e98fcc",
+      "repo": "Monica-Pass/Monica",
+      "message": "Unify Android identity verification and deletion dialogs with smooth error transitions",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T09:17:10Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/2e98fcccf8a1d99a010ef9648fb29bcd98e382e5"
+    },
     {
       "sha": "b2e947bfa314bac10f120879355cc4d751e49438",
       "shortSha": "b2e947b",
@@ -1692,16 +1712,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/a0041990d8bd1c4c8fc3053149cc2e1fff73358d"
     },
     {
-      "sha": "7d597cfdac10a541eeaceb16bdf361b24478587d",
-      "shortSha": "7d597cf",
-      "repo": "Monica-Pass/Monica",
-      "message": "Restore Bitwarden and Steam login approvals",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T15:03:54Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7d597cfdac10a541eeaceb16bdf361b24478587d"
-    },
-    {
       "sha": "d9cba8b21946d8eb25d923d6ed554008903111f7",
       "shortSha": "d9cba8b",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1810,16 +1820,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-12-15T10:58:36Z",
       "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/845d06d5558212fc2510a239debc6923b7737e76"
-    },
-    {
-      "sha": "2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76",
-      "shortSha": "2aeb694",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Support ML-DSA and P-384 Android passkeys with vault-aware negotiation and counter protection",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T10:17:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76"
     },
     {
       "sha": "de835b174c0071585c859f3c71b32bf23dc226ea",
