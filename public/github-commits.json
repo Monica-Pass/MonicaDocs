@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-15T16:35:19.298Z",
+  "generatedAt": "2026-12-16T01:41:49.049Z",
   "range": {
-    "from": "2025-12-16",
-    "to": "2026-12-15"
+    "from": "2025-12-17",
+    "to": "2026-12-16"
   },
   "activity": [
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
     {
       "date": "2025-12-17",
       "count": 0
@@ -1477,10 +1473,54 @@
     },
     {
       "date": "2026-12-15",
-      "count": 35
+      "count": 39
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
     }
   ],
   "latest": [
+    {
+      "sha": "2bbc84d31ceb6fae46a4798a9907feccc2b89192",
+      "shortSha": "2bbc84d",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-15T23:50:55Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/2bbc84d31ceb6fae46a4798a9907feccc2b89192"
+    },
+    {
+      "sha": "6081d2f3a16a9632431e4fcc18fe8c9e52d26d3c",
+      "shortSha": "6081d2f",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-15T21:47:32Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/6081d2f3a16a9632431e4fcc18fe8c9e52d26d3c"
+    },
+    {
+      "sha": "fcb64e0952ad34f866ca964113f88524e940e850",
+      "shortSha": "fcb64e0",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-15T21:47:31Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/fcb64e0952ad34f866ca964113f88524e940e850"
+    },
+    {
+      "sha": "903920d3fb3f8a7acee25da683b6c5c97f49bb51",
+      "shortSha": "903920d",
+      "repo": "Monica-Pass/Mdbx",
+      "message": "build: split mdbx-storage into parallel crates and optimize build/CI (#6)",
+      "authorName": "zzstar101",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/42843087?v=4",
+      "date": "2026-12-15T16:53:48Z",
+      "url": "https://github.com/Monica-Pass/Mdbx/commit/903920d3fb3f8a7acee25da683b6c5c97f49bb51"
+    },
     {
       "sha": "b89a6a4ec7b181d228e0a50ca6d2361e604d35ad",
       "shortSha": "b89a6a4",
@@ -1762,16 +1802,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/929e21d6e6e23f59e22aa12cd92853a5163a1946"
     },
     {
-      "sha": "2ee48e809bb823a1294a1aba871902c1b16d5a02",
-      "shortSha": "2ee48e8",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: guide Monica MDBX integration from the shipped bindings and mark legacy specs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T08:07:25Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2ee48e809bb823a1294a1aba871902c1b16d5a02"
-    },
-    {
       "sha": "68ad277e58966e5c9f2524ae1a0c623d10db83e1",
       "shortSha": "68ad277",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1800,16 +1830,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T06:46:35Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/a026c0269e9305621d46c2ba13a4afcb58a196f6"
-    },
-    {
-      "sha": "b788e48b2d68c73299985048491ea35850a11bbb",
-      "shortSha": "b788e48",
-      "repo": "Monica-Pass/Monica",
-      "message": "Import 1Password 1PUX archives with custom fields, history and attachments",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T06:05:11Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b788e48b2d68c73299985048491ea35850a11bbb"
     },
     {
       "sha": "0b10da70e34a907c1f6d85bef6d888dc85108b86",
@@ -2030,16 +2050,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-06T10:30:53Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/18bec599d656bf749304e65f040bcee52f5ae1ea"
-    },
-    {
-      "sha": "807114f96774f3ffec67db2b9ccfb9cdff5f5fd3",
-      "shortSha": "807114f",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-01T19:28:47Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/807114f96774f3ffec67db2b9ccfb9cdff5f5fd3"
     },
     {
       "sha": "341c4c008807885a86e0a1b7bcce232b9c439026",
@@ -2400,16 +2410,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-10-06T09:18:24Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/f004673ef07a04c31702eaf1015e062f29730537"
-    },
-    {
-      "sha": "546f6f2ebcf2b7f81c95ae941a6f6bbc2ce24a7b",
-      "shortSha": "546f6f2",
-      "repo": "Monica-Pass/Mdbx",
-      "message": "feat: preserve native Glitter support and harden portable credentials",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-10-06T09:04:20Z",
-      "url": "https://github.com/Monica-Pass/Mdbx/commit/546f6f2ebcf2b7f81c95ae941a6f6bbc2ce24a7b"
     },
     {
       "sha": "b0b7f6d03248db9e9104e095edff0e42aa31e328",
