@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T09:43:05.177Z",
+  "generatedAt": "2026-12-16T09:49:11.419Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 17
+      "count": 18
     }
   ],
   "latest": [
+    {
+      "sha": "3b7c12db24f58a38d8a3e4fa6d6279034bee7337",
+      "shortSha": "3b7c12d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Respect the screenshot setting in Android verification and Bitwarden dialogs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T09:47:46Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/3b7c12db24f58a38d8a3e4fa6d6279034bee7337"
+    },
     {
       "sha": "3fa184a40682ee97875a2120cacc52943e87aaec",
       "shortSha": "3fa184a",
@@ -1720,16 +1730,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T15:29:39Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/83524c477f330e21017877fb6c6521fd3a9de6e4"
-    },
-    {
-      "sha": "a0041990d8bd1c4c8fc3053149cc2e1fff73358d",
-      "shortSha": "a004199",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reuse the new-item database reveal in Move and Copy",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T15:29:38Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/a0041990d8bd1c4c8fc3053149cc2e1fff73358d"
     },
     {
       "sha": "d9cba8b21946d8eb25d923d6ed554008903111f7",
