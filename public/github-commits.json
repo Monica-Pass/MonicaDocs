@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T12:40:18.346Z",
+  "generatedAt": "2026-12-16T13:22:31.486Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 26
+      "count": 28
     }
   ],
   "latest": [
+    {
+      "sha": "e39d8f1e532178a340e54637c358e7e92862defd",
+      "shortSha": "e39d8f1",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Resolve Bitwarden sync conflicts per item with guarded version comparison and accurate counts",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T13:21:15Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e39d8f1e532178a340e54637c358e7e92862defd"
+    },
+    {
+      "sha": "42689b53294d6dd4321773377c6fce8d2bd0c1cd",
+      "shortSha": "42689b5",
+      "repo": "Monica-Pass/Monica",
+      "message": "Resolve Bitwarden sync conflicts per item with guarded version comparison and accurate counts",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T13:20:46Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/42689b53294d6dd4321773377c6fce8d2bd0c1cd"
+    },
     {
       "sha": "d614a884f28c1f90f5d1c705def89cfcb07c79f7",
       "shortSha": "d614a88",
@@ -1742,16 +1762,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6eaec999689cf26e531fd50e632759fcbc52825f"
     },
     {
-      "sha": "2bbc84d31ceb6fae46a4798a9907feccc2b89192",
-      "shortSha": "2bbc84d",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: refresh README badges",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-15T23:50:55Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2bbc84d31ceb6fae46a4798a9907feccc2b89192"
-    },
-    {
       "sha": "6081d2f3a16a9632431e4fcc18fe8c9e52d26d3c",
       "shortSha": "6081d2f",
       "repo": "Monica-Pass/MonicaDocs",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T15:29:39Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/83524c477f330e21017877fb6c6521fd3a9de6e4"
-    },
-    {
-      "sha": "d9cba8b21946d8eb25d923d6ed554008903111f7",
-      "shortSha": "d9cba8b",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Restore Bitwarden and Steam login approvals",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T15:03:54Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d9cba8b21946d8eb25d923d6ed554008903111f7"
     },
     {
       "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
