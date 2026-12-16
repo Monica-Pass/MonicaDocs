@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T11:04:50.106Z",
+  "generatedAt": "2026-12-16T11:16:27.254Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 23
+      "count": 25
     }
   ],
   "latest": [
+    {
+      "sha": "b9867a1e8bfd12022a54104e6569a6d18fea06aa",
+      "shortSha": "b9867a1",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reuse authenticated KeePass sessions in export and database comparison pickers",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T11:14:30Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b9867a1e8bfd12022a54104e6569a6d18fea06aa"
+    },
+    {
+      "sha": "6e8d1ea6925f16dad6653c01566ef60e5b14858c",
+      "shortSha": "6e8d1ea",
+      "repo": "Monica-Pass/Monica",
+      "message": "Reuse authenticated KeePass sessions in export and database comparison pickers",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T11:14:28Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6e8d1ea6925f16dad6653c01566ef60e5b14858c"
+    },
     {
       "sha": "78ae8de70dcdda233970278ea71f3dcaba921eeb",
       "shortSha": "78ae8de",
@@ -1732,16 +1752,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/6081d2f3a16a9632431e4fcc18fe8c9e52d26d3c"
     },
     {
-      "sha": "fcb64e0952ad34f866ca964113f88524e940e850",
-      "shortSha": "fcb64e0",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-15T21:47:31Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/fcb64e0952ad34f866ca964113f88524e940e850"
-    },
-    {
       "sha": "903920d3fb3f8a7acee25da683b6c5c97f49bb51",
       "shortSha": "903920d",
       "repo": "Monica-Pass/Mdbx",
@@ -1780,16 +1790,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T15:03:54Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/d9cba8b21946d8eb25d923d6ed554008903111f7"
-    },
-    {
-      "sha": "72564e61ae4a8de4a0bb22622072a017f5cad25f",
-      "shortSha": "72564e6",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Keep merged Bitwarden sync requests from reporting success and retry interrupted downloads once",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T14:05:15Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/72564e61ae4a8de4a0bb22622072a017f5cad25f"
     },
     {
       "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
