@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T13:22:31.486Z",
+  "generatedAt": "2026-12-16T13:45:45.574Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-16",
-      "count": 28
+      "count": 31
     }
   ],
   "latest": [
+    {
+      "sha": "36c100a43dc13eec4c8a8d388ceeb3dc8351329f",
+      "shortSha": "36c100a",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "fix: integrate PR #85 with current main (#94)",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-16T13:44:52Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/36c100a43dc13eec4c8a8d388ceeb3dc8351329f"
+    },
+    {
+      "sha": "c6a05a8741e8e6bd15de62049f704085e4b80c3b",
+      "shortSha": "c6a05a8",
+      "repo": "Monica-Pass/MonicaDocs",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-16T13:32:56Z",
+      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/c6a05a8741e8e6bd15de62049f704085e4b80c3b"
+    },
+    {
+      "sha": "3f1dae04e75914d35e365a6b97c1125fe1fb8d61",
+      "shortSha": "3f1dae0",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: update Afdian sponsor list",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-16T13:32:55Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/3f1dae04e75914d35e365a6b97c1125fe1fb8d61"
+    },
     {
       "sha": "e39d8f1e532178a340e54637c358e7e92862defd",
       "shortSha": "e39d8f1",
@@ -1732,16 +1762,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/64831845de7bb07099c5a70e4583d6794ace4ab5"
     },
     {
-      "sha": "dcbcc73c2431ea1c1b6d00a7865de223de1621de",
-      "shortSha": "dcbcc73",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix bulk Google authenticator QR export",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T04:39:31Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/dcbcc73c2431ea1c1b6d00a7865de223de1621de"
-    },
-    {
       "sha": "9f6f4fe5a5495366a7d6bb75a0f3095e45345164",
       "shortSha": "9f6f4fe",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1972,16 +1992,6 @@
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/91d340ed80e473de2fb37144fca149859dddcc56"
     },
     {
-      "sha": "f772a482dead6854c34f11374a506dd5774228e3",
-      "shortSha": "f772a48",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "feat(ui): redesign desktop UI/UX with Fluent 2 layout and Avalonia 12.2 materials",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-12-14T16:25:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/f772a482dead6854c34f11374a506dd5774228e3"
-    },
-    {
       "sha": "a3279046543e76719f18819e77889db61f738f70",
       "shortSha": "a327904",
       "repo": "Monica-Pass/Mdbx",
@@ -2080,16 +2090,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
       "date": "2026-12-09T15:00:48Z",
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/b78c5dcdeab0509d90c01ee074ca3695e565040f"
-    },
-    {
-      "sha": "18bec599d656bf749304e65f040bcee52f5ae1ea",
-      "shortSha": "18bec59",
-      "repo": "Monica-Pass/MonicaDocs",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-06T10:30:53Z",
-      "url": "https://github.com/Monica-Pass/MonicaDocs/commit/18bec599d656bf749304e65f040bcee52f5ae1ea"
     },
     {
       "sha": "341c4c008807885a86e0a1b7bcce232b9c439026",
