@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T09:18:34.297Z",
+  "generatedAt": "2026-12-16T09:43:05.177Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 15
+      "count": 17
     }
   ],
   "latest": [
+    {
+      "sha": "3fa184a40682ee97875a2120cacc52943e87aaec",
+      "shortSha": "3fa184a",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "Merge pull request #93 from Monica-Pass/fix/linux-single-instance",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-16T09:42:33Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/3fa184a40682ee97875a2120cacc52943e87aaec"
+    },
     {
       "sha": "aadc3a849a7a266a63af57dc9374e97e059e32da",
       "shortSha": "aadc3a8",
@@ -1500,6 +1510,16 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T09:17:10Z",
       "url": "https://github.com/Monica-Pass/Monica/commit/2e98fcccf8a1d99a010ef9648fb29bcd98e382e5"
+    },
+    {
+      "sha": "663b3b4bf71edf47d908eb2ea66a8aa8c7b1d260",
+      "shortSha": "663b3b4",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "fix(startup): guard Linux and macOS single instances",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-16T08:40:51Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/663b3b4bf71edf47d908eb2ea66a8aa8c7b1d260"
     },
     {
       "sha": "b2e947bfa314bac10f120879355cc4d751e49438",
@@ -1950,26 +1970,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-12-14T16:25:37Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/f772a482dead6854c34f11374a506dd5774228e3"
-    },
-    {
-      "sha": "eae1a73c1852564f7d0a375cff4bf70bf2ed8549",
-      "shortSha": "eae1a73",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "release: bump version to 0.4.0",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-12-14T14:20:31Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/eae1a73c1852564f7d0a375cff4bf70bf2ed8549"
-    },
-    {
-      "sha": "b6df8166caad1c5fd23b16cbda12d0ab855a79ce",
-      "shortSha": "b6df816",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "feat: upgrade Avalonia 12.2.1/deps, align Android parity (Waves 1-4), and retire Timeline",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-12-14T14:17:47Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b6df8166caad1c5fd23b16cbda12d0ab855a79ce"
     },
     {
       "sha": "a3279046543e76719f18819e77889db61f738f70",
