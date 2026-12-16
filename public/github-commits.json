@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T06:01:51.425Z",
+  "generatedAt": "2026-12-16T07:02:21.722Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 5
+      "count": 6
     }
   ],
   "latest": [
+    {
+      "sha": "aca7788893fc62ef60fd872403a7dd87ce4e74c5",
+      "shortSha": "aca7788",
+      "repo": "Monica-Pass/Monica",
+      "message": "Unify identity prompts and smooth error transitions in the Android design preview",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T07:01:38Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/aca7788893fc62ef60fd872403a7dd87ce4e74c5"
+    },
     {
       "sha": "199bccae49c2e97d6212cea143f5df240b19d845",
       "shortSha": "199bcca",
@@ -1720,16 +1730,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T11:39:57Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/9e879b06e9a174ac5f474b29d5f078f5f511b4f1"
-    },
-    {
-      "sha": "528a62d61f8527089b8f21837a89585df90ff6eb",
-      "shortSha": "528a62d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Add Google Authenticator QR transfers and verified plaintext TOTP CSV export (#212)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T11:32:35Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/528a62d61f8527089b8f21837a89585df90ff6eb"
     },
     {
       "sha": "7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a",
