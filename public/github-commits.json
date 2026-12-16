@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T09:49:11.419Z",
+  "generatedAt": "2026-12-16T10:12:44.532Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-16",
-      "count": 18
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "e4c3163fef7fd7913759aed313aed816766128ca",
+      "shortSha": "e4c3163",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix vault hiding distinct passkeys for the same account",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T10:12:45Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e4c3163fef7fd7913759aed313aed816766128ca"
+    },
+    {
+      "sha": "77d00172f2bdf2168eb52bc52b4e0537b5a5ed6a",
+      "shortSha": "77d0017",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix Android vault hiding distinct passkeys for the same account",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T10:11:57Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/77d00172f2bdf2168eb52bc52b4e0537b5a5ed6a"
+    },
+    {
+      "sha": "8ad09e03ee9deafbc65dd546a663cbd9299fea1c",
+      "shortSha": "8ad09e0",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Respect the screenshot setting in Android verification and Bitwarden dialogs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T09:48:12Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8ad09e03ee9deafbc65dd546a663cbd9299fea1c"
+    },
     {
       "sha": "3b7c12db24f58a38d8a3e4fa6d6279034bee7337",
       "shortSha": "3b7c12d",
@@ -1702,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Mdbx/commit/903920d3fb3f8a7acee25da683b6c5c97f49bb51"
     },
     {
-      "sha": "b89a6a4ec7b181d228e0a50ca6d2361e604d35ad",
-      "shortSha": "b89a6a4",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign Android attachment previews around the file content",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T16:33:56Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b89a6a4ec7b181d228e0a50ca6d2361e604d35ad"
-    },
-    {
       "sha": "a16fe599d5c09944eab0a86bf64032c14bb801a7",
       "shortSha": "a16fe59",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1752,16 +1772,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/72564e61ae4a8de4a0bb22622072a017f5cad25f"
     },
     {
-      "sha": "8d7eb8d56d6567e4fc4804f416d5cdd0b8d9cc8d",
-      "shortSha": "8d7eb8d",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reuse scoped password search data, refresh literal field matches and narrow vault and autofill reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T13:15:28Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8d7eb8d56d6567e4fc4804f416d5cdd0b8d9cc8d"
-    },
-    {
       "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
       "shortSha": "e326993",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T12:21:37Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f12b76f91fa724e200352a9d5224bc313f80d7a8"
-    },
-    {
-      "sha": "9ed292b6bc042d434a74cb69c6ec92ed19f7e989",
-      "shortSha": "9ed292b",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Add Google Authenticator QR transfers and verified plaintext TOTP CSV export (#212)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T11:50:29Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ed292b6bc042d434a74cb69c6ec92ed19f7e989"
     },
     {
       "sha": "9e879b06e9a174ac5f474b29d5f078f5f511b4f1",
