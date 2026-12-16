@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:01:09.729Z",
+  "updatedAt": "2026-12-16T02:43:30.353Z",
   "repos": [
     {
       "id": "android",
@@ -19,7 +19,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1394,
+              "downloadCount": 1417,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -43,7 +43,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 927,
+              "downloadCount": 929,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -276,7 +276,7 @@
             {
               "name": "Monica-0.5.0-linux-x64-jit.deb",
               "size": 93194378,
-              "downloadCount": 3,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.0/Monica-0.5.0-linux-x64-jit.deb",
               "contentType": "application/x-debian-package"
             },
@@ -490,7 +490,7 @@
             {
               "name": "monica-extension-1.0.107.zip",
               "size": 14387164,
-              "downloadCount": 109,
+              "downloadCount": 113,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107.zip",
               "contentType": "application/zip"
             },
@@ -504,7 +504,7 @@
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.6.zip",
               "size": 3923363,
-              "downloadCount": 48,
+              "downloadCount": 49,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-mdbx2-host-windows-x64-0.1.6.zip",
               "contentType": "application/zip"
             },
