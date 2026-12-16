@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T13:58:17.180Z",
+  "generatedAt": "2026-12-16T15:16:37.886Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 34
+      "count": 36
     }
   ],
   "latest": [
+    {
+      "sha": "69a2bc747b12c45370bb5164f81b6936c917d029",
+      "shortSha": "69a2bc7",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Support multiple independently managed keys per API Key entry",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T15:15:55Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/69a2bc747b12c45370bb5164f81b6936c917d029"
+    },
+    {
+      "sha": "f669f970a3e8d66ced723317e07c263be01a24fd",
+      "shortSha": "f669f97",
+      "repo": "Monica-Pass/Monica",
+      "message": "Support multiple independently managed keys per Android API Key entry",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T15:15:16Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f669f970a3e8d66ced723317e07c263be01a24fd"
+    },
     {
       "sha": "e992e43d4f19ab6be33c4ddb8f7b87cfe5a9228c",
       "shortSha": "e992e43",
@@ -1752,16 +1772,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/67693e8fd6b2b747672d4253559433677e1b5428"
     },
     {
-      "sha": "8490fa8250140f499179bc9785e827046e33fc62",
-      "shortSha": "8490fa8",
-      "repo": "Monica-Pass/Monica",
-      "message": "Batch Android Trash deletions and refresh the list once per transaction",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T07:25:56Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/8490fa8250140f499179bc9785e827046e33fc62"
-    },
-    {
       "sha": "199bccae49c2e97d6212cea143f5df240b19d845",
       "shortSha": "199bcca",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1810,16 +1820,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/42843087?v=4",
       "date": "2026-12-15T16:53:48Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/903920d3fb3f8a7acee25da683b6c5c97f49bb51"
-    },
-    {
-      "sha": "a16fe599d5c09944eab0a86bf64032c14bb801a7",
-      "shortSha": "a16fe59",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Redesign Android attachment previews around the file content",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T16:33:56Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a16fe599d5c09944eab0a86bf64032c14bb801a7"
     },
     {
       "sha": "e3269935c9527965b98fbaf728441f5b656305b0",
