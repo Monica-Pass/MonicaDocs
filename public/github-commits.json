@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T21:53:33.938Z",
+  "generatedAt": "2026-12-16T23:42:41.560Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-16",
-      "count": 47
+      "count": 50
     }
   ],
   "latest": [
+    {
+      "sha": "ff20fc72e7443161197d2c63006c3ab9c15a988e",
+      "shortSha": "ff20fc7",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign the Steam account picker in the Android Compose preview",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T23:41:52Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ff20fc72e7443161197d2c63006c3ab9c15a988e"
+    },
+    {
+      "sha": "e78fcf610a3824165389901e48f055dda7a5e29b",
+      "shortSha": "e78fcf6",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Restore Steam Market listings with QueryMyListings (Monica-Pass/Monica#215) [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T23:07:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e78fcf610a3824165389901e48f055dda7a5e29b"
+    },
+    {
+      "sha": "dc16277abeaa3eff1b218f8e565f7d9d28a4b020",
+      "shortSha": "dc16277",
+      "repo": "Monica-Pass/Monica",
+      "message": "Restore Steam Market listings with QueryMyListings (#215) [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T23:07:11Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/dc16277abeaa3eff1b218f8e565f7d9d28a4b020"
+    },
     {
       "sha": "2ef383f79ab2a1b2f6fc42601836470b27f802ab",
       "shortSha": "2ef383f",
@@ -1662,16 +1692,6 @@
       "url": "https://github.com/Monica-Pass/MonicaDocs/commit/c6a05a8741e8e6bd15de62049f704085e4b80c3b"
     },
     {
-      "sha": "3f1dae04e75914d35e365a6b97c1125fe1fb8d61",
-      "shortSha": "3f1dae0",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: update Afdian sponsor list",
-      "authorName": "github-actions[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "date": "2026-12-16T13:32:55Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3f1dae04e75914d35e365a6b97c1125fe1fb8d61"
-    },
-    {
       "sha": "e39d8f1e532178a340e54637c358e7e92862defd",
       "shortSha": "e39d8f1",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1680,16 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T13:21:15Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e39d8f1e532178a340e54637c358e7e92862defd"
-    },
-    {
-      "sha": "42689b53294d6dd4321773377c6fce8d2bd0c1cd",
-      "shortSha": "42689b5",
-      "repo": "Monica-Pass/Monica",
-      "message": "Resolve Bitwarden sync conflicts per item with guarded version comparison and accurate counts",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T13:20:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/42689b53294d6dd4321773377c6fce8d2bd0c1cd"
     },
     {
       "sha": "d614a884f28c1f90f5d1c705def89cfcb07c79f7",
@@ -1730,16 +1740,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T10:59:26Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/8ccd1ece721fb7f7afbe41262a06a84beef73660"
-    },
-    {
-      "sha": "e4c3163fef7fd7913759aed313aed816766128ca",
-      "shortSha": "e4c3163",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix vault hiding distinct passkeys for the same account",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T10:12:45Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e4c3163fef7fd7913759aed313aed816766128ca"
     },
     {
       "sha": "3fa184a40682ee97875a2120cacc52943e87aaec",
