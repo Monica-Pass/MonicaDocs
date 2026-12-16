@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T18:32:59.957Z",
+  "generatedAt": "2026-12-16T18:55:15.226Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 41
+      "count": 43
     }
   ],
   "latest": [
+    {
+      "sha": "08369499929f2cb672e32930e81e4b5ec85768f1",
+      "shortSha": "0836949",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Allow LibreCaBLE to supply passkey origins and show them before sign-in",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T18:54:36Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/08369499929f2cb672e32930e81e4b5ec85768f1"
+    },
+    {
+      "sha": "485c0e33caea4c0459524cde1830b3d9224cdc4d",
+      "shortSha": "485c0e3",
+      "repo": "Monica-Pass/Monica",
+      "message": "Allow LibreCaBLE to supply passkey origins and show them before sign-in",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T18:54:21Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/485c0e33caea4c0459524cde1830b3d9224cdc4d"
+    },
     {
       "sha": "5cedbc3800bd27d14ce56779acfceaa77e960c3d",
       "shortSha": "5cedbc3",
@@ -1712,16 +1732,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8ad09e03ee9deafbc65dd546a663cbd9299fea1c"
     },
     {
-      "sha": "3b7c12db24f58a38d8a3e4fa6d6279034bee7337",
-      "shortSha": "3b7c12d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Respect the screenshot setting in Android verification and Bitwarden dialogs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T09:47:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3b7c12db24f58a38d8a3e4fa6d6279034bee7337"
-    },
-    {
       "sha": "3fa184a40682ee97875a2120cacc52943e87aaec",
       "shortSha": "3fa184a",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/114044867?v=4",
       "date": "2026-12-16T07:30:13Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/9a5f64f2a1624cfa5c21e2d14d5ea53690b2bbff"
-    },
-    {
-      "sha": "67693e8fd6b2b747672d4253559433677e1b5428",
-      "shortSha": "67693e8",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Batch Android Trash deletions and refresh the list once per transaction",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T07:25:57Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/67693e8fd6b2b747672d4253559433677e1b5428"
     },
     {
       "sha": "6eaec999689cf26e531fd50e632759fcbc52825f",
