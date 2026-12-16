@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T11:16:27.254Z",
+  "generatedAt": "2026-12-16T12:40:18.346Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 25
+      "count": 26
     }
   ],
   "latest": [
+    {
+      "sha": "d614a884f28c1f90f5d1c705def89cfcb07c79f7",
+      "shortSha": "d614a88",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Show Caps Lock status before entering the master password in the manager, sidebar and popup",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T12:39:24Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d614a884f28c1f90f5d1c705def89cfcb07c79f7"
+    },
     {
       "sha": "b9867a1e8bfd12022a54104e6569a6d18fea06aa",
       "shortSha": "b9867a1",
@@ -1900,16 +1910,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T08:54:12Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/06901d1703d2514b661af0df8989003467e4d0ba"
-    },
-    {
-      "sha": "929e21d6e6e23f59e22aa12cd92853a5163a1946",
-      "shortSha": "929e21d",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Reuse vault search and site indexes and refresh manager items by record revision",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T08:16:28Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/929e21d6e6e23f59e22aa12cd92853a5163a1946"
     },
     {
       "sha": "8933dc84224c11c43e97ed58e6ea05247ab39a32",
