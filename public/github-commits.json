@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T16:09:49.121Z",
+  "generatedAt": "2026-12-16T18:32:59.957Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 39
+      "count": 41
     }
   ],
   "latest": [
+    {
+      "sha": "5cedbc3800bd27d14ce56779acfceaa77e960c3d",
+      "shortSha": "5cedbc3",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Handle Bitwarden login preferences during JSON export (Monica-Pass/Monica#213)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T18:30:39Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5cedbc3800bd27d14ce56779acfceaa77e960c3d"
+    },
+    {
+      "sha": "0cf344430f2ad28dbd23d28b26797576cfb818de",
+      "shortSha": "0cf3444",
+      "repo": "Monica-Pass/Monica",
+      "message": "Handle Bitwarden login preferences during JSON export (Monica-Pass/Monica#213)",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T18:30:38Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/0cf344430f2ad28dbd23d28b26797576cfb818de"
+    },
     {
       "sha": "f5befd839eb1afe083948e77b850b26516ab47c3",
       "shortSha": "f5befd8",
@@ -1722,16 +1742,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/aadc3a849a7a266a63af57dc9374e97e059e32da"
     },
     {
-      "sha": "2e98fcccf8a1d99a010ef9648fb29bcd98e382e5",
-      "shortSha": "2e98fcc",
-      "repo": "Monica-Pass/Monica",
-      "message": "Unify Android identity verification and deletion dialogs with smooth error transitions",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T09:17:10Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/2e98fcccf8a1d99a010ef9648fb29bcd98e382e5"
-    },
-    {
       "sha": "663b3b4bf71edf47d908eb2ea66a8aa8c7b1d260",
       "shortSha": "663b3b4",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T07:25:57Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/67693e8fd6b2b747672d4253559433677e1b5428"
-    },
-    {
-      "sha": "199bccae49c2e97d6212cea143f5df240b19d845",
-      "shortSha": "199bcca",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reuse the Support the Author screen for Monica Plus activation",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T05:59:32Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/199bccae49c2e97d6212cea143f5df240b19d845"
     },
     {
       "sha": "6eaec999689cf26e531fd50e632759fcbc52825f",
