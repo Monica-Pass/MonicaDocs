@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T01:41:49.049Z",
+  "generatedAt": "2026-12-16T02:50:01.122Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-16",
-      "count": 0
+      "count": 1
     }
   ],
   "latest": [
+    {
+      "sha": "6eaec999689cf26e531fd50e632759fcbc52825f",
+      "shortSha": "6eaec99",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Update the browser WASM and Windows helper to the split MDBX3 core at 903920d",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T02:47:47Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/6eaec999689cf26e531fd50e632759fcbc52825f"
+    },
     {
       "sha": "2bbc84d31ceb6fae46a4798a9907feccc2b89192",
       "shortSha": "2bbc84d",
@@ -1950,16 +1960,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-13T18:07:29Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/4c18916ba20cf026b5e78cad2ea8e2ef9652bbd4"
-    },
-    {
-      "sha": "64bed5b06895a3783e21f09d89221afc08bc6f78",
-      "shortSha": "64bed5b",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Prioritize site matches, defer other logins and simplify vault rows",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-13T17:44:02Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/64bed5b06895a3783e21f09d89221afc08bc6f78"
     },
     {
       "sha": "7becb451bc4b390ae6fc49665edfe4af2533d7bf",
