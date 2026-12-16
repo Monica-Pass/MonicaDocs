@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T07:02:21.722Z",
+  "generatedAt": "2026-12-16T07:27:00.621Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 6
+      "count": 8
     }
   ],
   "latest": [
+    {
+      "sha": "67693e8fd6b2b747672d4253559433677e1b5428",
+      "shortSha": "67693e8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Batch Android Trash deletions and refresh the list once per transaction",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T07:25:57Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/67693e8fd6b2b747672d4253559433677e1b5428"
+    },
+    {
+      "sha": "8490fa8250140f499179bc9785e827046e33fc62",
+      "shortSha": "8490fa8",
+      "repo": "Monica-Pass/Monica",
+      "message": "Batch Android Trash deletions and refresh the list once per transaction",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T07:25:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8490fa8250140f499179bc9785e827046e33fc62"
+    },
     {
       "sha": "aca7788893fc62ef60fd872403a7dd87ce4e74c5",
       "shortSha": "aca7788",
@@ -1682,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e3269935c9527965b98fbaf728441f5b656305b0"
     },
     {
-      "sha": "5ad012ab6e642e2f46ec7dd2f5152afee2c47064",
-      "shortSha": "5ad012a",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reuse scoped password search data, refresh literal field matches and narrow vault and autofill reads",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T12:57:11Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/5ad012ab6e642e2f46ec7dd2f5152afee2c47064"
-    },
-    {
       "sha": "473a3cbb86c2eac1fdfeab4a7c764ddb63fbc929",
       "shortSha": "473a3cb",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1810,16 +1820,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T08:54:12Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/06901d1703d2514b661af0df8989003467e4d0ba"
-    },
-    {
-      "sha": "5439c89f526727b13bac58c0d1c48118691c1457",
-      "shortSha": "5439c89",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Integrate security center, account sync and login reviews with live notification fallback",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T08:33:29Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5439c89f526727b13bac58c0d1c48118691c1457"
     },
     {
       "sha": "929e21d6e6e23f59e22aa12cd92853a5163a1946",
