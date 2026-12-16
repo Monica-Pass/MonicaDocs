@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T15:41:54.874Z",
+  "generatedAt": "2026-12-16T16:09:49.121Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-16",
-      "count": 37
+      "count": 39
     }
   ],
   "latest": [
+    {
+      "sha": "f5befd839eb1afe083948e77b850b26516ab47c3",
+      "shortSha": "f5befd8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Count matching cross-vault logins once in duplicate security checks",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T16:09:01Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f5befd839eb1afe083948e77b850b26516ab47c3"
+    },
+    {
+      "sha": "085d9d1602af6f25f788093bcfc9cb1a1205726e",
+      "shortSha": "085d9d1",
+      "repo": "Monica-Pass/Monica",
+      "message": "Count matching cross-vault logins once in duplicate security checks",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T16:08:31Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/085d9d1602af6f25f788093bcfc9cb1a1205726e"
+    },
     {
       "sha": "eec3c699162d8f96d3cacda4b88955b986b5f483",
       "shortSha": "eec3c69",
@@ -1732,16 +1752,6 @@
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b2e947bfa314bac10f120879355cc4d751e49438"
     },
     {
-      "sha": "3080d1e075ba3c33bd6495fe132aaf4496555a94",
-      "shortSha": "3080d1e",
-      "repo": "Monica-Pass/Monica",
-      "message": "Speed up selective Android Google Drive backups and schedule encrypted backups after changes",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T08:27:40Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3080d1e075ba3c33bd6495fe132aaf4496555a94"
-    },
-    {
       "sha": "6fcac2428a6fc1b5f1ea753be605172834a3d9ae",
       "shortSha": "6fcac24",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1790,16 +1800,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T05:59:32Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/199bccae49c2e97d6212cea143f5df240b19d845"
-    },
-    {
-      "sha": "9f6f4fe5a5495366a7d6bb75a0f3095e45345164",
-      "shortSha": "9f6f4fe",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix bulk Google authenticator QR export",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T04:39:31Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9f6f4fe5a5495366a7d6bb75a0f3095e45345164"
     },
     {
       "sha": "6eaec999689cf26e531fd50e632759fcbc52825f",
