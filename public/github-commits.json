@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T07:31:23.867Z",
+  "generatedAt": "2026-12-16T08:29:03.209Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-16",
-      "count": 10
+      "count": 13
     }
   ],
   "latest": [
+    {
+      "sha": "b2e947bfa314bac10f120879355cc4d751e49438",
+      "shortSha": "b2e947b",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "Merge pull request #92 from Monica-Pass/fix/refresh-github-actions",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-16T08:28:30Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b2e947bfa314bac10f120879355cc4d751e49438"
+    },
+    {
+      "sha": "3080d1e075ba3c33bd6495fe132aaf4496555a94",
+      "shortSha": "3080d1e",
+      "repo": "Monica-Pass/Monica",
+      "message": "Speed up selective Android Google Drive backups and schedule encrypted backups after changes",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T08:27:40Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/3080d1e075ba3c33bd6495fe132aaf4496555a94"
+    },
+    {
+      "sha": "6fcac2428a6fc1b5f1ea753be605172834a3d9ae",
+      "shortSha": "6fcac24",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "ci(deps): update GitHub Actions",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-16T07:59:03Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/6fcac2428a6fc1b5f1ea753be605172834a3d9ae"
+    },
     {
       "sha": "acd69f1853eb00b37267a2bac633c11f287128ea",
       "shortSha": "acd69f1",
@@ -1690,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T14:05:15Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/72564e61ae4a8de4a0bb22622072a017f5cad25f"
-    },
-    {
-      "sha": "c55e906a9e800e7241bb3820538dda8cdc81531c",
-      "shortSha": "c55e906",
-      "repo": "Monica-Pass/Monica",
-      "message": "Keep merged Bitwarden sync requests from reporting success and retry interrupted downloads once",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T14:05:13Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/c55e906a9e800e7241bb3820538dda8cdc81531c"
     },
     {
       "sha": "8d7eb8d56d6567e4fc4804f416d5cdd0b8d9cc8d",
@@ -2342,16 +2362,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/d56c0173a0701ccaafe4eada24284f408cd86d15"
     },
     {
-      "sha": "ab8de17b3f57aef0ff3967af60510d0a91e65b25",
-      "shortSha": "ab8de17",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "ci: add MonicaDocs notification workflow",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-11-01T13:19:38Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/ab8de17b3f57aef0ff3967af60510d0a91e65b25"
-    },
-    {
       "sha": "e9dcf62403fbcf255d57b45bc2a03514ddbc9966",
       "shortSha": "e9dcf62",
       "repo": "Monica-Pass/Monica-cli",
@@ -2380,16 +2390,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-10-21T12:24:11Z",
       "url": "https://github.com/Monica-Pass/Monica-cli/commit/4083d7fe7d752bc7d1c5c7cfc6ce232f94308edb"
-    },
-    {
-      "sha": "b2460724245d5aeb450c4ecc64cdbabc73b2af7a",
-      "shortSha": "b246072",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "Bump Microsoft.Extensions.Http from 10.0.8 to 10.0.13 (#67)",
-      "authorName": "dependabot[bot]",
-      "authorAvatar": "https://avatars.githubusercontent.com/in/29110?v=4",
-      "date": "2026-10-20T07:10:11Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/b2460724245d5aeb450c4ecc64cdbabc73b2af7a"
     },
     {
       "sha": "b388636f95ac5b0a0d930be2eeba2481d503ddf7",
