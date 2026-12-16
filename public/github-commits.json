@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T02:50:01.122Z",
+  "generatedAt": "2026-12-16T06:01:51.425Z",
   "range": {
     "from": "2025-12-17",
     "to": "2026-12-16"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-16",
-      "count": 1
+      "count": 5
     }
   ],
   "latest": [
+    {
+      "sha": "199bccae49c2e97d6212cea143f5df240b19d845",
+      "shortSha": "199bcca",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Reuse the Support the Author screen for Monica Plus activation",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T05:59:32Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/199bccae49c2e97d6212cea143f5df240b19d845"
+    },
+    {
+      "sha": "64831845de7bb07099c5a70e4583d6794ace4ab5",
+      "shortSha": "6483184",
+      "repo": "Monica-Pass/Monica",
+      "message": "Reuse the Support the Author screen for Monica Plus activation",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T05:59:31Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/64831845de7bb07099c5a70e4583d6794ace4ab5"
+    },
+    {
+      "sha": "dcbcc73c2431ea1c1b6d00a7865de223de1621de",
+      "shortSha": "dcbcc73",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix bulk Google authenticator QR export",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T04:39:31Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/dcbcc73c2431ea1c1b6d00a7865de223de1621de"
+    },
+    {
+      "sha": "9f6f4fe5a5495366a7d6bb75a0f3095e45345164",
+      "shortSha": "9f6f4fe",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix bulk Google authenticator QR export",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-16T04:39:31Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9f6f4fe5a5495366a7d6bb75a0f3095e45345164"
+    },
     {
       "sha": "6eaec999689cf26e531fd50e632759fcbc52825f",
       "shortSha": "6eaec99",
@@ -1732,16 +1772,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2aeb69463ad5b2e96731adb4b22f2b5a64f7fb76"
     },
     {
-      "sha": "ecee96d66f38baac16b0e5e001bed04605a894ca",
-      "shortSha": "ecee96d",
-      "repo": "Monica-Pass/Monica",
-      "message": "Support ML-DSA and P-384 Android passkeys with vault-aware negotiation and counter protection",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T10:17:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ecee96d66f38baac16b0e5e001bed04605a894ca"
-    },
-    {
       "sha": "de835b174c0071585c859f3c71b32bf23dc226ea",
       "shortSha": "de835b1",
       "repo": "Monica-Pass/Monica-Cloud",
@@ -1792,16 +1822,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5439c89f526727b13bac58c0d1c48118691c1457"
     },
     {
-      "sha": "1b146268ef9140ba77e9dc01b18857be147bd694",
-      "shortSha": "1b14626",
-      "repo": "Monica-Pass/Monica",
-      "message": "Integrate security center, account sync and login reviews with live notification fallback",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T08:26:27Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/1b146268ef9140ba77e9dc01b18857be147bd694"
-    },
-    {
       "sha": "929e21d6e6e23f59e22aa12cd92853a5163a1946",
       "shortSha": "929e21d",
       "repo": "Monica-Pass/Monica-for-Extension",
@@ -1840,16 +1860,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T06:46:35Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/a026c0269e9305621d46c2ba13a4afcb58a196f6"
-    },
-    {
-      "sha": "0b10da70e34a907c1f6d85bef6d888dc85108b86",
-      "shortSha": "0b10da7",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Import 1Password 1PUX archives with custom fields, history and attachments",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T06:05:11Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/0b10da70e34a907c1f6d85bef6d888dc85108b86"
     },
     {
       "sha": "e01aa4859c5fb8d0d3bef5d0a48ee280736dd86c",
@@ -1930,16 +1940,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-14T03:36:56Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/a3279046543e76719f18819e77889db61f738f70"
-    },
-    {
-      "sha": "778faad5036efdd74b69dc1eda08e15d9b0ac30c",
-      "shortSha": "778faad",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Target Android 17 and verify local network access and opt-in predictive back",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-14T02:21:20Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/778faad5036efdd74b69dc1eda08e15d9b0ac30c"
     },
     {
       "sha": "15ba778b275aab3efd7b09eec4eceb492b0d9203",
