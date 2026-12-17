@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T09:11:51.029Z",
+  "generatedAt": "2026-12-17T10:58:13.720Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-17",
-      "count": 17
+      "count": 21
     }
   ],
   "latest": [
+    {
+      "sha": "4c9792df2aa88c1e77ebe7aa12d72dc8d1586745",
+      "shortSha": "4c9792d",
+      "repo": "Monica-Pass/Monica",
+      "message": "Build and document the signed 1.0.335 supplemental release using the tag sequence",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T10:57:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/4c9792df2aa88c1e77ebe7aa12d72dc8d1586745"
+    },
+    {
+      "sha": "96d1beb75cdc74b821cd4e0e4ebba830aca7eeab",
+      "shortSha": "96d1beb",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix Bitwarden V2 account sign-in and explain client version rejections [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T10:47:00Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/96d1beb75cdc74b821cd4e0e4ebba830aca7eeab"
+    },
+    {
+      "sha": "31f9920152f1a47d3acc9265d3570567055b4782",
+      "shortSha": "31f9920",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix Bitwarden V2 account sign-in and explain client version rejections",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T10:47:00Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/31f9920152f1a47d3acc9265d3570567055b4782"
+    },
+    {
+      "sha": "185f80de45670b1d3caacecaa01ddce715a94166",
+      "shortSha": "185f80d",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-17T10:34:30Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/185f80de45670b1d3caacecaa01ddce715a94166"
+    },
     {
       "sha": "226214fa8e9ca3f580d916a4f85da14d3e698d98",
       "shortSha": "226214f",
@@ -1642,26 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6cdac1f5a690a00dda4a11413b7f69904b7d82c4"
     },
     {
-      "sha": "17023cf1bcd51653e5904fcfc28e645d24226d00",
-      "shortSha": "17023cf",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign Steam account picker, prevent duplicate sign-ins and confirm authenticator transfers [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T00:08:16Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/17023cf1bcd51653e5904fcfc28e645d24226d00"
-    },
-    {
-      "sha": "ff20fc72e7443161197d2c63006c3ab9c15a988e",
-      "shortSha": "ff20fc7",
-      "repo": "Monica-Pass/Monica",
-      "message": "Redesign the Steam account picker in the Android Compose preview",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T23:41:52Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ff20fc72e7443161197d2c63006c3ab9c15a988e"
-    },
-    {
       "sha": "e78fcf610a3824165389901e48f055dda7a5e29b",
       "shortSha": "e78fcf6",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1670,16 +1690,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T23:07:29Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/e78fcf610a3824165389901e48f055dda7a5e29b"
-    },
-    {
-      "sha": "dc16277abeaa3eff1b218f8e565f7d9d28a4b020",
-      "shortSha": "dc16277",
-      "repo": "Monica-Pass/Monica",
-      "message": "Restore Steam Market listings with QueryMyListings (#215) [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T23:07:11Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/dc16277abeaa3eff1b218f8e565f7d9d28a4b020"
     },
     {
       "sha": "2ef383f79ab2a1b2f6fc42601836470b27f802ab",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T21:27:46Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9a640e99473821cd71a113d497344f5450f7750a"
-    },
-    {
-      "sha": "08369499929f2cb672e32930e81e4b5ec85768f1",
-      "shortSha": "0836949",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Allow LibreCaBLE to supply passkey origins and show them before sign-in",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T18:54:36Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/08369499929f2cb672e32930e81e4b5ec85768f1"
     },
     {
       "sha": "eec3c699162d8f96d3cacda4b88955b986b5f483",
