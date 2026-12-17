@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T03:44:37.218Z",
+  "generatedAt": "2026-12-17T04:24:30.654Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,50 @@
     },
     {
       "date": "2026-12-17",
-      "count": 7
+      "count": 11
     }
   ],
   "latest": [
+    {
+      "sha": "705dbd503937264243948139bdde1244c8f400a7",
+      "shortSha": "705dbd5",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "docs: 按功能整理 1.0.335 中英文发行说明并合并重复条目",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T04:23:44Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/705dbd503937264243948139bdde1244c8f400a7"
+    },
+    {
+      "sha": "0e7cdeaf22fb8b1e22a748db236c00efc4c4bd93",
+      "shortSha": "0e7cdea",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: 按功能整理 1.0.335 中英文发行说明并合并重复条目",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T04:23:43Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/0e7cdeaf22fb8b1e22a748db236c00efc4c4bd93"
+    },
+    {
+      "sha": "f838c1d9f3f15cb184d08d04b2d88619e5e042d5",
+      "shortSha": "f838c1d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Integrate the new Steam sign-in and verification dialogs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T03:53:47Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f838c1d9f3f15cb184d08d04b2d88619e5e042d5"
+    },
+    {
+      "sha": "f85a6456e12c4209a10a91497ef0a3800bc51c97",
+      "shortSha": "f85a645",
+      "repo": "Monica-Pass/Monica",
+      "message": "Android: integrate the new Steam sign-in and verification dialogs [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T03:53:46Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f85a6456e12c4209a10a91497ef0a3800bc51c97"
+    },
     {
       "sha": "2c37e636378dc5f145c1237bce1840d1ec7a31e4",
       "shortSha": "2c37e63",
@@ -1632,16 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/08369499929f2cb672e32930e81e4b5ec85768f1"
     },
     {
-      "sha": "485c0e33caea4c0459524cde1830b3d9224cdc4d",
-      "shortSha": "485c0e3",
-      "repo": "Monica-Pass/Monica",
-      "message": "Allow LibreCaBLE to supply passkey origins and show them before sign-in",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T18:54:21Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/485c0e33caea4c0459524cde1830b3d9224cdc4d"
-    },
-    {
       "sha": "5cedbc3800bd27d14ce56779acfceaa77e960c3d",
       "shortSha": "5cedbc3",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1650,16 +1680,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T18:30:39Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5cedbc3800bd27d14ce56779acfceaa77e960c3d"
-    },
-    {
-      "sha": "0cf344430f2ad28dbd23d28b26797576cfb818de",
-      "shortSha": "0cf3444",
-      "repo": "Monica-Pass/Monica",
-      "message": "Handle Bitwarden login preferences during JSON export (Monica-Pass/Monica#213)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T18:30:38Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0cf344430f2ad28dbd23d28b26797576cfb818de"
     },
     {
       "sha": "f5befd839eb1afe083948e77b850b26516ab47c3",
@@ -1680,26 +1700,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T15:40:35Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/eec3c699162d8f96d3cacda4b88955b986b5f483"
-    },
-    {
-      "sha": "69a2bc747b12c45370bb5164f81b6936c917d029",
-      "shortSha": "69a2bc7",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Support multiple independently managed keys per API Key entry",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T15:15:55Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/69a2bc747b12c45370bb5164f81b6936c917d029"
-    },
-    {
-      "sha": "798dd53fcf4e13439768f5f282bb7c1cbc000e28",
-      "shortSha": "798dd53",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Collapse the Accounts & Sync overview when a login review opens",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T13:52:31Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/798dd53fcf4e13439768f5f282bb7c1cbc000e28"
     },
     {
       "sha": "36c100a43dc13eec4c8a8d388ceeb3dc8351329f",
