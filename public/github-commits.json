@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-16T23:42:41.560Z",
+  "generatedAt": "2026-12-17T00:28:23.576Z",
   "range": {
-    "from": "2025-12-17",
-    "to": "2026-12-16"
+    "from": "2025-12-18",
+    "to": "2026-12-17"
   },
   "activity": [
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
     {
       "date": "2025-12-18",
       "count": 0
@@ -1478,9 +1474,43 @@
     {
       "date": "2026-12-16",
       "count": 50
+    },
+    {
+      "date": "2026-12-17",
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "sha": "6278f8fdffbd82018537c147bc4ea257146b6908",
+      "shortSha": "6278f8f",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview five connected Steam sign-in and authenticator dialogs in Compose",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T00:27:26Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/6278f8fdffbd82018537c147bc4ea257146b6908"
+    },
+    {
+      "sha": "6cdac1f5a690a00dda4a11413b7f69904b7d82c4",
+      "shortSha": "6cdac1f",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Redesign Steam account picker, prevent duplicate sign-ins and confirm authenticator transfers [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T00:08:17Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/6cdac1f5a690a00dda4a11413b7f69904b7d82c4"
+    },
+    {
+      "sha": "17023cf1bcd51653e5904fcfc28e645d24226d00",
+      "shortSha": "17023cf",
+      "repo": "Monica-Pass/Monica",
+      "message": "Redesign Steam account picker, prevent duplicate sign-ins and confirm authenticator transfers [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T00:08:16Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/17023cf1bcd51653e5904fcfc28e645d24226d00"
+    },
     {
       "sha": "ff20fc72e7443161197d2c63006c3ab9c15a988e",
       "shortSha": "ff20fc7",
@@ -1642,26 +1672,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/f669f970a3e8d66ced723317e07c263be01a24fd"
     },
     {
-      "sha": "e992e43d4f19ab6be33c4ddb8f7b87cfe5a9228c",
-      "shortSha": "e992e43",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge remote-tracking branch 'origin/main'",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T13:57:06Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e992e43d4f19ab6be33c4ddb8f7b87cfe5a9228c"
-    },
-    {
-      "sha": "f535691e74113af7244ef534041c132c64010375",
-      "shortSha": "f535691",
-      "repo": "Monica-Pass/Monica",
-      "message": "Collapse the Accounts & Sync overview when a login review opens",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T13:55:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f535691e74113af7244ef534041c132c64010375"
-    },
-    {
       "sha": "798dd53fcf4e13439768f5f282bb7c1cbc000e28",
       "shortSha": "798dd53",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1710,16 +1720,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T12:39:24Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d614a884f28c1f90f5d1c705def89cfcb07c79f7"
-    },
-    {
-      "sha": "b9867a1e8bfd12022a54104e6569a6d18fea06aa",
-      "shortSha": "b9867a1",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Reuse authenticated KeePass sessions in export and database comparison pickers",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T11:14:30Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b9867a1e8bfd12022a54104e6569a6d18fea06aa"
     },
     {
       "sha": "78ae8de70dcdda233970278ea71f3dcaba921eeb",
