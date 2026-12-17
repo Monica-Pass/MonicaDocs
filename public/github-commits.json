@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T12:18:12.689Z",
+  "generatedAt": "2026-12-17T12:35:12.780Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-17",
-      "count": 26
+      "count": 27
     }
   ],
   "latest": [
+    {
+      "sha": "ca67f854576800506981182b441aba2be2186c47",
+      "shortSha": "ca67f85",
+      "repo": "Monica-Pass/Monica",
+      "message": "Collapse Dock FAB editor while sorting",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T12:34:41Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/ca67f854576800506981182b441aba2be2186c47"
+    },
     {
       "sha": "7d585bbf4ad30e6660ced54cd55947be5b922273",
       "shortSha": "7d585bb",
@@ -1640,16 +1650,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-17T04:23:44Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/705dbd503937264243948139bdde1244c8f400a7"
-    },
-    {
-      "sha": "0e7cdeaf22fb8b1e22a748db236c00efc4c4bd93",
-      "shortSha": "0e7cdea",
-      "repo": "Monica-Pass/Monica",
-      "message": "docs: 按功能整理 1.0.335 中英文发行说明并合并重复条目",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T04:23:43Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/0e7cdeaf22fb8b1e22a748db236c00efc4c4bd93"
     },
     {
       "sha": "f838c1d9f3f15cb184d08d04b2d88619e5e042d5",
