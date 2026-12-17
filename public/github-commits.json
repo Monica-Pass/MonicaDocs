@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T00:28:23.576Z",
+  "generatedAt": "2026-12-17T01:01:00.684Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-17",
-      "count": 3
+      "count": 4
     }
   ],
   "latest": [
+    {
+      "sha": "4b5610898a538cbe9ebf2170d0f9f6b2c1210c50",
+      "shortSha": "4b56108",
+      "repo": "Monica-Pass/Monica",
+      "message": "Reuse Monica expansion motion for Steam preview dialogs",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T01:00:03Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/4b5610898a538cbe9ebf2170d0f9f6b2c1210c50"
+    },
     {
       "sha": "6278f8fdffbd82018537c147bc4ea257146b6908",
       "shortSha": "6278f8f",
@@ -1660,16 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T15:15:55Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/69a2bc747b12c45370bb5164f81b6936c917d029"
-    },
-    {
-      "sha": "f669f970a3e8d66ced723317e07c263be01a24fd",
-      "shortSha": "f669f97",
-      "repo": "Monica-Pass/Monica",
-      "message": "Support multiple independently managed keys per Android API Key entry",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T15:15:16Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f669f970a3e8d66ced723317e07c263be01a24fd"
     },
     {
       "sha": "798dd53fcf4e13439768f5f282bb7c1cbc000e28",
