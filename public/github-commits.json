@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T12:01:23.639Z",
+  "generatedAt": "2026-12-17T12:18:12.689Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,30 @@
     },
     {
       "date": "2026-12-17",
-      "count": 24
+      "count": 26
     }
   ],
   "latest": [
+    {
+      "sha": "7d585bbf4ad30e6660ced54cd55947be5b922273",
+      "shortSha": "7d585bb",
+      "repo": "Monica-Pass/Monica",
+      "message": "Merge remote-tracking branch 'origin/main'",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T12:17:09Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/7d585bbf4ad30e6660ced54cd55947be5b922273"
+    },
+    {
+      "sha": "24caca21a5c46ddb4f2be4db5066786d46b21539",
+      "shortSha": "24caca2",
+      "repo": "Monica-Pass/Monica",
+      "message": "Preview Dock and FAB customization with original navigation icons and long-press sorting",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T12:15:59Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/24caca21a5c46ddb4f2be4db5066786d46b21539"
+    },
     {
       "sha": "f41390e316aae01664f3f13d8673f051eb2947d8",
       "shortSha": "f41390e",
@@ -1642,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f838c1d9f3f15cb184d08d04b2d88619e5e042d5"
     },
     {
-      "sha": "f85a6456e12c4209a10a91497ef0a3800bc51c97",
-      "shortSha": "f85a645",
-      "repo": "Monica-Pass/Monica",
-      "message": "Android: integrate the new Steam sign-in and verification dialogs [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T03:53:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/f85a6456e12c4209a10a91497ef0a3800bc51c97"
-    },
-    {
       "sha": "2c37e636378dc5f145c1237bce1840d1ec7a31e4",
       "shortSha": "2c37e63",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1670,16 +1680,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-17T02:37:14Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c0c041a4d2e86c9ea7e822e43ce9a6478fc5b9aa"
-    },
-    {
-      "sha": "61187a2c8054e3f489d57ffc1a4da14a7a1e5416",
-      "shortSha": "61187a2",
-      "repo": "Monica-Pass/Monica",
-      "message": "Adopt MDBX-3 with pre-upgrade recovery and authenticated legacy backup restore [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T02:35:52Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/61187a2c8054e3f489d57ffc1a4da14a7a1e5416"
     },
     {
       "sha": "6cdac1f5a690a00dda4a11413b7f69904b7d82c4",
