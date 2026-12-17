@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:19:39.973Z",
+  "updatedAt": "2026-12-17T13:54:17.412Z",
   "repos": [
     {
       "id": "android",
@@ -19,14 +19,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.335-26121712-02.APK",
               "size": 41454900,
-              "downloadCount": 0,
+              "downloadCount": 142,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335-26121712-02/Monica-Android-arm64-v8a-1.0.335-26121712-02.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.335-26121712-02.APK",
               "size": 38471596,
-              "downloadCount": 0,
+              "downloadCount": 9,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335-26121712-02/Monica-Android-armeabi-v7a-1.0.335-26121712-02.APK",
               "contentType": "application/octet-stream"
             }
@@ -43,7 +43,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.335-26121712-01.APK",
               "size": 41452496,
-              "downloadCount": 184,
+              "downloadCount": 193,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335/Monica-Android-arm64-v8a-1.0.335-26121712-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -67,7 +67,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1511,
+              "downloadCount": 1512,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -91,7 +91,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "size": 40433397,
-              "downloadCount": 930,
+              "downloadCount": 931,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.333/Monica-Android-arm64-v8a-1.0.333-26120412-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -211,7 +211,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "size": 37212287,
-              "downloadCount": 587,
+              "downloadCount": 588,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.328/Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "contentType": "application/octet-stream"
             },
@@ -521,35 +521,35 @@
             {
               "name": "monica-extension-1.0.108-firefox-unsigned.xpi",
               "size": 16097128,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108-firefox-unsigned.xpi",
               "contentType": "application/x-xpinstall"
             },
             {
               "name": "monica-extension-1.0.108-firefox-unsigned.xpi.sha256",
               "size": 112,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108-firefox-unsigned.xpi.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-extension-1.0.108.zip",
               "size": 16174575,
-              "downloadCount": 2,
+              "downloadCount": 5,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-extension-1.0.108.zip.sha256",
               "size": 95,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108.zip.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.7.zip",
               "size": 5228539,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-mdbx2-host-windows-x64-0.1.7.zip",
               "contentType": "application/zip"
             },
