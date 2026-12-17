@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T10:58:13.720Z",
+  "generatedAt": "2026-12-17T12:01:23.639Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-17",
-      "count": 21
+      "count": 24
     }
   ],
   "latest": [
+    {
+      "sha": "f41390e316aae01664f3f13d8673f051eb2947d8",
+      "shortSha": "f41390e",
+      "repo": "Monica-Pass/Monica",
+      "message": "docs: refresh README badges",
+      "authorName": "github-actions[bot]",
+      "authorAvatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "date": "2026-12-17T11:10:55Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/f41390e316aae01664f3f13d8673f051eb2947d8"
+    },
+    {
+      "sha": "284bb68507c1ff3c518447c250a88beb7b508d78",
+      "shortSha": "284bb68",
+      "repo": "Monica-Pass/Monica",
+      "message": "Clarify how to identify the maintainer-signed supplemental APKs [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T11:08:27Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/284bb68507c1ff3c518447c250a88beb7b508d78"
+    },
+    {
+      "sha": "8a38aafe1b7b091d82c6c82020ac1d7871ffa26c",
+      "shortSha": "8a38aaf",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Republish F-Droid 1.0.335 with the Bitwarden sign-in fix",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T10:58:56Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/8a38aafe1b7b091d82c6c82020ac1d7871ffa26c"
+    },
     {
       "sha": "4c9792df2aa88c1e77ebe7aa12d72dc8d1586745",
       "shortSha": "4c9792d",
@@ -1652,26 +1682,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/61187a2c8054e3f489d57ffc1a4da14a7a1e5416"
     },
     {
-      "sha": "4b5610898a538cbe9ebf2170d0f9f6b2c1210c50",
-      "shortSha": "4b56108",
-      "repo": "Monica-Pass/Monica",
-      "message": "Reuse Monica expansion motion for Steam preview dialogs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T01:00:03Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/4b5610898a538cbe9ebf2170d0f9f6b2c1210c50"
-    },
-    {
-      "sha": "6278f8fdffbd82018537c147bc4ea257146b6908",
-      "shortSha": "6278f8f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview five connected Steam sign-in and authenticator dialogs in Compose",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T00:27:26Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/6278f8fdffbd82018537c147bc4ea257146b6908"
-    },
-    {
       "sha": "6cdac1f5a690a00dda4a11413b7f69904b7d82c4",
       "shortSha": "6cdac1f",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1700,16 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T21:52:23Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2ef383f79ab2a1b2f6fc42601836470b27f802ab"
-    },
-    {
-      "sha": "9a640e99473821cd71a113d497344f5450f7750a",
-      "shortSha": "9a640e9",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix authenticated Bitwarden autofill edits after a cold start and refresh regression coverage",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T21:27:46Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9a640e99473821cd71a113d497344f5450f7750a"
     },
     {
       "sha": "eec3c699162d8f96d3cacda4b88955b986b5f483",
