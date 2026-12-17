@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-17T04:24:30.654Z",
+  "generatedAt": "2026-12-17T09:11:51.029Z",
   "range": {
     "from": "2025-12-18",
     "to": "2026-12-17"
@@ -1477,10 +1477,70 @@
     },
     {
       "date": "2026-12-17",
-      "count": 11
+      "count": 17
     }
   ],
   "latest": [
+    {
+      "sha": "226214fa8e9ca3f580d916a4f85da14d3e698d98",
+      "shortSha": "226214f",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Verify visible login accounts and the compact grid in release browser tests",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T09:11:13Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/226214fa8e9ca3f580d916a4f85da14d3e698d98"
+    },
+    {
+      "sha": "54bb303839d291d338da22de4d1f399c88757e27",
+      "shortSha": "54bb303",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Prepare extension 1.0.108 release",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T07:31:33Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/54bb303839d291d338da22de4d1f399c88757e27"
+    },
+    {
+      "sha": "036260b58ef6ac87ba2a909c70c4c8366b0776ef",
+      "shortSha": "036260b",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Release F-Droid 1.0.335",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T07:02:05Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/036260b58ef6ac87ba2a909c70c4c8366b0776ef"
+    },
+    {
+      "sha": "c0a05c12ac6e17a0b9b4af298d1fa882d002124c",
+      "shortSha": "c0a05c1",
+      "repo": "Monica-Pass/Monica",
+      "message": "Release Android 1.0.335 [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T07:00:33Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/c0a05c12ac6e17a0b9b4af298d1fa882d002124c"
+    },
+    {
+      "sha": "51f9eabbd78de7f39a3199fc059739dafe5439e3",
+      "shortSha": "51f9eab",
+      "repo": "Monica-Pass/Monica",
+      "message": "Fix Bitwarden conflict decisions, trash receipts and item navigation [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T06:30:04Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/51f9eabbd78de7f39a3199fc059739dafe5439e3"
+    },
+    {
+      "sha": "a299fc4762ed0fe222afd6b0e7a4a1b026d934e9",
+      "shortSha": "a299fc4",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Fix Bitwarden conflict decisions, trash receipts and item navigation",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-17T06:30:04Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a299fc4762ed0fe222afd6b0e7a4a1b026d934e9"
+    },
     {
       "sha": "705dbd503937264243948139bdde1244c8f400a7",
       "shortSha": "705dbd5",
@@ -1632,26 +1692,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/2ef383f79ab2a1b2f6fc42601836470b27f802ab"
     },
     {
-      "sha": "648b743a4d96d23d1b63ec6517a11c2ca70c0786",
-      "shortSha": "648b743",
-      "repo": "Monica-Pass/Monica",
-      "message": "Sync Steam Guard to Bitwarden using native Base32 Steam URIs (#214)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T21:52:22Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/648b743a4d96d23d1b63ec6517a11c2ca70c0786"
-    },
-    {
-      "sha": "b80f57f53a062c7307ffe39aa7efe00fdc405be1",
-      "shortSha": "b80f57f",
-      "repo": "Monica-Pass/Monica",
-      "message": "Fix authenticated Bitwarden autofill edits after a cold start and refresh regression coverage",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T21:27:46Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/b80f57f53a062c7307ffe39aa7efe00fdc405be1"
-    },
-    {
       "sha": "9a640e99473821cd71a113d497344f5450f7750a",
       "shortSha": "9a640e9",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1670,26 +1710,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-16T18:54:36Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/08369499929f2cb672e32930e81e4b5ec85768f1"
-    },
-    {
-      "sha": "5cedbc3800bd27d14ce56779acfceaa77e960c3d",
-      "shortSha": "5cedbc3",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Handle Bitwarden login preferences during JSON export (Monica-Pass/Monica#213)",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T18:30:39Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/5cedbc3800bd27d14ce56779acfceaa77e960c3d"
-    },
-    {
-      "sha": "f5befd839eb1afe083948e77b850b26516ab47c3",
-      "shortSha": "f5befd8",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Count matching cross-vault logins once in duplicate security checks",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-16T16:09:01Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f5befd839eb1afe083948e77b850b26516ab47c3"
     },
     {
       "sha": "eec3c699162d8f96d3cacda4b88955b986b5f483",
@@ -1872,16 +1892,6 @@
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f12b76f91fa724e200352a9d5224bc313f80d7a8"
     },
     {
-      "sha": "9e879b06e9a174ac5f474b29d5f078f5f511b4f1",
-      "shortSha": "9e879b0",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Support Android-compatible ML-DSA and P-384 passkeys with vault-aware registration and verified backup state",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T11:39:57Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/9e879b06e9a174ac5f474b29d5f078f5f511b4f1"
-    },
-    {
       "sha": "7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a",
       "shortSha": "7a2f2eb",
       "repo": "Monica-Pass/Mdbx",
@@ -1920,16 +1930,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-12-15T09:42:32Z",
       "url": "https://github.com/Monica-Pass/Monica-Cloud/commit/de835b174c0071585c859f3c71b32bf23dc226ea"
-    },
-    {
-      "sha": "d634e2b23d57993a51ac2a69d8fed39495c88625",
-      "shortSha": "d634e2b",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Avoid repeated group scans, search normalization and confirmed save updates",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T09:35:13Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d634e2b23d57993a51ac2a69d8fed39495c88625"
     },
     {
       "sha": "06901d1703d2514b661af0df8989003467e4d0ba",
