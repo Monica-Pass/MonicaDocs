@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:31:19.808Z",
+  "updatedAt": "2026-12-19T03:48:08.420Z",
   "repos": [
     {
       "id": "android",
@@ -19,14 +19,14 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.335-26121712-02.APK",
               "size": 41454900,
-              "downloadCount": 547,
+              "downloadCount": 788,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335-26121712-02/Monica-Android-arm64-v8a-1.0.335-26121712-02.APK",
               "contentType": "application/octet-stream"
             },
             {
               "name": "Monica-Android-armeabi-v7a-1.0.335-26121712-02.APK",
               "size": 38471596,
-              "downloadCount": 19,
+              "downloadCount": 21,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335-26121712-02/Monica-Android-armeabi-v7a-1.0.335-26121712-02.APK",
               "contentType": "application/octet-stream"
             }
@@ -43,7 +43,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.335-26121712-01.APK",
               "size": 41452496,
-              "downloadCount": 207,
+              "downloadCount": 210,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.335/Monica-Android-arm64-v8a-1.0.335-26121712-01.APK",
               "contentType": "application/octet-stream"
             },
@@ -67,7 +67,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "size": 41101564,
-              "downloadCount": 1513,
+              "downloadCount": 1515,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.334/Monica-Android-arm64-v8a-1.0.334-26121012-97.APK",
               "contentType": "application/octet-stream"
             },
@@ -211,7 +211,7 @@
             {
               "name": "Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "size": 37212287,
-              "downloadCount": 590,
+              "downloadCount": 591,
               "url": "https://github.com/Monica-Pass/Monica/releases/download/V1.0.328/Monica-Android-arm64-v8a-1.0.328-26111712-04.APK",
               "contentType": "application/octet-stream"
             },
@@ -276,7 +276,7 @@
             {
               "name": "Monica-0.5.1-linux-x64-jit.deb",
               "size": 93268844,
-              "downloadCount": 2,
+              "downloadCount": 3,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.1/Monica-0.5.1-linux-x64-jit.deb",
               "contentType": "application/x-debian-package"
             },
@@ -297,14 +297,14 @@
             {
               "name": "Monica-0.5.1-windows-x64-jit-setup.exe",
               "size": 102020466,
-              "downloadCount": 18,
+              "downloadCount": 20,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.1/Monica-0.5.1-windows-x64-jit-setup.exe",
               "contentType": "application/x-msdos-program"
             },
             {
               "name": "SHA256SUMS",
               "size": 394,
-              "downloadCount": 0,
+              "downloadCount": 1,
               "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/releases/download/v0.5.1/SHA256SUMS",
               "contentType": "application/octet-stream"
             }
@@ -528,35 +528,35 @@
             {
               "name": "monica-extension-1.0.108-firefox-unsigned.xpi.sha256",
               "size": 112,
-              "downloadCount": 2,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108-firefox-unsigned.xpi.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-extension-1.0.108.zip",
               "size": 16174575,
-              "downloadCount": 20,
+              "downloadCount": 27,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-extension-1.0.108.zip.sha256",
               "size": 95,
-              "downloadCount": 2,
+              "downloadCount": 4,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-extension-1.0.108.zip.sha256",
               "contentType": "application/octet-stream"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.7.zip",
               "size": 5228539,
-              "downloadCount": 7,
+              "downloadCount": 9,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-mdbx2-host-windows-x64-0.1.7.zip",
               "contentType": "application/zip"
             },
             {
               "name": "monica-mdbx2-host-windows-x64-0.1.7.zip.sha256",
               "size": 106,
-              "downloadCount": 1,
+              "downloadCount": 2,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.108/monica-mdbx2-host-windows-x64-0.1.7.zip.sha256",
               "contentType": "application/octet-stream"
             }
@@ -587,7 +587,7 @@
             {
               "name": "monica-extension-1.0.107.zip",
               "size": 14387164,
-              "downloadCount": 118,
+              "downloadCount": 119,
               "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/v1.0.107/monica-extension-1.0.107.zip",
               "contentType": "application/zip"
             },
@@ -769,51 +769,51 @@
         {
           "tag": "preview",
           "prerelease": true,
-          "name": "Development Preview (1.0.108 / 226214fa8e9c-50017758690-1)",
-          "body": "## 中文\n\n自动更新的开发预览版，可能含有尚未稳定的改动。\n\n- 扩展版本：1.0.108；源提交：`226214fa8e9ca3f580d916a4f85da14d3e698d98`。\n- [验证与构建记录](https://github.com/Monica-Pass/Monica-for-Extension/actions/runs/50017758690)：Linux 发布门禁和 Windows Edge / MDBX Host 验证通过。\n- Chrome / Edge 使用扩展 ZIP；Windows MDBX Host 为可选本机助手。解压扩展后在开发者模式加载，更新时替换解压目录并重新加载。\n- Firefox 使用标明 unsigned 的 XPI，最低 Firefox 153；通过 about:debugging 临时载入，正常永久安装仍需 Mozilla 签名。\n- 每个 ZIP / XPI 附带 SHA-256；内含的源码提交和清单保持原构建内容。此预览版不替代正式版更新通道。\n\n## English\n\nRolling development preview; changes may be unstable.\n\n- Extension version: 1.0.108; source commit: `226214fa8e9ca3f580d916a4f85da14d3e698d98`.\n- [Validation and build](https://github.com/Monica-Pass/Monica-for-Extension/actions/runs/50017758690): Linux release gates and Windows Edge / MDBX Host checks passed.\n- Use the extension ZIP for Chrome / Edge; the Windows MDBX Host is optional. Extract and load in developer mode; replace the extracted directory and reload to update.\n- Firefox 153+ uses the explicitly unsigned XPI through temporary loading in about:debugging. Normal permanent installation still requires Mozilla signing.\n- Each ZIP / XPI includes a SHA-256 sidecar. Embedded source evidence and manifests retain the original build contents. Stable update checks continue to use stable releases.\n",
+          "name": "Development Preview (1.0.108 / d29e3e62202a-50435393859-1)",
+          "body": "## 中文\n\n自动更新的开发预览版，可能含有尚未稳定的改动。\n\n- 扩展版本：1.0.108；源提交：`d29e3e62202a80060302953e0275f7ece5a5155a`。\n- [验证与构建记录](https://github.com/Monica-Pass/Monica-for-Extension/actions/runs/50435393859)：Linux 发布门禁和 Windows Edge / MDBX Host 验证通过。\n- Chrome / Edge 使用扩展 ZIP；Windows MDBX Host 为可选本机助手。解压扩展后在开发者模式加载，更新时替换解压目录并重新加载。\n- Firefox 使用标明 unsigned 的 XPI，最低 Firefox 153；通过 about:debugging 临时载入，正常永久安装仍需 Mozilla 签名。\n- 每个 ZIP / XPI 附带 SHA-256；内含的源码提交和清单保持原构建内容。此预览版不替代正式版更新通道。\n\n## English\n\nRolling development preview; changes may be unstable.\n\n- Extension version: 1.0.108; source commit: `d29e3e62202a80060302953e0275f7ece5a5155a`.\n- [Validation and build](https://github.com/Monica-Pass/Monica-for-Extension/actions/runs/50435393859): Linux release gates and Windows Edge / MDBX Host checks passed.\n- Use the extension ZIP for Chrome / Edge; the Windows MDBX Host is optional. Extract and load in developer mode; replace the extracted directory and reload to update.\n- Firefox 153+ uses the explicitly unsigned XPI through temporary loading in about:debugging. Normal permanent installation still requires Mozilla signing.\n- Each ZIP / XPI includes a SHA-256 sidecar. Embedded source evidence and manifests retain the original build contents. Stable update checks continue to use stable releases.\n",
           "publishedAt": "2026-10-26T00:33:11Z",
           "htmlUrl": "https://github.com/Monica-Pass/Monica-for-Extension/releases/tag/preview",
           "assets": [
             {
-              "name": "monica-extension-1.0.108-firefox-unsigned-preview-226214fa8e9c-50017758690-1.xpi",
-              "size": 10898972,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-firefox-unsigned-preview-226214fa8e9c-50017758690-1.xpi",
+              "name": "monica-extension-1.0.108-firefox-unsigned-preview-d29e3e62202a-50435393859-1.xpi",
+              "size": 11164194,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-firefox-unsigned-preview-d29e3e62202a-50435393859-1.xpi",
               "contentType": "application/x-xpinstall"
             },
             {
-              "name": "monica-extension-1.0.108-firefox-unsigned-preview-226214fa8e9c-50017758690-1.xpi.sha256",
+              "name": "monica-extension-1.0.108-firefox-unsigned-preview-d29e3e62202a-50435393859-1.xpi.sha256",
               "size": 147,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-firefox-unsigned-preview-226214fa8e9c-50017758690-1.xpi.sha256",
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-firefox-unsigned-preview-d29e3e62202a-50435393859-1.xpi.sha256",
               "contentType": "application/octet-stream"
             },
             {
-              "name": "monica-extension-1.0.108-preview-226214fa8e9c-50017758690-1.zip",
-              "size": 10976344,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-preview-226214fa8e9c-50017758690-1.zip",
+              "name": "monica-extension-1.0.108-preview-d29e3e62202a-50435393859-1.zip",
+              "size": 11241665,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-preview-d29e3e62202a-50435393859-1.zip",
               "contentType": "application/zip"
             },
             {
-              "name": "monica-extension-1.0.108-preview-226214fa8e9c-50017758690-1.zip.sha256",
+              "name": "monica-extension-1.0.108-preview-d29e3e62202a-50435393859-1.zip.sha256",
               "size": 130,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-preview-226214fa8e9c-50017758690-1.zip.sha256",
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-extension-1.0.108-preview-d29e3e62202a-50435393859-1.zip.sha256",
               "contentType": "application/octet-stream"
             },
             {
-              "name": "monica-mdbx2-host-windows-x64-0.1.7-preview-226214fa8e9c-50017758690-1.zip",
-              "size": 4236282,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.7-preview-226214fa8e9c-50017758690-1.zip",
+              "name": "monica-mdbx2-host-windows-x64-0.1.7-preview-d29e3e62202a-50435393859-1.zip",
+              "size": 4236283,
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.7-preview-d29e3e62202a-50435393859-1.zip",
               "contentType": "application/zip"
             },
             {
-              "name": "monica-mdbx2-host-windows-x64-0.1.7-preview-226214fa8e9c-50017758690-1.zip.sha256",
+              "name": "monica-mdbx2-host-windows-x64-0.1.7-preview-d29e3e62202a-50435393859-1.zip.sha256",
               "size": 141,
-              "downloadCount": 1,
-              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.7-preview-226214fa8e9c-50017758690-1.zip.sha256",
+              "downloadCount": 0,
+              "url": "https://github.com/Monica-Pass/Monica-for-Extension/releases/download/preview/monica-mdbx2-host-windows-x64-0.1.7-preview-d29e3e62202a-50435393859-1.zip.sha256",
               "contentType": "application/octet-stream"
             }
           ]
