@@ -8,6 +8,9 @@
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs",
+    "data:fetch": "node scripts/fetch-github-commits.mjs && node scripts/fetch-github-releases.mjs",
+    "predocs:dev": "node scripts/ensure-github-data.mjs",
+    "predocs:build": "node scripts/ensure-github-data.mjs",
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build .",
     "docs:preview": "vitepress preview ."

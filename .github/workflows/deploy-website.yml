@@ -3,6 +3,8 @@ name: Deploy Website to GitHub Pages
 on:
   push:
     branches: ["main"]
+  repository_dispatch:
+    types: [monica-main-updated, monica-release-published]
   schedule:
     - cron: '30 6 * * *'
   workflow_dispatch:
@@ -32,6 +34,39 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Fetch GitHub commits
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/fetch-github-commits.mjs; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Commit data fetch failed (attempt $attempt/3); retrying..." >&2
+              sleep $((attempt * 5))
+            fi
+          done
+          echo "Failed to fetch GitHub commit data after 3 attempts." >&2
+          exit 1
+        env:
+          GITHUB_TOKEN: ${{ secrets.MONICA_SOURCE_REPO_TOKEN || github.token }}
+
+      - name: Fetch GitHub releases
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/fetch-github-releases.mjs; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Release data fetch failed (attempt $attempt/3); retrying..." >&2
+              sleep $((attempt * 5))
+            fi
+          done
+          echo "Failed to fetch GitHub release data after 3 attempts." >&2
+          exit 1
+        env:
+          GITHUB_TOKEN: ${{ secrets.MONICA_SOURCE_REPO_TOKEN || github.token }}
+          GITHUB_RELEASES_PER_REPO: "10"
 
       - name: Build
         run: npm run docs:build

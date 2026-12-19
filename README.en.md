@@ -38,15 +38,16 @@ The dev server defaults to `http://localhost:5173/MonicaDocs/`. When publishing 
 | `npm run docs:dev` | Start the local dev server with hot reload. |
 | `npm run docs:build` | Generate a production build. |
 | `npm run docs:preview` | Preview the production build locally. |
+| `npm run data:fetch` | Fetch GitHub commit and release data into `public/`. |
 
 ## Maintenance Notes
 
 - Simplified Chinese content lives in `01.指南`, `02.配置`, and `03.生态`; other languages live in `en`, `ja`, `ru`, and `vi`.
 - Multilingual navigation, edit links, and rewrite rules live in `.vitepress/locales/`; theme components and styles live in `.vitepress/theme/`.
 - GitHub Pages builds `.vitepress/dist/` and deploys via Actions after pushing to `main`.
-- `update-github-commits.yml` aggregates the past year's commits from Monica-Pass repositories' default branches. It runs on a schedule and can also be triggered manually or by the `monica-main-updated` repository event.
-- `update-github-releases.yml` periodically syncs releases for Android, iOS, desktop, the browser extension, and CLI. It also accepts manual runs and the `monica-release-published` repository event.
-- Both sync jobs use `MONICA_SOURCE_REPO_TOKEN` when configured and otherwise use the workflow's `GITHUB_TOKEN` to read public repositories. Changed data is committed and triggers a site deployment.
+- `deploy-website.yml` runs on pushes to `main`, `monica-main-updated` / `monica-release-published` repository events, the daily schedule, or manual dispatch. It fetches the past year's commit activity and releases at build time before deploying GitHub Pages directly.
+- `public/github-commits.json` and `public/github-releases.json` are generated during the build and are not tracked in git, so no data commits are created. If a data fetch fails, deployment stops and the previous site stays live.
+- The fetch scripts prefer `MONICA_SOURCE_REPO_TOKEN` and otherwise use the workflow's `GITHUB_TOKEN` to read public repositories. On a fresh checkout, the first `npm run docs:dev` or `npm run docs:build` fills in missing data automatically; you can also run `npm run data:fetch` manually.
 - Each source repository needs a notification workflow and a `DOCS_REPO_TOKEN` with Contents write access to MonicaDocs to dispatch immediate updates after commits or releases; scheduled sync remains available without them.
 
 ## Acknowledgements
