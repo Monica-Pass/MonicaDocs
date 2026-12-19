@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-19T04:16:19.162Z",
+  "generatedAt": "2026-12-19T05:10:35.743Z",
   "range": {
     "from": "2025-12-20",
     "to": "2026-12-19"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-19",
-      "count": 4
+      "count": 5
     }
   ],
   "latest": [
+    {
+      "sha": "1b1a2ebcae4b12e245d2438a0e51f317ef742461",
+      "shortSha": "1b1a2eb",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "feat(bridge): add summary queries and selected credential reads for extension v2",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T05:09:29Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/1b1a2ebcae4b12e245d2438a0e51f317ef742461"
+    },
     {
       "sha": "acf6cb847c50b7b8042cd903691cc2289bced81b",
       "shortSha": "acf6cb8",
@@ -1990,16 +2000,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T04:38:44Z",
       "url": "https://github.com/Monica-Pass/Mdbx/commit/e01aa4859c5fb8d0d3bef5d0a48ee280736dd86c"
-    },
-    {
-      "sha": "36fbf8b812d60ad42a94a141440b8096a8dda012",
-      "shortSha": "36fbf8b",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "fix(ui): keep the KeePass policy boxes usable at 1280x800",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-12-14T20:44:53Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/36fbf8b812d60ad42a94a141440b8096a8dda012"
     },
     {
       "sha": "a3279046543e76719f18819e77889db61f738f70",
