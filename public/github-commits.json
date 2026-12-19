@@ -13,16 +13,12 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-18T10:56:34.949Z",
+  "generatedAt": "2026-12-19T03:05:09.715Z",
   "range": {
-    "from": "2025-12-19",
-    "to": "2026-12-18"
+    "from": "2025-12-20",
+    "to": "2026-12-19"
   },
   "activity": [
-    {
-      "date": "2025-12-19",
-      "count": 3
-    },
     {
       "date": "2025-12-20",
       "count": 0
@@ -1477,10 +1473,104 @@
     },
     {
       "date": "2026-12-18",
-      "count": 5
+      "count": 11
+    },
+    {
+      "date": "2026-12-19",
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "sha": "d29e3e62202a80060302953e0275f7ece5a5155a",
+      "shortSha": "d29e3e6",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "Fix short-window navigation and make KDBX preview errors visible and cancellable",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T03:04:24Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/d29e3e62202a80060302953e0275f7ece5a5155a"
+    },
+    {
+      "sha": "b50a71b3751d7179df642ec8b936fee0c978c445",
+      "shortSha": "b50a71b",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Optimize MDBX import recovery and defer password editor work",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T01:39:41Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/b50a71b3751d7179df642ec8b936fee0c978c445"
+    },
+    {
+      "sha": "8811e27f0101430e6113229f8d13a91ddf01f1ff",
+      "shortSha": "8811e27",
+      "repo": "Monica-Pass/Monica",
+      "message": "Optimize MDBX import recovery and defer password editor work [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T01:39:34Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/8811e27f0101430e6113229f8d13a91ddf01f1ff"
+    },
+    {
+      "sha": "0e7639d7d016b27ca4f7682439c4ba945168f5e2",
+      "shortSha": "0e7639d",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Encrypt local Bitwarden credentials and migrate existing accounts safely",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T20:06:13Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/0e7639d7d016b27ca4f7682439c4ba945168f5e2"
+    },
+    {
+      "sha": "d5b879ec659951404b7bd022a18bea8c75847d46",
+      "shortSha": "d5b879e",
+      "repo": "Monica-Pass/Monica",
+      "message": "Encrypt local Bitwarden credentials and migrate existing accounts safely [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T19:56:30Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/d5b879ec659951404b7bd022a18bea8c75847d46"
+    },
+    {
+      "sha": "fd4798136200340bb994ba4b16ba9cc479217eab",
+      "shortSha": "fd47981",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Speed up MDBX creation, grouped details and import retries",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T18:08:22Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/fd4798136200340bb994ba4b16ba9cc479217eab"
+    },
+    {
+      "sha": "cfe1f37ddf04270f42aa9a9312fbd94c17d9dc85",
+      "shortSha": "cfe1f37",
+      "repo": "Monica-Pass/Monica",
+      "message": "Speed up MDBX creation, grouped details and import retries [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T18:07:45Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/cfe1f37ddf04270f42aa9a9312fbd94c17d9dc85"
+    },
+    {
+      "sha": "b2f52440fc0920a6ed208a09fd79eeb46aed0984",
+      "shortSha": "b2f5244",
+      "repo": "Monica-Pass/Monica",
+      "message": "Speed up MDBX creation and detail reads, guard password imports and shorten KeePass projection locks [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T16:25:56Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/b2f52440fc0920a6ed208a09fd79eeb46aed0984"
+    },
+    {
+      "sha": "9634daeed4a08b2e5954d5f416c1edf424d76620",
+      "shortSha": "9634dae",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Speed up MDBX creation and detail reads, guard password imports and shorten KeePass projection locks",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-18T16:25:00Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9634daeed4a08b2e5954d5f416c1edf424d76620"
+    },
     {
       "sha": "27e0a9efb1815c2b85355b46cf11a8af8eefd161",
       "shortSha": "27e0a9e",
@@ -1572,16 +1662,6 @@
       "url": "https://github.com/Monica-Pass/Monica/commit/e2521534da76a016a01d16e4bfa7b9ea1beb678a"
     },
     {
-      "sha": "3f30996614babe78ac6582d9e528375c0cd6ff52",
-      "shortSha": "3f30996",
-      "repo": "Monica-Pass/Monica",
-      "message": "Integrate the Dock and FAB editor with page-specific search shortcuts [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T18:50:01Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/3f30996614babe78ac6582d9e528375c0cd6ff52"
-    },
-    {
       "sha": "72881a0f7ca2aee281e60a2aab8193f8bdd6a59a",
       "shortSha": "72881a0",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1590,36 +1670,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-17T18:50:01Z",
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/72881a0f7ca2aee281e60a2aab8193f8bdd6a59a"
-    },
-    {
-      "sha": "ca67f854576800506981182b441aba2be2186c47",
-      "shortSha": "ca67f85",
-      "repo": "Monica-Pass/Monica",
-      "message": "Collapse Dock FAB editor while sorting",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T12:34:41Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/ca67f854576800506981182b441aba2be2186c47"
-    },
-    {
-      "sha": "7d585bbf4ad30e6660ced54cd55947be5b922273",
-      "shortSha": "7d585bb",
-      "repo": "Monica-Pass/Monica",
-      "message": "Merge remote-tracking branch 'origin/main'",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T12:17:09Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/7d585bbf4ad30e6660ced54cd55947be5b922273"
-    },
-    {
-      "sha": "24caca21a5c46ddb4f2be4db5066786d46b21539",
-      "shortSha": "24caca2",
-      "repo": "Monica-Pass/Monica",
-      "message": "Preview Dock and FAB customization with original navigation icons and long-press sorting",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T12:15:59Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/24caca21a5c46ddb4f2be4db5066786d46b21539"
     },
     {
       "sha": "8a38aafe1b7b091d82c6c82020ac1d7871ffa26c",
@@ -1672,36 +1722,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/036260b58ef6ac87ba2a909c70c4c8366b0776ef"
     },
     {
-      "sha": "a299fc4762ed0fe222afd6b0e7a4a1b026d934e9",
-      "shortSha": "a299fc4",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Fix Bitwarden conflict decisions, trash receipts and item navigation",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T06:30:04Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/a299fc4762ed0fe222afd6b0e7a4a1b026d934e9"
-    },
-    {
-      "sha": "705dbd503937264243948139bdde1244c8f400a7",
-      "shortSha": "705dbd5",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "docs: 按功能整理 1.0.335 中英文发行说明并合并重复条目",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T04:23:44Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/705dbd503937264243948139bdde1244c8f400a7"
-    },
-    {
-      "sha": "f838c1d9f3f15cb184d08d04b2d88619e5e042d5",
-      "shortSha": "f838c1d",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Integrate the new Steam sign-in and verification dialogs",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T03:53:47Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/f838c1d9f3f15cb184d08d04b2d88619e5e042d5"
-    },
-    {
       "sha": "2c37e636378dc5f145c1237bce1840d1ec7a31e4",
       "shortSha": "2c37e63",
       "repo": "Monica-Pass/Monica-by-Avalonia",
@@ -1710,16 +1730,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-12-17T03:43:58Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/2c37e636378dc5f145c1237bce1840d1ec7a31e4"
-    },
-    {
-      "sha": "c0c041a4d2e86c9ea7e822e43ce9a6478fc5b9aa",
-      "shortSha": "c0c041a",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Build MDBX-3 from source and preserve legacy vaults and complete backups",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T02:37:14Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/c0c041a4d2e86c9ea7e822e43ce9a6478fc5b9aa"
     },
     {
       "sha": "eec3c699162d8f96d3cacda4b88955b986b5f483",
@@ -1890,16 +1900,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T12:42:40Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/473a3cbb86c2eac1fdfeab4a7c764ddb63fbc929"
-    },
-    {
-      "sha": "f12b76f91fa724e200352a9d5224bc313f80d7a8",
-      "shortSha": "f12b76f",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Align the extension codename with Ononoki Yotsugi and preserve passkey safety during file transfers",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T12:21:37Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/f12b76f91fa724e200352a9d5224bc313f80d7a8"
     },
     {
       "sha": "7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a",
