@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-19T03:05:09.715Z",
+  "generatedAt": "2026-12-19T04:16:19.162Z",
   "range": {
     "from": "2025-12-20",
     "to": "2026-12-19"
@@ -1477,10 +1477,20 @@
     },
     {
       "date": "2026-12-19",
-      "count": 3
+      "count": 4
     }
   ],
   "latest": [
+    {
+      "sha": "acf6cb847c50b7b8042cd903691cc2289bced81b",
+      "shortSha": "acf6cb8",
+      "repo": "Monica-Pass/Monica-by-Avalonia",
+      "message": "feat(browser): support the official extension read-only bridge",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-19T04:15:21Z",
+      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/acf6cb847c50b7b8042cd903691cc2289bced81b"
+    },
     {
       "sha": "d29e3e62202a80060302953e0275f7ece5a5155a",
       "shortSha": "d29e3e6",
@@ -1990,16 +2000,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
       "date": "2026-12-14T20:44:53Z",
       "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/36fbf8b812d60ad42a94a141440b8096a8dda012"
-    },
-    {
-      "sha": "5fabe818bf7e8a598fd63acca17ee24c3f47c413",
-      "shortSha": "5fabe81",
-      "repo": "Monica-Pass/Monica-by-Avalonia",
-      "message": "ci(release): build packages beside the quality gate and reuse the Check verdict",
-      "authorName": "wwiinnddyy",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
-      "date": "2026-12-14T20:44:53Z",
-      "url": "https://github.com/Monica-Pass/Monica-by-Avalonia/commit/5fabe818bf7e8a598fd63acca17ee24c3f47c413"
     },
     {
       "sha": "a3279046543e76719f18819e77889db61f738f70",
