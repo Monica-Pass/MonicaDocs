@@ -17,20 +17,6 @@ permalink: /ecosystem/WindowsReadme
   img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
   badge: Kho mã
   badgeType: tip
-
-- name: wwiinnddyy
-  desc: Người đóng góp dự án
-  link: https://github.com/wwiinnddyy
-  img: https://avatars.githubusercontent.com/u/53892426
-  badge: Tác giả
-  badgeType: info
-
-- name: JoyinJoester
-  desc: Người đóng góp dự án
-  link: https://github.com/JoyinJoester
-  img: https://avatars.githubusercontent.com/u/87232423
-  badge: Tác giả
-  badgeType: info
 ```
 :::
 

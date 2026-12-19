@@ -9,6 +9,17 @@ permalink: /ecosystem/iOSReadme
 > Monica 的本地优先 iOS 密码库客户端  
 > iOS 17+ · SwiftUI · MDBX Vault · AutoFill · TOTP · WebDAV
 
+::: navCard
+```yaml
+- name: Monica for iOS
+  desc: 本地优先的 iOS 密码库客户端
+  link: https://github.com/Monica-Pass/Monica-for-iOS
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: 仓库
+  badgeType: tip
+```
+:::
+
 [![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica-for-iOS?style=flat-square)](https://github.com/Monica-Pass/Monica-for-iOS/releases)
 
 [![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica-for-iOS/total?style=flat-square)](https://github.com/Monica-Pass/Monica-for-iOS/releases)

@@ -450,3 +450,16 @@ html[data-monica-appearance="to-dark"]::view-transition-new(root) {
     transform: none;
   }
 }
+
+/* Standalone /commits page: match the archive page gutters at every width. */
+.commits-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px 40px;
+}
+
+@media (max-width: 720px) {
+  .commits-page { padding: 0 20px 28px; }
+}

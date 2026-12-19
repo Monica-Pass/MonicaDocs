@@ -9,6 +9,17 @@ permalink: /ecosystem/BrowserReadme
 > Monica 的浏览器端扩展：在网页中完成账号密码的智能自动填充与快捷访问。  
 > Browser · AutoFill · Extension
 
+::: navCard
+```yaml
+- name: Monica for Extension
+  desc: 浏览器端扩展，提供网页密码智能自动填充与快捷访问
+  link: https://github.com/Monica-Pass/Monica-for-Extension
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: 仓库
+  badgeType: tip
+```
+:::
+
 ::: note 摘要
 Monica for Browser 是 Monica 密码库生态中的浏览器端扩展，聚焦网页场景下的密码自动填充，帮助你在浏览器里快速使用本地保险库中的登录凭据。
 :::

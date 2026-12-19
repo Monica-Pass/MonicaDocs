@@ -9,6 +9,17 @@ permalink: /ecosystem/BrowserReadme
 > Tiện ích mở rộng trình duyệt của Monica: tự động điền thông minh và truy cập nhanh thông tin đăng nhập trên web.  
 > Browser · AutoFill · Extension
 
+::: navCard
+```yaml
+- name: Monica for Extension
+  desc: Tiện ích mở rộng trình duyệt giúp tự động điền thông minh và truy cập nhanh mật khẩu trên web
+  link: https://github.com/Monica-Pass/Monica-for-Extension
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: Kho mã
+  badgeType: tip
+```
+:::
+
 ::: note Tóm tắt
 Monica for Browser là tiện ích mở rộng trình duyệt trong hệ sinh thái mật khẩu Monica. Tiện ích tập trung vào tính năng tự động điền mật khẩu trên các trang web, giúp bạn nhanh chóng sử dụng thông tin đăng nhập từ kho cục bộ khi duyệt web.
 :::

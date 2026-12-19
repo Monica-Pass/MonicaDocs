@@ -9,6 +9,17 @@ permalink: /ecosystem/MonicaCloudReadme
 > Monica Cloud aims to provide optional cross-device sync, backup, and recovery for local-first clients.<br>
 > Cloud · Sync · Backup · Recovery
 
+::: navCard
+```yaml
+- name: Monica Cloud
+  desc: Planned cross-device sync, backup, and recovery service
+  link: https://github.com/Monica-Pass/Monica-Cloud
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: Repository
+  badgeType: tip
+```
+:::
+
 ::: note Summary
 Monica Cloud is a planned self-hosted service, currently at the prototype stage.
 :::

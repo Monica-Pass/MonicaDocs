@@ -9,6 +9,17 @@ permalink: /ecosystem/MonicaCloudReadme
 > Monica Cloud планируется как необязательный сервис синхронизации, резервного копирования и восстановления для локальных клиентов.<br>
 > Cloud · Sync · Backup · Recovery
 
+::: navCard
+```yaml
+- name: Monica Cloud
+  desc: Планируемый сервис синхронизации, резервного копирования и восстановления между устройствами
+  link: https://github.com/Monica-Pass/Monica-Cloud
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: Репозиторий
+  badgeType: tip
+```
+:::
+
 ::: note Аннотация
 Monica Cloud — планируемый самостоятельно размещаемый сервис, сейчас на стадии прототипа.
 :::

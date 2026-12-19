@@ -29,6 +29,7 @@ export default defineConfig({
         text: "Trang chức năng",
         items: [
           { text: "Lưu trữ", link: "/vi/archives" },
+          { text: "Lịch sử commit", link: "/vi/commits" },
           { text: "Danh sách bài viết", link: "/vi/articleOverview" },
           { text: "Liên kết", link: "/vi/friends" },
         ],

@@ -9,6 +9,17 @@ permalink: /ecosystem/BrowserReadme
 > Monica のブラウザ拡張機能：ウェブページでパスワードのスマート自動入力とクイックアクセスを実現します。  
 > Browser · AutoFill · Extension
 
+::: navCard
+```yaml
+- name: Monica for Extension
+  desc: ウェブページでのスマートなパスワード自動入力とクイックアクセスを提供するブラウザ拡張機能
+  link: https://github.com/Monica-Pass/Monica-for-Extension
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: リポジトリ
+  badgeType: tip
+```
+:::
+
 ::: note 概要
 Monica for Browser は Monica パスワードエコシステムにおけるブラウザ拡張機能です。ウェブページでのパスワード自動入力に焦点を当て、ローカル保管庫のログイン情報をブラウザで素早く利用できるようにします。
 :::

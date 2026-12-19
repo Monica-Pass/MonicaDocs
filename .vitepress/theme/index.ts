@@ -4,6 +4,7 @@ import EcosystemLanding from "./components/EcosystemLanding.vue";
 import FriendLinks from "./components/FriendLinks.vue";
 import MonicaCloudComingSoon from "./components/MonicaCloudComingSoon.vue";
 import MonicaDemo from "./components/MonicaDemo.vue";
+import GitHubCommitsPanel from "./components/GitHubCommitsPanel.vue";
 import ReleaseDownload from "./components/ReleaseDownload.vue";
 import { backupSpotlightChoice } from "./spotlightGuard";
 import { h } from "vue";
@@ -155,6 +156,7 @@ export default {
     ctx.app.component("MonicaCloudComingSoon", MonicaCloudComingSoon);
     ctx.app.component("ReleaseDownload", ReleaseDownload);
     ctx.app.component("MonicaDemo", MonicaDemo);
+    ctx.app.component("GitHubCommitsPanel", GitHubCommitsPanel);
 
     if (typeof window === "undefined") return;
 

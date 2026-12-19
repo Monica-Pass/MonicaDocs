@@ -9,6 +9,17 @@ permalink: /ecosystem/MonicaCloudReadme
 > Monica Cloud hướng tới đồng bộ, sao lưu và khôi phục tùy chọn giữa các thiết bị cho ứng dụng ưu tiên cục bộ.<br>
 > Cloud · Sync · Backup · Recovery
 
+::: navCard
+```yaml
+- name: Monica Cloud
+  desc: Dịch vụ đồng bộ, sao lưu và khôi phục giữa các thiết bị đang được lên kế hoạch
+  link: https://github.com/Monica-Pass/Monica-Cloud
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: Kho mã
+  badgeType: tip
+```
+:::
+
 ::: note Tóm tắt
 Monica Cloud là dịch vụ tự lưu trữ đang được lên kế hoạch, hiện ở giai đoạn bản mẫu.
 :::

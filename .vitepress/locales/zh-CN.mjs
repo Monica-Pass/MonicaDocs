@@ -29,6 +29,7 @@ export default defineConfig({
         text: "功能页",
         items: [
           { text: "归档页", link: "/archives" },
+          { text: "提交记录", link: "/commits" },
           { text: "清单页", link: "/articleOverview" },
           { text: "友链", link: "/friends" },
         ],

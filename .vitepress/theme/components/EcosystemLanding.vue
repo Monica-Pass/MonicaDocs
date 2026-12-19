@@ -3,11 +3,12 @@ import { computed } from "vue";
 import { useData, withBase } from "vitepress";
 
 type LocaleKey = "zh" | "en" | "ja" | "ru" | "vi";
-type CardKey = "android" | "ios" | "windows" | "cloud" | "browser";
+type CardKey = "android" | "ios" | "windows" | "cloud" | "browser" | "wear";
 type CardConfig = {
   key: CardKey;
   accent: string;
   href: string;
+  external?: boolean;
 };
 type CardCopy = {
   title: string;
@@ -45,19 +46,20 @@ const cardConfigs: Record<CardKey, CardConfig> = {
   windows: { key: "windows", accent: "#f0a32f", href: "/ecosystem/WindowsReadme" },
   cloud: { key: "cloud", accent: "#8b5cf6", href: "/ecosystem/MonicaCloudReadme" },
   browser: { key: "browser", accent: "#16a34a", href: "/ecosystem/BrowserReadme" },
+  wear: { key: "wear", accent: "#e0527c", href: "https://github.com/Monica-Pass/Monica-for-Wear", external: true },
 };
 
-const cardOrder: CardKey[] = ["android", "ios", "windows", "cloud", "browser"];
+const cardOrder: CardKey[] = ["android", "ios", "windows", "cloud", "browser", "wear"];
 
 const copy: Record<LocaleKey, EcosystemCopy> = {
   zh: {
     eyebrow: "Monica Ecosystem",
     title: "一个本地优先的密码管理生态",
-    lead: "从 Android、iOS 到 Windows，Monica 把安全、可迁移和跨端协作放在同一张地图上。这里是所有客户端与技术路线的入口。",
+    lead: "从 Android、iOS、Wear 到 Windows，Monica 把安全、可迁移和跨端协作放在同一张地图上。这里是所有客户端与技术路线的入口。",
     primaryCta: "查看 Android 客户端",
     secondaryCta: "阅读技术文档",
     metrics: [
-      { value: "5", label: "生态方向" },
+      { value: "6", label: "生态方向" },
       { value: "Local", label: "本地优先" },
       { value: "MDBX", label: "数据加密" },
     ],
@@ -87,6 +89,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
         kicker: "Browser",
         description: "浏览器端扩展，在网页中完成账号密码的智能自动填充与快捷访问。",
       },
+      wear: {
+        title: "Monica for Wear",
+        kicker: "Wear OS",
+        description: "独立运行的 Wear OS 验证器与 Steam Guard 客户端，支持本地加密与 Android 局域网同步。",
+      },
     },
     principlesTitle: "设计原则",
     readMore: "查看详情",
@@ -99,11 +106,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
   en: {
     eyebrow: "Monica Ecosystem",
     title: "A local-first password ecosystem",
-    lead: "From Android and iOS to Windows, Monica connects security, portability, and cross-device workflows in one map. This is the gateway to every client and technical track.",
+    lead: "From Android and iOS to Wear and Windows, Monica connects security, portability, and cross-device workflows in one map. This is the gateway to every client and technical track.",
     primaryCta: "Explore Android",
     secondaryCta: "Read the docs",
     metrics: [
-      { value: "5", label: "Ecosystem tracks" },
+      { value: "6", label: "Ecosystem tracks" },
       { value: "Local", label: "First by design" },
       { value: "MDBX", label: "Data encryption" },
     ],
@@ -133,6 +140,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
         kicker: "Browser",
         description: "A browser extension for smart autofill and quick access to your credentials across the web.",
       },
+      wear: {
+        title: "Monica for Wear",
+        kicker: "Wear OS",
+        description: "A standalone Wear OS authenticator and Steam Guard client with local encryption and Android LAN sync.",
+      },
     },
     principlesTitle: "Design Principles",
     readMore: "Read more",
@@ -145,11 +157,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
   ja: {
     eyebrow: "Monica Ecosystem",
     title: "ローカルファーストのパスワード管理エコシステム",
-    lead: "Android、iOS、Windows をつなぎ、安全性、移行性、クロスデバイス運用を一枚の地図にまとめます。ここが各クライアントと技術文書への入口です。",
+    lead: "Android、iOS、Wear、Windows をつなぎ、安全性、移行性、クロスデバイス運用を一枚の地図にまとめます。ここが各クライアントと技術文書への入口です。",
     primaryCta: "Android を見る",
     secondaryCta: "技術文書を読む",
     metrics: [
-      { value: "5", label: "エコシステム" },
+      { value: "6", label: "エコシステム" },
       { value: "Local", label: "ローカル優先" },
       { value: "MDBX", label: "データ暗号化" },
     ],
@@ -179,6 +191,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
         kicker: "Browser",
         description: "ウェブページでパスワードのスマート自動入力とクイックアクセスを実現するブラウザ拡張機能。",
       },
+      wear: {
+        title: "Monica for Wear",
+        kicker: "Wear OS",
+        description: "Wear OS 向けの独立した認証アプリと Steam Guard クライアント。ローカル暗号化と Android との LAN 同期に対応。",
+      },
     },
     principlesTitle: "設計原則",
     readMore: "詳しく見る",
@@ -191,11 +208,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
   ru: {
     eyebrow: "Monica Ecosystem",
     title: "Локальная экосистема управления паролями",
-    lead: "Android, iOS и Windows объединяются вокруг безопасности, переносимости данных и понятных рабочих процессов. Здесь собраны входы во все клиенты и технические направления.",
+    lead: "Android, iOS, Wear и Windows объединяются вокруг безопасности, переносимости данных и понятных рабочих процессов. Здесь собраны входы во все клиенты и технические направления.",
     primaryCta: "Открыть Android",
     secondaryCta: "Читать документацию",
     metrics: [
-      { value: "5", label: "Экосистема" },
+      { value: "6", label: "Экосистема" },
       { value: "Local", label: "Локальный подход" },
       { value: "MDBX", label: "Шифрование данных" },
     ],
@@ -225,6 +242,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
         kicker: "Browser",
         description: "Браузерное расширение для умного автозаполнения и быстрого доступа к учётным данным в вебе.",
       },
+      wear: {
+        title: "Monica for Wear",
+        kicker: "Wear OS",
+        description: "Автономный клиент аутентификатора и Steam Guard для Wear OS с локальным шифрованием и синхронизацией по LAN с Android.",
+      },
     },
     principlesTitle: "Принципы",
     readMore: "Подробнее",
@@ -237,11 +259,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
   vi: {
     eyebrow: "Monica Ecosystem",
     title: "Hệ sinh thái mật khẩu ưu tiên cục bộ",
-    lead: "Từ Android, iOS đến Windows, Monica kết nối bảo mật, khả năng di chuyển dữ liệu và quy trình đa thiết bị trong cùng một bản đồ.",
+    lead: "Từ Android, iOS, Wear đến Windows, Monica kết nối bảo mật, khả năng di chuyển dữ liệu và quy trình đa thiết bị trong cùng một bản đồ.",
     primaryCta: "Xem Android",
     secondaryCta: "Đọc tài liệu",
     metrics: [
-      { value: "5", label: "Hệ sinh thái" },
+      { value: "6", label: "Hệ sinh thái" },
       { value: "Local", label: "Ưu tiên cục bộ" },
       { value: "MDBX", label: "Mã hóa dữ liệu" },
     ],
@@ -271,6 +293,11 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
         kicker: "Browser",
         description: "Tiện ích mở rộng trình duyệt giúp tự động điền và truy cập nhanh mật khẩu trên web.",
       },
+      wear: {
+        title: "Monica for Wear",
+        kicker: "Wear OS",
+        description: "Ứng dụng xác thực và Steam Guard độc lập cho Wear OS, hỗ trợ mã hóa cục bộ và đồng bộ qua LAN từ Android.",
+      },
     },
     principlesTitle: "Nguyên tắc thiết kế",
     readMore: "Xem thêm",
@@ -291,11 +318,11 @@ const cards = computed(() =>
 );
 
 const labels = {
-  zh: { collection: "探索 Monica", products: "为不同场景而生", productIntro: "选择适合你的平台，了解每个项目的功能与进展。", principles: "共同的方向", note: "各项目的功能与进度可能不同，请以详情页为准。", status: ["持续维护", "开发中", "早期开发", "规划与开发", "已发布"] },
-  en: { collection: "Explore Monica", products: "Made for different moments", productIntro: "Find your platform and explore each project's capabilities and progress.", principles: "A shared direction", note: "Features and progress vary by project. See each page for details.", status: ["Maintained", "In development", "Early development", "Planning & development", "Released"] },
-  ja: { collection: "Monica を探す", products: "さまざまな場面に", productIntro: "プラットフォームを選び、各プロジェクトの機能と進捗をご覧ください。", principles: "共通の方向性", note: "機能と進捗はプロジェクトによって異なります。詳細ページをご確認ください。", status: ["継続メンテナンス", "開発中", "開発初期", "企画・開発中", "リリース済み"] },
-  ru: { collection: "Откройте Monica", products: "Для разных задач", productIntro: "Выберите платформу и узнайте о возможностях и состоянии каждого проекта.", principles: "Общее направление", note: "Возможности и этапы разработки различаются. Подробности — на страницах проектов.", status: ["Поддерживается", "В разработке", "Ранняя разработка", "Планирование и разработка", "Выпущено"] },
-  vi: { collection: "Khám phá Monica", products: "Cho từng nhu cầu", productIntro: "Chọn nền tảng và tìm hiểu tính năng cũng như tiến độ của từng dự án.", principles: "Định hướng chung", note: "Tính năng và tiến độ khác nhau giữa các dự án. Xem trang chi tiết để biết thêm.", status: ["Đang duy trì", "Đang phát triển", "Giai đoạn đầu", "Lên kế hoạch và phát triển", "Đã phát hành"] },
+  zh: { collection: "探索 Monica", products: "为不同场景而生", productIntro: "选择适合你的平台，了解每个项目的功能与进展。", principles: "共同的方向", note: "各项目的功能与进度可能不同，请以详情页为准。", status: ["持续维护", "开发中", "早期开发", "规划与开发", "已发布", "维护中"] },
+  en: { collection: "Explore Monica", products: "Made for different moments", productIntro: "Find your platform and explore each project's capabilities and progress.", principles: "A shared direction", note: "Features and progress vary by project. See each page for details.", status: ["Maintained", "In development", "Early development", "Planning & development", "Released", "Maintained"] },
+  ja: { collection: "Monica を探す", products: "さまざまな場面に", productIntro: "プラットフォームを選び、各プロジェクトの機能と進捗をご覧ください。", principles: "共通の方向性", note: "機能と進捗はプロジェクトによって異なります。詳細ページをご確認ください。", status: ["継続メンテナンス", "開発中", "開発初期", "企画・開発中", "リリース済み", "メンテナンス中"] },
+  ru: { collection: "Откройте Monica", products: "Для разных задач", productIntro: "Выберите платформу и узнайте о возможностях и состоянии каждого проекта.", principles: "Общее направление", note: "Возможности и этапы разработки различаются. Подробности — на страницах проектов.", status: ["Поддерживается", "В разработке", "Ранняя разработка", "Планирование и разработка", "Выпущено", "Поддерживается"] },
+  vi: { collection: "Khám phá Monica", products: "Cho từng nhu cầu", productIntro: "Chọn nền tảng và tìm hiểu tính năng cũng như tiến độ của từng dự án.", principles: "Định hướng chung", note: "Tính năng và tiến độ khác nhau giữa các dự án. Xem trang chi tiết để biết thêm.", status: ["Đang duy trì", "Đang phát triển", "Giai đoạn đầu", "Lên kế hoạch và phát triển", "Đã phát hành", "Đang duy trì"] },
 } satisfies Record<LocaleKey, { collection: string; products: string; productIntro: string; principles: string; note: string; status: string[] }>;
 const relatedProjects = [
   { name: "Mdbx", url: "https://github.com/Monica-Pass/Mdbx" },
@@ -309,7 +336,7 @@ const relatedHeading: Record<LocaleKey, string> = {
   ru: "Связанные проекты с открытым кодом", vi: "Các dự án mã nguồn mở liên quan",
 };
 const currentLabels = computed(() => labels[localeKey.value]);
-const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-apple-line", windows: "ri-computer-line", cloud: "ri-cloud-line", browser: "ri-window-line" };
+const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-apple-line", windows: "ri-computer-line", cloud: "ri-cloud-line", browser: "ri-window-line", wear: "ri-device-line" };
 </script>
 
 <template>
@@ -325,8 +352,8 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
         </div>
       </div>
       <div class="eco-hero__aside" aria-hidden="true">
-        <div class="eco-hero__aside-top"><span>MONICA / ECOSYSTEM</span><span>01—05</span></div>
-        <div class="eco-hero__number">05<span>.</span></div>
+        <div class="eco-hero__aside-top"><span>MONICA / ECOSYSTEM</span><span>01—06</span></div>
+        <div class="eco-hero__number">06<span>.</span></div>
         <div class="eco-hero__aside-bottom"><span>{{ currentCopy.metrics[0].label }}</span><i class="ri-grid-line" /></div>
       </div>
     </header>
@@ -334,10 +361,10 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
     <section class="eco-products" aria-labelledby="eco-products-title">
       <div class="eco-section-heading">
         <div><p class="eco-section-index">01 / {{ currentLabels.collection }}</p><h2 id="eco-products-title">{{ currentLabels.products }}</h2><p>{{ currentLabels.productIntro }}</p></div>
-        <span class="eco-section-count" aria-hidden="true">01 — 05</span>
+        <span class="eco-section-count" aria-hidden="true">01 — 06</span>
       </div>
       <div class="eco-grid">
-        <a v-for="(card, index) in cards" :key="card.key" class="eco-card" :class="{ 'eco-card--featured': index === 0 }" :href="pageLink(card.href)" :style="{ '--eco-card-accent': card.accent, '--eco-delay': `${index * 55}ms` }">
+        <a v-for="(card, index) in cards" :key="card.key" class="eco-card" :href="card.external ? card.href : pageLink(card.href)" :target="card.external ? '_blank' : undefined" :rel="card.external ? 'noopener noreferrer' : undefined" :style="{ '--eco-card-accent': card.accent, '--eco-delay': `${index * 55}ms` }">
           <div class="eco-card__top"><span class="eco-card__icon"><i :class="icons[card.key]" aria-hidden="true" /></span><span class="eco-card__index">0{{ index + 1 }}</span></div>
           <div class="eco-card__body"><div class="eco-card__meta"><span>{{ card.kicker }}</span><span class="eco-card__status">{{ currentLabels.status[index] }}</span></div><h3>{{ card.title }}</h3><p>{{ card.description }}</p></div>
           <div class="eco-card__footer"><span>{{ currentCopy.readMore }}</span><i class="ri-arrow-right-up-line" aria-hidden="true" /></div>
@@ -387,7 +414,6 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
 .eco-section-count, .eco-card__index, .eco-principles__number { color: var(--vp-c-text-3); font-family: var(--vp-font-family-mono); font-size: 12px; font-weight: 650; }
 .eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .eco-card { display: flex; flex-direction: column; min-width: 0; min-height: 270px; padding: 24px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg); color: var(--vp-c-text-1); }
-.eco-card--featured { grid-column: span 2; background: var(--vp-c-bg-soft); }
 .eco-card__top, .eco-card__footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .eco-card__icon { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid var(--vp-c-divider); border-radius: 8px; color: var(--eco-card-accent); background: var(--vp-c-bg); font-size: 23px; }
 .eco-card__body { flex: 1; margin-top: 24px; }
@@ -437,7 +463,6 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
   .eco-section-heading div > p:last-child:not(.eco-section-index) { font-size: 14px; }
   .eco-grid, .eco-principles__grid { grid-template-columns: minmax(0, 1fr); }
   .eco-grid { gap: 10px; }
-  .eco-card--featured { grid-column: auto; }
   .eco-card { display: grid; grid-template-columns: 42px minmax(0, 1fr); align-content: start; gap: 0 14px; min-height: 0; padding: 18px; }
   .eco-card__top { align-self: start; flex-direction: column; gap: 12px; }
   .eco-card__icon { width: 42px; height: 42px; font-size: 21px; }

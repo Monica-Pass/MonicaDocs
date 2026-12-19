@@ -9,6 +9,17 @@ permalink: /ecosystem/AndroidReadme
 > Monica のローカルパスワード保管庫 Android クライアント  
 > Android 8.0+ · Jetpack Compose · MDBX / Bitwarden / KeePass · AutoFill · TOTP · WebDAV
 
+::: navCard
+```yaml
+- name: Monica for Android
+  desc: Android 向けのローカルファーストなパスワード保管庫クライアント
+  link: https://github.com/Monica-Pass/Monica
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: リポジトリ
+  badgeType: tip
+```
+:::
+
 [![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
 
 [![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica/total?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)

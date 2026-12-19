@@ -9,6 +9,17 @@ permalink: /ecosystem/MonicaCloudReadme
 > Monica Cloud は、ローカルファーストのクライアントに任意の同期・バックアップ・復旧を提供することを目指しています。<br>
 > Cloud · Sync · Backup · Recovery
 
+::: navCard
+```yaml
+- name: Monica Cloud
+  desc: 計画中のクロスデバイス同期・バックアップ・復旧サービス
+  link: https://github.com/Monica-Pass/Monica-Cloud
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: リポジトリ
+  badgeType: tip
+```
+:::
+
 ::: note 概要
 Monica Cloud は計画中のセルフホスト型サービスで、現在はプロトタイプ段階です。
 :::

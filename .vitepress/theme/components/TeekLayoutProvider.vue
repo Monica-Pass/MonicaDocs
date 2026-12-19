@@ -4,8 +4,6 @@ import { en as teekEn, zhCn as teekZhCn } from "vitepress-theme-teek";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { useData } from "vitepress";
 import ArchivesDashboard from "./ArchivesDashboard.vue";
-import ContributeChart from "./ContributeChart.vue";
-import GitHubCommitsPanel from "./GitHubCommitsPanel.vue";
 import NotFound from "./404.vue";
 import MonicaHome from "./MonicaHome.vue";
 import { setupAppearanceTransition } from "../appearanceTransition";
@@ -249,8 +247,6 @@ useSpotlightGuard();
       <MonicaHome v-if="frontmatter.landingFeatures" />
     </template>
     <template #teek-archives-top-before>
-      <GitHubCommitsPanel />
-      <ContributeChart />
       <ArchivesDashboard />
     </template>
 

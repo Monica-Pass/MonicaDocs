@@ -9,6 +9,17 @@ permalink: /ecosystem/MonicaCloudReadme
 > Monica Cloud 旨在为本地优先的客户端提供可选的跨设备同步、备份与恢复。<br>
 > Cloud · Sync · Backup · Recovery
 
+::: navCard
+```yaml
+- name: Monica Cloud
+  desc: 计划中的跨设备同步、备份与恢复服务
+  link: https://github.com/Monica-Pass/Monica-Cloud
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: 仓库
+  badgeType: tip
+```
+:::
+
 ::: note 摘要
 Monica Cloud 是计划中的自托管服务，目前处于原型阶段。
 :::

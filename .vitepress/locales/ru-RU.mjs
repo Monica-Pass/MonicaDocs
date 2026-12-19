@@ -29,6 +29,7 @@ export default defineConfig({
         text: "Страницы",
         items: [
           { text: "Архив", link: "/ru/archives" },
+          { text: "История коммитов", link: "/ru/commits" },
           { text: "Список статей", link: "/ru/articleOverview" },
           { text: "Друзья", link: "/ru/friends" },
         ],

@@ -29,6 +29,7 @@ export default defineConfig({
         text: "機能ページ",
         items: [
           { text: "アーカイブ", link: "/ja/archives" },
+          { text: "コミット履歴", link: "/ja/commits" },
           { text: "一覧ページ", link: "/ja/articleOverview" },
           { text: "リンク", link: "/ja/friends" },
         ],

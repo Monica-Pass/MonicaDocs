@@ -29,6 +29,7 @@ export default defineConfig({
         text: "Features",
         items: [
           { text: "Archives", link: "/en/archives" },
+          { text: "Commit history", link: "/en/commits" },
           { text: "Overview", link: "/en/articleOverview" },
           { text: "Friends", link: "/en/friends" },
         ],

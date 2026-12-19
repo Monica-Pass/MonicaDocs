@@ -17,20 +17,6 @@ permalink: /ecosystem/WindowsReadme
   img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
   badge: Репозиторий
   badgeType: tip
-
-- name: wwiinnddyy
-  desc: Участник проекта
-  link: https://github.com/wwiinnddyy
-  img: https://avatars.githubusercontent.com/u/53892426
-  badge: Автор
-  badgeType: info
-
-- name: JoyinJoester
-  desc: Участник проекта
-  link: https://github.com/JoyinJoester
-  img: https://avatars.githubusercontent.com/u/87232423
-  badge: Автор
-  badgeType: info
 ```
 :::
 

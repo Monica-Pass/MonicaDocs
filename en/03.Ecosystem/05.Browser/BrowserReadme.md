@@ -9,6 +9,17 @@ permalink: /ecosystem/BrowserReadme
 > Monica's browser extension: smart autofill and quick access to your credentials on the web.  
 > Browser · AutoFill · Extension
 
+::: navCard
+```yaml
+- name: Monica for Extension
+  desc: Browser extension with smart autofill and quick access to credentials on the web
+  link: https://github.com/Monica-Pass/Monica-for-Extension
+  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+  badge: Repository
+  badgeType: tip
+```
+:::
+
 ::: note Summary
 Monica for Browser is the browser extension in the Monica password ecosystem. It focuses on password autofill on web pages, letting you quickly use the login credentials in your local vault while browsing.
 :::
