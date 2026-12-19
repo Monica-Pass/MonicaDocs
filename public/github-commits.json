@@ -13,7 +13,7 @@
     "Monica-Pass/Monica-Fdroid",
     "Monica-Pass/Monica-cli"
   ],
-  "generatedAt": "2026-12-19T05:10:35.743Z",
+  "generatedAt": "2026-12-19T06:01:55.649Z",
   "range": {
     "from": "2025-12-20",
     "to": "2026-12-19"
@@ -1477,10 +1477,40 @@
     },
     {
       "date": "2026-12-19",
-      "count": 5
+      "count": 8
     }
   ],
   "latest": [
+    {
+      "sha": "32128815d74a6cedf73ebbd6c7324564d70853af",
+      "shortSha": "3212881",
+      "repo": "Monica-Pass/Monica-for-Extension",
+      "message": "feat(autofill): add read-only Monica Desktop integration (#35)",
+      "authorName": "wwiinnddyy",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/170236045?v=4",
+      "date": "2026-12-19T06:01:23Z",
+      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/32128815d74a6cedf73ebbd6c7324564d70853af"
+    },
+    {
+      "sha": "9ce69f82f01c6500f7ffa9dcda497bd66d18d814",
+      "shortSha": "9ce69f8",
+      "repo": "Monica-Pass/Monica-Fdroid",
+      "message": "Slide the search FAB to the right with the keyboard and lighten the dark Dock editor",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T05:36:17Z",
+      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/9ce69f82f01c6500f7ffa9dcda497bd66d18d814"
+    },
+    {
+      "sha": "9bb5c570efcd2a71fcc93657b21e582c8c563471",
+      "shortSha": "9bb5c57",
+      "repo": "Monica-Pass/Monica",
+      "message": "Slide the search FAB to the right with the keyboard and lighten the dark Dock editor [skip ci]",
+      "authorName": "JoyinJoester",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
+      "date": "2026-12-19T05:35:13Z",
+      "url": "https://github.com/Monica-Pass/Monica/commit/9bb5c570efcd2a71fcc93657b21e582c8c563471"
+    },
     {
       "sha": "1b1a2ebcae4b12e245d2438a0e51f317ef742461",
       "shortSha": "1b1a2eb",
@@ -1672,16 +1702,6 @@
       "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/ec3677f26c3283ef9c2096e2476119122e767067"
     },
     {
-      "sha": "e2521534da76a016a01d16e4bfa7b9ea1beb678a",
-      "shortSha": "e252153",
-      "repo": "Monica-Pass/Monica",
-      "message": "Prepare Android 1.0.336 development release notes [skip ci]",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T19:07:13Z",
-      "url": "https://github.com/Monica-Pass/Monica/commit/e2521534da76a016a01d16e4bfa7b9ea1beb678a"
-    },
-    {
       "sha": "72881a0f7ca2aee281e60a2aab8193f8bdd6a59a",
       "shortSha": "72881a0",
       "repo": "Monica-Pass/Monica-Fdroid",
@@ -1730,16 +1750,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-17T07:31:33Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/54bb303839d291d338da22de4d1f399c88757e27"
-    },
-    {
-      "sha": "036260b58ef6ac87ba2a909c70c4c8366b0776ef",
-      "shortSha": "036260b",
-      "repo": "Monica-Pass/Monica-Fdroid",
-      "message": "Release F-Droid 1.0.335",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-17T07:02:05Z",
-      "url": "https://github.com/Monica-Pass/Monica-Fdroid/commit/036260b58ef6ac87ba2a909c70c4c8366b0776ef"
     },
     {
       "sha": "2c37e636378dc5f145c1237bce1840d1ec7a31e4",
@@ -1910,16 +1920,6 @@
       "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
       "date": "2026-12-15T12:58:52Z",
       "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/e3269935c9527965b98fbaf728441f5b656305b0"
-    },
-    {
-      "sha": "473a3cbb86c2eac1fdfeab4a7c764ddb63fbc929",
-      "shortSha": "473a3cb",
-      "repo": "Monica-Pass/Monica-for-Extension",
-      "message": "Write MDBX-3 in browser and native vaults and reduce WebDAV sync requests",
-      "authorName": "JoyinJoester",
-      "authorAvatar": "https://avatars.githubusercontent.com/u/87232423?v=4",
-      "date": "2026-12-15T12:42:40Z",
-      "url": "https://github.com/Monica-Pass/Monica-for-Extension/commit/473a3cbb86c2eac1fdfeab4a7c764ddb63fbc929"
     },
     {
       "sha": "7a2f2eb979ab385fb61a5b2b98fcf0d8e9c6c28a",
