@@ -82,7 +82,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       cloud: {
         title: "Monica Cloud",
         kicker: "Cloud",
-        description: "面向跨设备安全同步、备份与恢复的云端服务方向，当前处于规划与开发阶段。",
+        description: "零知识同步服务与 Web 保险库：自托管核心 v0.1.0 已发布，官方托管与多端接入推进中。",
       },
       browser: {
         title: "Monica for Extension",
@@ -133,7 +133,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       cloud: {
         title: "Monica Cloud",
         kicker: "Cloud",
-        description: "A cloud service track for secure cross-device sync, backup, and recovery — currently under development.",
+        description: "Zero-knowledge sync server and web vault: self-hosted v0.1.0 released; managed hosting and client integrations in progress.",
       },
       browser: {
         title: "Monica for Extension",
@@ -184,7 +184,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       cloud: {
         title: "Monica Cloud",
         kicker: "Cloud",
-        description: "端末間の安全な同期・バックアップ・復旧を目指すクラウドサービス。現在開発中です。",
+        description: "ゼロ知識同期サーバー & Web 保管庫：セルフホスト版 v0.1.0 公開済み、公式マネージドと各端末連携を推進中。",
       },
       browser: {
         title: "Monica for Extension",
@@ -235,7 +235,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       cloud: {
         title: "Monica Cloud",
         kicker: "Cloud",
-        description: "Облачный сервис для безопасной синхронизации, резервного копирования и восстановления между устройствами. В разработке.",
+        description: "Сервер синхронизации с нулевым разглашением и веб-хранилище: self-hosted v0.1.0 выпущен, готовятся хостинг и клиенты.",
       },
       browser: {
         title: "Monica for Extension",
@@ -286,7 +286,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       cloud: {
         title: "Monica Cloud",
         kicker: "Cloud",
-        description: "Dịch vụ đám mây cho đồng bộ, sao lưu và khôi phục an toàn giữa các thiết bị — đang trong quá trình phát triển.",
+        description: "Máy chủ đồng bộ zero-knowledge & web vault: bản tự lưu trữ v0.1.0 đã phát hành, bản chính thức và client đang triển khai.",
       },
       browser: {
         title: "Monica for Extension",
