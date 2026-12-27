@@ -80,7 +80,7 @@ const copy: Record<string, HomeCopy> = {
     ctaTitle: '把安全感，\n带回你的口袋。',
     ctaText: '下载 Monica，把重要的秘密安心收在一个地方。',
     ctaSecondary: '阅读使用指南',
-    cloud: 'Monica Cloud · 开发中',
+    cloud: 'Monica Cloud · 自托管 v0.1.0',
     screen: 'Monica 应用界面',
   },
   'en-US': {
@@ -122,7 +122,7 @@ const copy: Record<string, HomeCopy> = {
     ctaTitle: 'Your peace of mind,\nback in your pocket.',
     ctaText: 'Download Monica and keep the things that matter safely in one place.',
     ctaSecondary: 'Read the guide',
-    cloud: 'Monica Cloud · Coming soon',
+    cloud: 'Monica Cloud · v0.1.0 self-hosted',
     screen: 'Monica app interface',
   },
   'ja-JP': {
@@ -164,7 +164,7 @@ const copy: Record<string, HomeCopy> = {
     ctaTitle: '安心を、\nポケットにもう一度。',
     ctaText: 'Monica をダウンロードして、大切な秘密をひとつの場所に安心して。',
     ctaSecondary: 'ガイドを読む',
-    cloud: 'Monica Cloud · 開発中',
+    cloud: 'Monica Cloud · セルフホスト v0.1.0',
     screen: 'Monica のアプリ画面',
   },
   'ru-RU': {
@@ -206,7 +206,7 @@ const copy: Record<string, HomeCopy> = {
     ctaTitle: 'Секреты снова\nв вашем кармане.',
     ctaText: 'Скачайте Monica и храните важное в одном безопасном месте.',
     ctaSecondary: 'Открыть руководство',
-    cloud: 'Monica Cloud · В разработке',
+    cloud: 'Monica Cloud · self-hosted v0.1.0',
     screen: 'Интерфейс приложения Monica',
   },
   'vi-VN': {
@@ -248,7 +248,7 @@ const copy: Record<string, HomeCopy> = {
     ctaTitle: 'Mang sự an tâm\ntrở lại trong túi bạn.',
     ctaText: 'Tải Monica và giữ những điều quan trọng an toàn trong một nơi.',
     ctaSecondary: 'Xem hướng dẫn',
-    cloud: 'Monica Cloud · Đang phát triển',
+    cloud: 'Monica Cloud · tự lưu trữ v0.1.0',
     screen: 'Giao diện ứng dụng Monica',
   },
 };
