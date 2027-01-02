@@ -555,7 +555,7 @@ function imageUrl(folder: string, file: string) {
   margin: 0;
   color: var(--vp-c-brand-1);
   font-size: 12px;
-  font-weight: 760;
+  font-weight: var(--m-weight-heading);
   letter-spacing: 0.15em;
   line-height: 1.6;
   text-transform: uppercase;
@@ -582,7 +582,7 @@ function imageUrl(folder: string, file: string) {
   padding: 12px 26px;
   border-radius: var(--monica-cta-radius);
   font-size: 16px;
-  font-weight: 680;
+  font-weight: var(--m-weight-heading);
   line-height: 1.4;
   color: var(--m-on-primary-container);
   background: var(--m-primary-container);
@@ -601,8 +601,8 @@ function imageUrl(folder: string, file: string) {
 .mh-hero h1 {
   margin: 0 auto;
   font-size: clamp(42px, 5.6vw, 76px);
-  font-weight: 760;
-  letter-spacing: -.05em;
+  font-weight: var(--m-weight-display);
+  letter-spacing: -.025em;
   line-height: 1.13;
   text-wrap: balance;
   overflow-wrap: anywhere;
@@ -765,7 +765,7 @@ function imageUrl(folder: string, file: string) {
   background: #fff;
   box-shadow: 0 14px 28px -10px rgba(4, 15, 43, 0.42);
   font-size: 12px;
-  font-weight: 740;
+  font-weight: var(--m-weight-heading);
   line-height: 1.2;
   white-space: nowrap;
 }
@@ -840,7 +840,7 @@ function imageUrl(folder: string, file: string) {
   display: block;
   color: var(--vp-c-text-1);
   font-size: 15px;
-  font-weight: 750;
+  font-weight: var(--m-weight-heading);
   line-height: 1.4;
 }
 
@@ -867,8 +867,8 @@ function imageUrl(folder: string, file: string) {
 .mh-security h2 {
   margin: 14px 0 0;
   color: var(--vp-c-text-1);
-  font-weight: 760;
-  letter-spacing: -0.045em;
+  font-weight: var(--m-weight-display);
+  letter-spacing: -.02em;
   line-height: 1.15;
   white-space: pre-line;
   overflow-wrap: anywhere;
@@ -939,7 +939,7 @@ function imageUrl(folder: string, file: string) {
 .mh-tab__title {
   display: block;
   font-size: 19px;
-  font-weight: 700;
+  font-weight: var(--m-weight-heading);
   letter-spacing: -0.012em;
   line-height: 1.45;
 }
@@ -1060,7 +1060,7 @@ function imageUrl(folder: string, file: string) {
   margin: 0;
   color: var(--vp-c-text-1);
   font-size: 20px;
-  font-weight: 720;
+  font-weight: var(--m-weight-heading);
   letter-spacing: -0.015em;
   line-height: 1.45;
 }
@@ -1381,8 +1381,8 @@ function imageUrl(folder: string, file: string) {
 .mh-foot__brand {
   color: var(--vp-c-text-1);
   font-size: 20px;
-  font-weight: 790;
-  letter-spacing: -0.04em;
+  font-weight: var(--m-weight-display);
+  letter-spacing: -.02em;
   text-decoration: none;
 }
 

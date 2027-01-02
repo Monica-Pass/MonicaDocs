@@ -64,6 +64,8 @@ export default defineConfig({
     },
   },
   vite: {
+    // Teek imports the default theme, which otherwise preloads Inter on every page.
+    resolve: { alias: { "vitepress/theme": "vitepress/theme-without-fonts" } },
     // The LLMS plugin regenerates Markdown in dist while the dev server may be running.
     server: { watch: { ignored: ["**/.vitepress/dist/**"] } },
     plugins: [llmstxt()],

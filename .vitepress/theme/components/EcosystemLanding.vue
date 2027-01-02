@@ -441,8 +441,8 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
   font-size: clamp(36px, 4.2vw, 62px);
   line-height: 1.14;
   margin-block: 16px;
-  letter-spacing: -.045em;
-  font-weight: 750;
+  letter-spacing: -.02em;
+  font-weight: var(--m-weight-display);
   text-wrap: balance;
   color: var(--m-on-primary-container);
 }
@@ -483,7 +483,7 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
 .eco-mosaic .eco-windows .m-shape { background: var(--m-action); color: var(--m-on-action); }
 .eco-products, .eco-related, .eco-principles { margin-top: clamp(44px, 6vw, 84px); }
 .eco-section-heading { margin: 0 8px 22px; }
-.eco-section-heading h2 { margin-block: 8px; font-size: clamp(26px, 3vw, 38px); font-weight: 700; line-height: 1.24; letter-spacing: -.035em; }
+.eco-section-heading h2 { margin-block: 8px; font-size: clamp(26px, 3vw, 38px); font-weight: var(--m-weight-display); line-height: 1.24; letter-spacing: -.02em; }
 .eco-grid, .eco-principles__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .eco-card, .eco-principles article {
   display: flex;
@@ -499,9 +499,9 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
 .eco-card__top, .eco-card__footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .eco-card__top .m-shape { width: 64px; font-size: 28px; }
 .eco-status { padding: 4px 12px; border-radius: 20px; background: var(--m-panel); font-size: 13px; }
-.eco h3 { margin-top: 12px; font-size: 22px; font-weight: 700; line-height: 1.3; }
+.eco h3 { margin-top: 12px; font-size: 22px; font-weight: var(--m-weight-heading); line-height: 1.3; }
 .eco-card p { flex: 1; font-size: 15px; }
-.eco-card__footer { margin-top: 14px; font-size: 14px; color: var(--vp-c-brand-1); font-weight: 650; }
+.eco-card__footer { margin-top: 14px; font-size: 14px; color: var(--m-link); font-weight: var(--m-weight-label); }
 .eco-card__footer i { font-size: 22px; transition: rotate var(--m-spring); }
 .eco-card:hover .eco-card__footer i { rotate: 45deg; }
 .eco .eco-note { margin: 14px 8px; font-size: 13px; color: var(--vp-c-text-2); }

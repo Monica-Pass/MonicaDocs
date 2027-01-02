@@ -19,6 +19,7 @@ import "vitepress-theme-teek/theme-chalk/tk-mark.css"; // <mark></mark> 样式
 import "vitepress-theme-teek/theme-chalk/tk-blockquote.css"; // > 引用块样式
 //import "vitepress-theme-teek/theme-chalk/tk-banner-desc-gradient.css"; // 博客风格 Banner 描述渐变样式
 import "remixicon/fonts/remixicon.css";
+import "@fontsource-variable/google-sans-flex";
 
 import "./style.css";
 import "./styles/shapes.scss";

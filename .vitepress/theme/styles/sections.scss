@@ -29,7 +29,7 @@
 }
 
 .VPNavBar .VPNavBarMenuGroup {
-  > .button .text { font-weight: 650; }
+  > .button .text { font-weight: var(--m-weight-label); }
   > .button[aria-expanded='true'] { background: var(--m-primary-container); border-radius: 14px; }
   .VPMenu {
     min-width: 212px;
@@ -51,7 +51,7 @@
     padding: 8px 18px 8px 10px;
     border-radius: 8px;
     background: var(--m-surface);
-    font-weight: 600;
+    font-weight: var(--m-weight-label);
     transition: border-radius var(--m-spring), background-color var(--m-motion);
     &[href$='/reference/catalogue.html'] { --symbol: '\ef06'; }
     &[href$='/reference/developer.html'] { --symbol: '\ebad'; @include tone(mint, gem); }
@@ -100,8 +100,8 @@
 .section-hero .section-heading h1, .tk-article-overview .tk-doc > div > h1 {
   margin: 0;
   font-size: clamp(32px, 3.8vw, 56px);
-  font-weight: 780;
-  letter-spacing: -.035em;
+  font-weight: var(--m-weight-display);
+  letter-spacing: -.02em;
   line-height: 1.13;
 }
 .section-hero:not(.archives-dashboard__hero) {
@@ -116,7 +116,8 @@
   padding: clamp(20px, 2vw, 32px);
   border-radius: 36px 36px 16px 16px;
   font-size: clamp(28px, 2.7vw, 40px);
-  font-weight: 760;
+  font-weight: var(--m-weight-display);
+  color: var(--m-link-hover);
   .header-anchor { top: 50%; transform: translateY(-50%); }
   &:has(+ blockquote, + .note) {
     margin-bottom: 4px;
@@ -151,7 +152,7 @@
   color: var(--vp-c-text-2);
   p { margin: 0; }
   p + p { margin-top: 6px; }
-  .guide-intro__name { font-size: clamp(23px, 2vw, 30px); font-weight: 750; line-height: 1.25; color: var(--vp-c-text-1); }
+  .guide-intro__name { font-size: clamp(23px, 2vw, 30px); font-weight: var(--m-weight-heading); line-height: 1.25; color: var(--vp-c-text-1); }
   p:last-child { font-size: 14px; line-height: 1.6; }
 }
 .VPDoc .vp-doc[class$='_guide_intro'] {
@@ -241,7 +242,8 @@
       &:is(:hover, :focus-within) { border-radius: 22px; background: var(--m-primary-container); }
     }
     em { display: block; color: var(--vp-c-text-2); font-size: 14px; font-style: normal; }
-    a { text-decoration: none; }
+    a { text-decoration: none; color: var(--m-list-link); font-weight: 440; }
+    a:is(:hover, :focus-visible) { color: var(--m-link-hover); }
     a::after { content: ''; position: absolute; inset: 0; }
   }
   &[class*='_reference_'] :is(p, li, td, th) { overflow-wrap: anywhere; }
@@ -292,7 +294,8 @@
     :is(th, td):first-child { border-radius: 18px 0 0 18px; }
     :is(th, td):last-child { border-radius: 0 18px 18px 0; }
     tr:is(:hover, :focus-within) td { background: var(--m-primary-container); }
-    a { text-decoration: none; font-weight: 650; }
+    a { text-decoration: none; font-weight: var(--m-weight-label); color: var(--m-list-link); }
+    a:is(:hover, :focus-visible) { color: var(--m-link-hover); }
   }
 }
 
