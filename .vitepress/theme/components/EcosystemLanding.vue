@@ -325,6 +325,13 @@ const labels = {
   ru: { collection: "Откройте Monica", products: "Для разных задач", productIntro: "Выберите платформу и узнайте о возможностях и состоянии каждого проекта.", principles: "Общее направление", note: "Возможности и этапы разработки различаются. Подробности — на страницах проектов.", status: ["1.0.335", "В разработке", "v0.5.2", "Выпущена серверная версия", "v1.0.108", "Предварительная версия"] },
   vi: { collection: "Khám phá Monica", products: "Cho từng nhu cầu", productIntro: "Chọn nền tảng và tìm hiểu tính năng cũng như tiến độ của từng dự án.", principles: "Định hướng chung", note: "Tính năng và tiến độ khác nhau giữa các dự án. Xem trang chi tiết để biết thêm.", status: ["1.0.335", "Đang phát triển", "v0.5.2", "Đã phát hành bản tự lưu trữ", "v1.0.108", "Bản xem trước"] },
 } satisfies Record<LocaleKey, { collection: string; products: string; productIntro: string; principles: string; note: string; status: string[] }>;
+const organizationTitle: Record<LocaleKey, string> = {
+  zh: "关于 Monica Pass 组织",
+  en: "About Monica Pass",
+  ja: "Monica Pass について",
+  ru: "Об организации Monica Pass",
+  vi: "Giới thiệu tổ chức Monica Pass",
+};
 const iconToolName: Record<LocaleKey, string> = {
   zh: "Monica 图标配色",
   en: "Monica icon colors",
@@ -333,7 +340,8 @@ const iconToolName: Record<LocaleKey, string> = {
   vi: "Màu biểu tượng Monica",
 };
 const relatedProjects = computed(() => [
-  { name: "Mdbx", url: "https://github.com/Monica-Pass/Mdbx" },
+  { name: "Monica KMP", url: "https://github.com/Monica-Pass/Monica-KMP" },
+  { name: "MDBX", url: "https://github.com/Monica-Pass/Mdbx" },
   { name: "Monica CLI", url: "https://github.com/Monica-Pass/Monica-cli" },
   { name: "Monica F-Droid", url: "https://github.com/Monica-Pass/Monica-Fdroid" },
   { name: "Monica Docs", url: "https://github.com/Monica-Pass/MonicaDocs" },
@@ -358,6 +366,7 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
         <div class="eco-actions">
           <a class="eco-button eco-button--primary" :href="pageLink('/ecosystem/AndroidReadme')">{{ currentCopy.primaryCta }} <i class="ri-arrow-right-up-line" aria-hidden="true" /></a>
           <a class="eco-button eco-button--secondary" :href="pageLink('/reference/catalogue')">{{ currentCopy.secondaryCta }} <i class="ri-arrow-right-line" aria-hidden="true" /></a>
+          <a class="eco-button eco-button--secondary" :href="pageLink('/ecosystem/organization')">{{ organizationTitle[localeKey] }} <i class="ri-group-line" aria-hidden="true" /></a>
         </div>
       </div>
       <div class="eco-mosaic">

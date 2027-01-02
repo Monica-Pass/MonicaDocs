@@ -7,15 +7,6 @@ export default defineConfig({
   lastUpdated: true,
   sitemap: {
     hostname: "https://Monica-Pass.github.io/MonicaDocs/",
-    transformItems: (items) => {
-      const permalinkItemBak = [];
-      const permalinks = globalThis.VITEPRESS_CONFIG?.site?.themeConfig?.permalinks;
-      items.forEach((item) => {
-        const permalink = permalinks?.map[item.url];
-        if (permalink) permalinkItemBak.push({ url: permalink, lastmod: item.lastmod });
-      });
-      return [...items, ...permalinkItemBak];
-    },
   },
   head: [
     ["link", { rel: "icon", type: "image/svg+xml", href: "/MonicaDocs/monica-m3e.svg" }],

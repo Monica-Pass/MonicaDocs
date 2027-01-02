@@ -1,6 +1,6 @@
 <!-- Monica-Pass/Monica @ 714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa · docs/storage/MDBX-CROSS-CLIENT-CONTRACT.zh-CN.md -->
 
-初版：2026-09-28。适用于 Android、CLI、桌面、浏览器和 HarmonyOS 客户端。接手 Monica 具体功能时，从[客户端接入指南](./mdbx-integration)定位生成绑定、会话、写入回执和测试；新客户端参阅[通用接入流程](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/CLIENT_INTEGRATION_GUIDE.zh-CN.md)。
+初版：2026-09-28。适用于 Android、CLI、桌面、浏览器和 HarmonyOS 客户端。接手 Monica 具体功能时，从[客户端接入指南](./mdbx-integration)定位生成绑定、会话、写入回执和测试；新客户端参阅[通用接入流程](./mdbx-engine-client)。
 
 本文件把现有 MDBX 核心约束、Monica 已发布的业务字段和后续客户端的兼容要求放在一起。文中的「必须」是接入要求；测试结果单独记录，不能把要求当作已通过的验收。新增端应优先复用 MDBX 引擎，不再建立独立且互不兼容的密码 JSON 格式。
 
@@ -184,11 +184,11 @@ Android 必须运行 JVM 回归、真实原生库的设备测试和界面检查�
 
 ## 10. 规范与源码依据
 
-- [MDBX2 兼容规范](https://github.com/Monica-Pass/Mdbx/blob/master/docs/09-mdbx2-compatibility.zh-CN.md)
-- [通用对象兼容层 ADR-0001](https://github.com/Monica-Pass/Mdbx/blob/master/docs/adr/0001-generic-object-compatibility-layer.md)
-- [授权后才产生明文 ADR-0024](https://github.com/Monica-Pass/Mdbx/blob/master/docs/adr/0024-policy-before-plaintext-object-disclosure.md)
-- [业务 payload 迁移 ADR-0016](https://github.com/Monica-Pass/Mdbx/blob/master/docs/adr/0016-bounded-adapter-payload-migrations.md)
-- [进程内扩展注册 ADR-0035](https://github.com/Monica-Pass/Mdbx/blob/master/docs/adr/0035-process-local-extension-profile-registry.md)
+- [MDBX3 兼容与迁移规范](./mdbx-migration)
+- [通用对象兼容层 ADR-0001](./mdbx-decisions#adr-0001)
+- [授权后才产生明文 ADR-0024](./mdbx-decisions#adr-0024)
+- [业务 payload 迁移 ADR-0016](./mdbx-decisions#adr-0016)
+- [进程内扩展注册 ADR-0035](./mdbx-decisions#adr-0035)
 - 本仓库 `Monica for Android/.../repository/Mdbx2Repository.kt`、`Mdbx2SyncEngine.kt`、`Mdbx2RemoteSyncCoordinator.kt`、`viewmodel/MdbxViewModel.kt`。
 - CLI 仓库 `docs/token-format.md`、`src/vault.rs` 及 `AGENTS.md`。若源码与旧说明冲突，以经测试的当前契约为准并修正文档，不能默默创造第三种格式。
 

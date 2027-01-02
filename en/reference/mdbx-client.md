@@ -8,4 +8,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-client.en.md -->
 
-[MDBX and data formats](/en/reference/mdbx-specs) · [Reference library](/en/reference/library)
+[MDBX and data formats](/en/reference/mdbx-specs) · [Developer Wiki](/en/reference/developer)

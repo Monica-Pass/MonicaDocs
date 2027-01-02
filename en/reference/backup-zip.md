@@ -8,4 +8,4 @@ article: false
 
 <!--@include: @/.vitepress/references/backup-zip.md -->
 
-[Encrypted backup and a migration rehearsal](/en/guide/backup) · [Reference library](/en/reference/library)
+[Encrypted backup and a migration rehearsal](/en/guide/backup) · [Developer Wiki](/en/reference/developer)

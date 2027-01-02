@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/backup-zip.md -->
 
-[機種変更前の暗号化バックアップと復元テスト](/ja/guide/backup) · [詳しい資料](/ja/reference/library)
+[機種変更前の暗号化バックアップと復元テスト](/ja/guide/backup) · [開発者 Wiki](/ja/reference/developer)

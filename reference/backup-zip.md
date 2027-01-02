@@ -8,4 +8,4 @@ article: false
 
 <!--@include: @/.vitepress/references/backup-zip.zh.md -->
 
-[换机前的加密备份与恢复演练](/guide/backup) · [专题资料库](/reference/library)
+[换机前的加密备份与恢复演练](/guide/backup) · [开发者 Wiki](/reference/developer)

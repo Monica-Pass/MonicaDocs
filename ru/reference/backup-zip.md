@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/backup-zip.md -->
 
-[Зашифрованная копия и пробное восстановление](/ru/guide/backup) · [Библиотека материалов](/ru/reference/library)
+[Зашифрованная копия и пробное восстановление](/ru/guide/backup) · [Вики для разработчиков](/ru/reference/developer)

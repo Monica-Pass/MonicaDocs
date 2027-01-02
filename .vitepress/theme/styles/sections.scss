@@ -53,6 +53,8 @@
     background: var(--m-surface);
     font-weight: 600;
     transition: border-radius var(--m-spring), background-color var(--m-motion);
+    &[href$='/reference/catalogue.html'] { --symbol: '\ef06'; }
+    &[href$='/reference/developer.html'] { --symbol: '\ebad'; @include tone(mint, gem); }
     &[href$='/archives.html'] { --symbol: '\ea48'; }
     &[href$='/commits.html'] { --symbol: '\edbf'; @include tone(mint, clover); }
     &[href$='/articleOverview.html'] { --symbol: '\eeb9'; @include tone(yellow, sunny); }
@@ -76,6 +78,7 @@
 .vp-doc[class*='_guide_'] { --symbol: '\ebbe'; }
 .vp-doc[class*='_reference_'] { --symbol: '\eadb'; }
 .vp-doc[class$='_reference_catalogue'] { --symbol: '\ef06'; }
+.vp-doc[class$='_reference_developer'] { --symbol: '\ebad'; @include tone(mint, gem); }
 .vp-doc[class$='_reference_library'] { --symbol: '\eadb'; @include tone(mint, flower); }
 .vp-doc[class$='_personal_'] { --symbol: '\edf2'; }
 
@@ -191,7 +194,7 @@
   .nav-card__item__info { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
 }
 
-.VPDoc .vp-doc[class$='_reference_catalogue'] > div {
+.VPDoc .vp-doc:is([class$='_reference_catalogue'], [class$='_reference_developer']) > div {
   > ol:first-of-type {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 242px), 1fr));
@@ -223,7 +226,7 @@
 
 .VPDoc .vp-doc {
   &[class$='_reference_catalogue'] > div > h3 + ul,
-  &[class$='_reference_library'] > div > h2 + ul {
+  &:is([class$='_reference_library'], [class$='_reference_developer']) > div > h2 + ul {
     padding: 0;
     list-style: none;
     li {

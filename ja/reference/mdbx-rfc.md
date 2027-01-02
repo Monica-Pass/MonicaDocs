@@ -11,4 +11,4 @@ search: false
 
 <!--@include: @/.vitepress/references/mdbx-rfc.md -->
 
-[MDBX 仕様と過去の資料](/ja/reference/mdbx-spec-index) · [MDBX とデータ形式](/ja/reference/mdbx-specs) · [詳しい資料](/ja/reference/library)
+[MDBX 仕様と過去の資料](/ja/reference/mdbx-spec-index) · [MDBX とデータ形式](/ja/reference/mdbx-specs) · [開発者 Wiki](/ja/reference/developer)

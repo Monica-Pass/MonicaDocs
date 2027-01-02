@@ -8,4 +8,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-contract.md -->
 
-[选择版本与数据库](/guide/databases) · [专题资料库](/reference/library)
+[选择版本与数据库](/guide/databases) · [开发者 Wiki](/reference/developer)

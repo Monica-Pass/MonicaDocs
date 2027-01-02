@@ -12,6 +12,7 @@ search: false
 ## Vault management
 
 - [Choose an edition and vault](/en/guide/databases)
+- [MDBX diagnostics, snapshots and conflicts](/en/guide/mdbx)
 - [Bitwarden and Vaultwarden personal vaults](/en/guide/bitwarden)
 - [Compare and selectively merge KDBX offline](/en/guide/kdbx)
 
@@ -34,9 +35,4 @@ search: false
 
 - [ROM changes, root and Keystore errors](/en/guide/recovery)
 
-## Developer center
-
-- [Reference library](/en/reference/library)
-- [MDBX and data formats](/en/reference/mdbx-specs)
-- [Install Monica CLI](/en/reference/monica-cli-installation)
-- [Local model proxy](/en/reference/monica-cli-model-proxy)
+[Reference library](/en/reference/library) · [Developer Wiki](/en/reference/developer)

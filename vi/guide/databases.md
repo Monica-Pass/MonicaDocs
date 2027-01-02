@@ -31,4 +31,6 @@ Android chưa hỗ trợ Glitter. Giữ kho gốc và mở bằng ứng dụng t
 
 [Quy ước lưu trữ MDBX giữa các ứng dụng · 中文](/vi/reference/mdbx-contract)
 
+[Chẩn đoán, ảnh chụp và xung đột MDBX](/vi/guide/mdbx)
+
 [← Wiki người dùng Monica](/vi/reference/catalogue)

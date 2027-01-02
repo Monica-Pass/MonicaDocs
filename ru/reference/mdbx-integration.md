@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-integration.en.md -->
 
-[MDBX и форматы данных](/ru/reference/mdbx-specs) · [Библиотека материалов](/ru/reference/library)
+[MDBX и форматы данных](/ru/reference/mdbx-specs) · [Вики для разработчиков](/ru/reference/developer)

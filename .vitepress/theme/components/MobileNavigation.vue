@@ -15,7 +15,8 @@ const tiles: Record<string, { icon: string; shape: string; tone: string }> = {
   ecosystem: { icon: "planet-line", shape: "clover", tone: "mint" },
   download: { icon: "download-2-line", shape: "cookie", tone: "yellow" },
   guide: { icon: "compass-3-line", shape: "flower", tone: "peach" },
-  reference: { icon: "book-open-line", shape: "pillow", tone: "primary" },
+  catalogue: { icon: "book-open-line", shape: "pillow", tone: "primary" },
+  developer: { icon: "code-s-slash-line", shape: "gem", tone: "mint" },
 };
 const featureIcons: Record<string, string> = {
   archives: "archive-line", commits: "git-commit-line", articleOverview: "list-check-2", friends: "links-line",
@@ -23,17 +24,20 @@ const featureIcons: Record<string, string> = {
 
 function section(link: string) {
   const prefix = localeIndex.value === "root" ? "/" : "/" + localeIndex.value + "/";
-  return link.slice(prefix.length).split("/")[0];
+  const [area, pageName] = link.slice(prefix.length).split("/");
+  return area === "reference" ? pageName : area;
 }
 
 const entries = computed(() => {
   const nav = theme.value.nav ?? [];
   const links = nav.filter((item): item is DefaultTheme.NavItemWithLink => "link" in item);
-  const group = nav.find((item): item is DefaultTheme.NavItemWithChildren => "items" in item);
-  const features = group?.items.filter((item): item is DefaultTheme.NavItemWithLink => "link" in item) ?? [];
+  const groups = nav.filter((item): item is DefaultTheme.NavItemWithChildren => "items" in item);
+  const group = groups.find(item => item.items.some(child => "link" in child && featureIcons[section(child.link)]));
+  const children = groups.flatMap(item => item.items).filter((item): item is DefaultTheme.NavItemWithLink => "link" in item);
+  const features = children.filter(item => featureIcons[section(item.link)]);
   return {
     home: links.find(item => !section(item.link)),
-    tiles: links.filter(item => tiles[section(item.link)]).map(item => ({ ...item, ...tiles[section(item.link)] })),
+    tiles: [...links, ...children].filter(item => tiles[section(item.link)]).map(item => ({ ...item, ...tiles[section(item.link)] })),
     sponsor: links.find(item => section(item.link) === "personal"),
     group, features,
   };
@@ -73,7 +77,7 @@ onUnmounted(() => document.removeEventListener("keydown", onEscape));
 
     <div class="mn-tiles">
       <VPLink v-for="item in entries.tiles" :key="item.link" :href="item.link"
-        class="mn-tile m-interactive" :class="'tone-' + item.tone" :style="{ '--shape': 'var(--shape-' + item.shape + ')' }"
+        class="mn-tile m-interactive" :class="['tone-' + item.tone, 'mn-' + section(item.link)]" :style="{ '--shape': 'var(--shape-' + item.shape + ')' }"
         :aria-current="current(item.link) ? 'page' : undefined" @click="closeScreen">
         <span class="m-shape"><i :class="'ri-' + item.icon" aria-hidden="true" /></span>
         <span>{{ item.text }}</span>
@@ -277,8 +281,9 @@ html:has(#VPNavScreen) .tk-right-bottom-button { visibility: hidden; }
     > i { position: absolute; right: 18px; top: 16px; }
     &:nth-child(1) { border-top-left-radius: 34px; }
     &:nth-child(2) { border-top-right-radius: 34px; }
-    &:nth-child(3) { border-bottom-left-radius: 34px; }
-    &:nth-child(4) { border-bottom-right-radius: 34px; }
+    &.mn-guide { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: flex-start; padding-block: 8px; }
+    &.mn-catalogue { border-bottom-left-radius: 34px; }
+    &.mn-developer { border-bottom-right-radius: 34px; }
     &:is(:hover, :focus-visible) { background: var(--shape-fill); color: var(--shape-ink); }
   }
   .tone-primary { --shape-fill: var(--m-primary-container); --shape-ink: var(--m-on-primary-container); --shape-hover: var(--shape-flower); }

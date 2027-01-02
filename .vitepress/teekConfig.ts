@@ -31,12 +31,9 @@ export const teekConfig = defineTeekConfig({
   },
   vitePlugins: {
     fileContentLoaderIgnore: excludedDocs,
-    sidebarOption: {
-      resolveRule: "rewrites",
-      initItems: false,
-      ignoreList: ["@papes"],
-      // `rewrites` mode still inspects ignored top-level directories in sidebar-resolve.
-      ignoreWarn: true,
-    },
+    // The generated reference/ prefix would take precedence over both Wiki menus.
+    sidebar: false,
+    // VitePress rewrites already include the locale. Teek would prepend it again.
+    permalink: false,
   },
 });

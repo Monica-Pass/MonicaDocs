@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-contract.md -->
 
-[Выбор редакции и базы](/ru/guide/databases) · [Библиотека материалов](/ru/reference/library)
+[Выбор редакции и базы](/ru/guide/databases) · [Вики для разработчиков](/ru/reference/developer)

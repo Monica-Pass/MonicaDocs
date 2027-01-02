@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-contract.md -->
 
-[Choose an edition and vault](/en/guide/databases) · [Reference library](/en/reference/library)
+[Choose an edition and vault](/en/guide/databases) · [Developer Wiki](/en/reference/developer)

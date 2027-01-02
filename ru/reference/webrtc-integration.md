@@ -12,4 +12,4 @@ article: false
 
 <!--@include: @/.vitepress/references/webrtc-integration.md -->
 
-[WebRTC между сетями](/ru/guide/webrtc) · [Библиотека материалов](/ru/reference/library)
+[WebRTC между сетями](/ru/guide/webrtc) · [Вики для разработчиков](/ru/reference/developer)

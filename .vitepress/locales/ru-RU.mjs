@@ -24,7 +24,13 @@ export default defineConfig({
       { text: "Эко-система", link: "/ru/ecosystem" },
       { text: "Скачать", link: "/ru/download" },
       { text: "Руководство", link: "/ru/guide/intro" },
-      { text: "Вики", link: "/ru/reference/catalogue" },
+      {
+        text: "Вики",
+        items: [
+          { text: "Вики для пользователей", link: "/ru/reference/catalogue" },
+          { text: "Вики для разработчиков", link: "/ru/reference/developer" },
+        ],
+      },
       {
         text: "Страницы",
         items: [

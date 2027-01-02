@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-client.en.md -->
 
-[MDBX và định dạng dữ liệu](/vi/reference/mdbx-specs) · [Thư viện tài liệu](/vi/reference/library)
+[MDBX và định dạng dữ liệu](/vi/reference/mdbx-specs) · [Wiki nhà phát triển](/vi/reference/developer)

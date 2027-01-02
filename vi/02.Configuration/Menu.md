@@ -12,6 +12,7 @@ search: false
 ## Quản lý cơ sở dữ liệu
 
 - [Chọn phiên bản và cơ sở dữ liệu](/vi/guide/databases)
+- [Chẩn đoán, ảnh chụp và xung đột MDBX](/vi/guide/mdbx)
 - [Kho cá nhân Bitwarden và Vaultwarden](/vi/guide/bitwarden)
 - [So sánh và hợp nhất chọn lọc KDBX ngoại tuyến](/vi/guide/kdbx)
 
@@ -34,9 +35,4 @@ search: false
 
 - [Flash ROM, Root và lỗi Keystore](/vi/guide/recovery)
 
-## Dành cho nhà phát triển
-
-- [Thư viện tài liệu](/vi/reference/library)
-- [MDBX và định dạng dữ liệu](/vi/reference/mdbx-specs)
-- [Cài Monica CLI](/vi/reference/monica-cli-installation)
-- [Proxy mô hình cục bộ](/vi/reference/monica-cli-model-proxy)
+[Thư viện tài liệu](/vi/reference/library) · [Wiki nhà phát triển](/vi/reference/developer)

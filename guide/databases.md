@@ -31,4 +31,6 @@ Android 暂不支持 Glitter。遇到此提示请保留原库，使用兼容客�
 
 [MDBX 跨端存储与兼容契约](/reference/mdbx-contract)
 
+[MDBX 诊断、快照与冲突处理](/guide/mdbx)
+
 [← Monica 用户 Wiki](/reference/catalogue)

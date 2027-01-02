@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-contract.md -->
 
-[Chọn phiên bản và cơ sở dữ liệu](/vi/guide/databases) · [Thư viện tài liệu](/vi/reference/library)
+[Chọn phiên bản và cơ sở dữ liệu](/vi/guide/databases) · [Wiki nhà phát triển](/vi/reference/developer)

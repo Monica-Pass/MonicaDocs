@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-integration.en.md -->
 
-[MDBX とデータ形式](/ja/reference/mdbx-specs) · [詳しい資料](/ja/reference/library)
+[MDBX とデータ形式](/ja/reference/mdbx-specs) · [開発者 Wiki](/ja/reference/developer)

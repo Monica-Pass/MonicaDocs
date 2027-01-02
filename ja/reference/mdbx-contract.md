@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/mdbx-contract.md -->
 
-[配布版とデータベースの選び方](/ja/guide/databases) · [詳しい資料](/ja/reference/library)
+[配布版とデータベースの選び方](/ja/guide/databases) · [開発者 Wiki](/ja/reference/developer)

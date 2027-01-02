@@ -24,7 +24,13 @@ export default defineConfig({
       { text: "生态", link: "/ecosystem" },
       { text: "下载", link: "/download" },
       { text: "指南", link: "/guide/intro" },
-      { text: "Wiki", link: "/reference/catalogue" },
+      {
+        text: "Wiki",
+        items: [
+          { text: "用户 Wiki", link: "/reference/catalogue" },
+          { text: "开发者 Wiki", link: "/reference/developer" },
+        ],
+      },
       {
         text: "功能页",
         items: [

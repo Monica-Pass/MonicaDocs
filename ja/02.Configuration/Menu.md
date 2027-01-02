@@ -12,6 +12,7 @@ search: false
 ## データベース管理
 
 - [配布版とデータベースの選び方](/ja/guide/databases)
+- [MDBX の診断・スナップショット・競合解決](/ja/guide/mdbx)
 - [Bitwarden と Vaultwarden の個人庫](/ja/guide/bitwarden)
 - [KDBX のオフライン比較と選択マージ](/ja/guide/kdbx)
 
@@ -34,9 +35,4 @@ search: false
 
 - [ROM 書き換え・Root・Keystore 障害](/ja/guide/recovery)
 
-## 開発者向け
-
-- [詳しい資料](/ja/reference/library)
-- [MDBX とデータ形式](/ja/reference/mdbx-specs)
-- [Monica CLI の導入](/ja/reference/monica-cli-installation)
-- [ローカルモデルプロキシ](/ja/reference/monica-cli-model-proxy)
+[詳しい資料](/ja/reference/library) · [開発者 Wiki](/ja/reference/developer)

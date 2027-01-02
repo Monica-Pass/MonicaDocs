@@ -12,4 +12,4 @@ article: false
 
 <!--@include: @/.vitepress/references/webrtc-integration.md -->
 
-[WebRTC で別ネットワークと同期](/ja/guide/webrtc) · [詳しい資料](/ja/reference/library)
+[WebRTC で別ネットワークと同期](/ja/guide/webrtc) · [開発者 Wiki](/ja/reference/developer)

@@ -7,11 +7,11 @@
 | 要做的事 | 入口 |
 | --- | --- |
 | 接手 Monica Android 功能 | [客户端指南](./mdbx-integration)、[跨端字段与存储契约](./mdbx-contract) |
-| 开发新客户端 | [通用流程与支持等级](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/CLIENT_INTEGRATION_GUIDE.zh-CN.md)、[UniFFI 参考](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/crates/mdbx-ffi/README.zh-CN.md) |
-| 升级格式或引擎 | [兼容与迁移](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/docs/09-mdbx2-compatibility.zh-CN.md)、[Android 接口与打包](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/docs/android/MDBX2_ANDROID_INTEGRATION.zh-CN.md) |
-| 查授权、同步、历史和扩展 | [上游规范与实现索引](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/docs/README.zh-CN.md) |
+| 开发新客户端 | [通用流程与支持等级](./mdbx-engine-client)、[UniFFI 参考](./mdbx-ffi) |
+| 升级格式或引擎 | [兼容与迁移](./mdbx-migration)、[Android 接口与打包](./mdbx-packaging) |
+| 查授权、同步、历史和扩展 | [维护与回归测试](./mdbx-maintenance)、[设计决策](./mdbx-decisions) |
 
-上游链接固定在文档修订 `8933dc8`，便于复查。更新时对照[上游最新索引](https://github.com/Monica-Pass/Mdbx/blob/master/docs/README.zh-CN.md)与所用构建，重新验证差异，再更新链接。
+站内引擎文档对应 Mdbx 修订 97366f2。升级前请[核对目标版本和运行库](./mdbx-maintenance)。
 
 ## 历史资料
 

@@ -24,7 +24,13 @@ export default defineConfig({
       { text: "Ecosystem", link: "/en/ecosystem" },
       { text: "Download", link: "/en/download" },
       { text: "Guide", link: "/en/guide/intro" },
-      { text: "Wiki", link: "/en/reference/catalogue" },
+      {
+        text: "Wiki",
+        items: [
+          { text: "User Wiki", link: "/en/reference/catalogue" },
+          { text: "Developer Wiki", link: "/en/reference/developer" },
+        ],
+      },
       {
         text: "Features",
         items: [

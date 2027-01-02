@@ -31,4 +31,6 @@ Android пока не поддерживает Glitter. Сохраните фа�
 
 [Контракт хранения MDBX между клиентами · 中文](/ru/reference/mdbx-contract)
 
+[Диагностика, снимки и конфликты MDBX](/ru/guide/mdbx)
+
 [← Вики Monica](/ru/reference/catalogue)

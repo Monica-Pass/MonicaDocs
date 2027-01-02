@@ -12,6 +12,7 @@ search: false
 ## Управление базами
 
 - [Выбор редакции и базы](/ru/guide/databases)
+- [Диагностика, снимки и конфликты MDBX](/ru/guide/mdbx)
 - [Личные хранилища Bitwarden и Vaultwarden](/ru/guide/bitwarden)
 - [Сравнение и выборочное слияние KDBX офлайн](/ru/guide/kdbx)
 
@@ -34,9 +35,4 @@ search: false
 
 - [Прошивка, Root и сбои Keystore](/ru/guide/recovery)
 
-## Разработчикам
-
-- [Библиотека материалов](/ru/reference/library)
-- [MDBX и форматы данных](/ru/reference/mdbx-specs)
-- [Установка Monica CLI](/ru/reference/monica-cli-installation)
-- [Локальный прокси моделей](/ru/reference/monica-cli-model-proxy)
+[Библиотека материалов](/ru/reference/library) · [Вики для разработчиков](/ru/reference/developer)

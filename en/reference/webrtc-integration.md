@@ -12,4 +12,4 @@ article: false
 
 <!--@include: @/.vitepress/references/webrtc-integration.md -->
 
-[WebRTC across networks](/en/guide/webrtc) · [Reference library](/en/reference/library)
+[WebRTC across networks](/en/guide/webrtc) · [Developer Wiki](/en/reference/developer)

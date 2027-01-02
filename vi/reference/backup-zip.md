@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/backup-zip.md -->
 
-[Sao lưu mã hóa và thử khôi phục khi đổi máy](/vi/guide/backup) · [Thư viện tài liệu](/vi/reference/library)
+[Sao lưu mã hóa và thử khôi phục khi đổi máy](/vi/guide/backup) · [Wiki nhà phát triển](/vi/reference/developer)

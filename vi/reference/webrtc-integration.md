@@ -12,4 +12,4 @@ article: false
 
 <!--@include: @/.vitepress/references/webrtc-integration.md -->
 
-[Đồng bộ khác mạng bằng WebRTC](/vi/guide/webrtc) · [Thư viện tài liệu](/vi/reference/library)
+[Đồng bộ khác mạng bằng WebRTC](/vi/guide/webrtc) · [Wiki nhà phát triển](/vi/reference/developer)

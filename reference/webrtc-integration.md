@@ -10,4 +10,4 @@ article: false
 
 <!--@include: @/.vitepress/references/webrtc-integration.md -->
 
-[WebRTC 跨网络同步](/guide/webrtc) · [专题资料库](/reference/library)
+[WebRTC 跨网络同步](/guide/webrtc) · [开发者 Wiki](/reference/developer)

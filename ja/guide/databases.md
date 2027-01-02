@@ -31,4 +31,6 @@ Android は Glitter 未対応です。元の庫を残し、対応クライアン
 
 [MDBX 共通ストレージ仕様 · 中文](/ja/reference/mdbx-contract)
 
+[MDBX の診断・スナップショット・競合解決](/ja/guide/mdbx)
+
 [← Monica ユーザー Wiki](/ja/reference/catalogue)

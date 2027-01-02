@@ -24,7 +24,13 @@ export default defineConfig({
       { text: "Tài nguyên", link: "/vi/ecosystem" },
       { text: "Tải xuống", link: "/vi/download" },
       { text: "Hướng dẫn", link: "/vi/guide/intro" },
-      { text: "Wiki", link: "/vi/reference/catalogue" },
+      {
+        text: "Wiki",
+        items: [
+          { text: "Wiki người dùng", link: "/vi/reference/catalogue" },
+          { text: "Wiki nhà phát triển", link: "/vi/reference/developer" },
+        ],
+      },
       {
         text: "Trang chức năng",
         items: [

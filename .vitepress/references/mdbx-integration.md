@@ -1,6 +1,6 @@
 <!-- Monica-Pass/Monica @ 714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa · mdbx/CLIENT_INTEGRATION_GUIDE.zh-CN.md -->
 
-[English](/en/reference/mdbx-integration) · [跨端字段与存储契约](./mdbx-contract) · [新客户端从建库到重开](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/CLIENT_INTEGRATION_GUIDE.zh-CN.md) · [上游 Android 示例](https://github.com/Monica-Pass/Mdbx/blob/8933dc84224c11c43e97ed58e6ea05247ab39a32/docs/android/README.zh-CN.md)
+[English](/en/reference/mdbx-integration) · [跨端字段与存储契约](./mdbx-contract) · [新客户端从建库到重开](./mdbx-engine-client) · [上游 Android 示例](./mdbx-android)
 
 在现有应用里改功能，先从下表进入。开发独立客户端，按上游通用指南选择只读、读写、同步或完整管理能力。共同的数据语义见跨端契约。
 
@@ -18,8 +18,8 @@
 ## 先证明接口可用
 
 1. [MDBX3_RUNTIME_PROVENANCE.json](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/mdbx-engine/MDBX3_RUNTIME_PROVENANCE.json) → [源码清单](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/mdbx-engine/NATIVE_INTEGRATION_332_SOURCE_MANIFEST.json) → [build.gradle](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/mdbx-engine/build.gradle) → [mdbx_ffi.kt](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/mdbx-engine/src/main/java/uniffi/mdbx_ffi/mdbx_ffi.kt)。记录基础提交、补丁、绑定哈希和目标 ABI 的原生库哈希。普通版与 F-Droid 分别核对。
-2. [Mdbx2NativeRuntime](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/app/src/main/java/takagi/ru/monica/repository/Mdbx2NativeRuntime.kt).ensureLoaded() 加载后，在测试中核对 `mdbxRuntimeManifest()` 和 `mdbxBuildCapabilityManifest()`。MDBX3 是运行库，MDBX-2 是文件格式。仅看到 commit-history 或相同的 UniFFI contract 版本还不能证明新方法可调用。
-3. 以下对照基于 [Monica b788e48](https://github.com/Monica-Pass/Monica/tree/b788e48b2d68c73299985048491ea35850a11bbb/Monica%20for%20Android) 和 [MDBX a026c02](https://github.com/Monica-Pass/Mdbx/tree/a026c0269e9305621d46c2ba13a4afcb58a196f6) 的源码。上游文档固定在 8933dc8。每次换版都要重新比较双向差异，再实测加载和调用。
+2. [Mdbx2NativeRuntime](https://github.com/Monica-Pass/Monica/blob/714d09f08dd6abdf6d2fbb417dc80cf67e45c9aa/Monica%20for%20Android/app/src/main/java/takagi/ru/monica/repository/Mdbx2NativeRuntime.kt).ensureLoaded() 加载后，在测试中核对 `mdbxRuntimeManifest()` 和 `mdbxBuildCapabilityManifest()`。Android 1.0.335 使用 MDBX3 运行库，写入格式为 MDBX-3。旧构建也可能写入 MDBX-2，详见[维护与回归测试](./mdbx-maintenance)。仅看到 commit-history 或相同的 UniFFI contract 版本还不能证明新方法可调用。
+3. 以下对照基于 [Monica b788e48](https://github.com/Monica-Pass/Monica/tree/b788e48b2d68c73299985048491ea35850a11bbb/Monica%20for%20Android) 和 [MDBX a026c02](https://github.com/Monica-Pass/Mdbx/tree/a026c0269e9305621d46c2ba13a4afcb58a196f6) 的源码。下表仅适用于这两个历史修订。每次换版都要重新比较双向差异，再实测加载和调用。
 
 | 能力 | 此版 Monica Kotlin 绑定 |
 | --- | --- |

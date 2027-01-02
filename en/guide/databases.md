@@ -31,4 +31,6 @@ Android cannot open Glitter. Keep the original and open it with a compatible cli
 
 [MDBX cross-client storage contract · 中文](/en/reference/mdbx-contract)
 
+[MDBX diagnostics, snapshots and conflicts](/en/guide/mdbx)
+
 [← Monica User Wiki](/en/reference/catalogue)

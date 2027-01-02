@@ -24,7 +24,13 @@ export default defineConfig({
       { text: "エコシステム", link: "/ja/ecosystem" },
       { text: "ダウンロード", link: "/ja/download" },
       { text: "ガイド", link: "/ja/guide/intro" },
-      { text: "Wiki", link: "/ja/reference/catalogue" },
+      {
+        text: "Wiki",
+        items: [
+          { text: "ユーザー Wiki", link: "/ja/reference/catalogue" },
+          { text: "開発者 Wiki", link: "/ja/reference/developer" },
+        ],
+      },
       {
         text: "機能ページ",
         items: [
