@@ -160,3 +160,18 @@ test("keeps distinct products that share an architecture", () => {
     wear.name,
   ]);
 });
+
+test("shows all Wear OS APKs with the universal build first regardless of the browsing device", () => {
+  const assets = ["x86", "armeabi-v7a", "x86_64", "arm64-v8a", "universal"].map(abi => ({
+    ...arm64Asset,
+    name: "Monica-Wear-" + abi + "-1.0.0-build.202612190746.APK",
+  }));
+  for (const device of [null, "x64", "arm64"]) {
+    const downloads = listDownloadAssets({ assets }, device).map(asset => describeDownload(asset.name));
+    assert.deepEqual(downloads.map(item => item.label), [
+      "Wear OS", "Wear OS ARM64", "Wear OS ARM32", "Wear OS x64", "Wear OS x86",
+    ]);
+    assert.equal(downloads[0].universal, true);
+    assert.ok(downloads.slice(1).every(item => !item.universal));
+  }
+});

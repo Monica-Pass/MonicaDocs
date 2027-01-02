@@ -49,6 +49,7 @@ export function getAssetBitness(name) {
 }
 
 const HOST_PATTERN = /(?:^|[-_.])mdbx\d*-host(?:[-_.]|$)/i;
+const WEAR_PATTERN = /(?:^|[-_.])wear(?:os)?(?:[-_.]|$)/i;
 const DOWNLOAD_TARGETS = [
   { pattern: /^(?:monica-extension-|monica-browser-|chromium-|chrome-)(?!.*firefox).*\.zip$|\.crx$/i, label: "Chrome / Edge", icon: "ri-chrome-fill" },
   { pattern: /(?:^|[-_.])firefox(?:[-_.]|$)|\.xpi$/i, label: "Firefox", icon: "ri-firefox-fill" },
@@ -56,12 +57,13 @@ const DOWNLOAD_TARGETS = [
   { pattern: /linux|\.(?:deb|rpm|appimage)$/i, label: "Linux", icon: "ri-terminal-box-line" },
   { pattern: /macos|osx|darwin|\.(?:dmg|pkg)$/i, label: "macOS", icon: "ri-apple-fill" },
   { pattern: /^(?!.*wear).*(?:android|\.(?:apk|aab|xapk)$)/i, label: "Android", icon: "ri-android-fill" },
-  { pattern: /(?:^|[-_.])wear(?:os)?(?:[-_.]|$)/i, label: "Wear OS", icon: "ri-device-line" },
+  { pattern: WEAR_PATTERN, label: "Wear OS", icon: "rd-watch" },
   { pattern: /\.ipa$/i, label: "iOS", icon: "ri-apple-fill" },
 ];
 
 const ARCH_LABELS = { arm64: "ARM64", arm: "ARM32", x64: "x64", x86: "x86" };
 const ARCH_ORDER = ["x64", "arm64", null, "x86", "arm"];
+const WATCH_ARCH_ORDER = [null, "arm64", "arm", "x64", "x86"];
 const RUNTIME_PATTERN = /(?:^|[-_.])(aot|jit)(?:[-_.]|$)/i;
 
 function targetIndex(name) {
@@ -82,6 +84,7 @@ export function describeDownload(name) {
     label: target || helper ? [label, runtime].filter(Boolean).join(" · ") : name,
     icon: helper ? "ri-plug-line" : target?.icon ?? "ri-file-zip-line",
     helper,
+    universal: /(?:^|[-_.])universal(?:[-_.]|$)/i.test(name) && WEAR_PATTERN.test(name),
     unsigned: target?.label === "Firefox" && /(?:^|[-_.])unsigned(?:[-_.]|$)/i.test(name),
     format,
   };
@@ -180,12 +183,14 @@ export function listDownloadAssets(release, userArch = null) {
 
   const ranked = installers.map(asset => {
     const arch = getAssetArchitecture(asset.name);
+    // The browser's CPU tells us nothing about the watch receiving the APK.
+    const watch = WEAR_PATTERN.test(asset.name);
     return {
       asset,
       helper: Number(HOST_PATTERN.test(asset.name)),
-      match: Number(userArch && userArch === arch),
+      match: Number(!watch && userArch && userArch === arch),
       target: targetIndex(asset.name),
-      arch: ARCH_ORDER.indexOf(arch),
+      arch: (watch ? WATCH_ARCH_ORDER : ARCH_ORDER).indexOf(arch),
       runtime: asset.name.match(RUNTIME_PATTERN)?.[1].toLowerCase() ?? "",
     };
   });

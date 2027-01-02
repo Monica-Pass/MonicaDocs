@@ -49,10 +49,12 @@ type LocaleText = {
   loading: string;
   unavailable: string;
   noData: string;
+  noRelease: string;
   retry: string;
   latest: string;
   prerelease: string;
   download: string;
+  universal: string;
   unsignedFirefox: string;
   optionalHelper: string;
   viewOnGitHub: string;
@@ -62,14 +64,15 @@ type LocaleText = {
   assets: string;
   downloads: string;
   statRepos: string;
-  repoLabels: Record<string, string>;
 };
-const SHARED_REPO_LABELS: Record<string, string> = {
-  android: "Monica for Android",
-  ios: "Monica for iOS",
-  windows: "Monica by Avalonia",
-  browser: "Monica for Browser",
-  cli: "Monica CLI",
+const PLATFORMS: Record<string, { label: string; short: string; icon: string }> = {
+  android: { label: "Monica for Android", short: "Android", icon: "ri-android-fill" },
+  ios: { label: "Monica for iOS", short: "iOS", icon: "ri-apple-fill" },
+  wear: { label: "Monica for Wear OS", short: "Wear OS", icon: "rd-watch" },
+  windows: { label: "Monica by Avalonia", short: "Avalonia", icon: "ri-computer-line" },
+  browser: { label: "Monica for Browser", short: "Browser", icon: "ri-global-line" },
+  kmp: { label: "Monica KMP", short: "KMP", icon: "ri-stack-fill" },
+  cli: { label: "Monica CLI", short: "CLI", icon: "ri-terminal-box-line" },
 };
 const SUPPORTED_LOCALES = new Set<LocaleKey>(["zh", "en", "ja", "vi", "ru"]);
 type DeviceArch = "arm64" | "arm" | "x64" | "x86";
@@ -118,16 +121,6 @@ function formatDate(value: string, locale: string, withTime = false): string {
     ...(withTime ? { hour: "2-digit", minute: "2-digit" } : {}),
   };
   return new Intl.DateTimeFormat(locale, options).format(new Date(value));
-}
-
-function repoPlatformIcon(repo: RepoEntry): string {
-  const lower = repo.id.toLowerCase();
-  if (lower.includes("ios")) return "ri-apple-fill";
-  if (lower.includes("browser") || lower.includes("extension")) return "ri-global-line";
-  if (lower.includes("avalonia") || lower.includes("window")) return "ri-computer-line";
-  if (lower.includes("android")) return "ri-android-fill";
-  if (lower.includes("cli")) return "ri-terminal-box-line";
-  return "ri-key-2-fill";
 }
 
 function renderMarkdown(source: string): string {
@@ -193,7 +186,6 @@ const releaseUtils = {
   formatBytes,
   formatCount,
   formatDate,
-  repoPlatformIcon,
   renderMarkdown,
 };
 </script>
@@ -201,7 +193,7 @@ const releaseUtils = {
 <script setup lang="ts" name="ReleaseDownload">
 import { computed, onMounted, ref, shallowRef } from "vue";
 import { useData, withBase } from "vitepress";
-const { formatBytes, formatCount, formatDate, repoPlatformIcon, renderMarkdown } = releaseUtils;
+const { formatBytes, formatCount, formatDate, renderMarkdown } = releaseUtils;
 const data = shallowRef<ReleasesData | null>(null);
 const loading = ref(true);
 const failed = ref(false);
@@ -217,6 +209,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     loading: "正在加载发布信息...",
     unavailable: "发布数据暂不可用。",
     noData: "暂无发布数据。",
+    noRelease: "该平台暂未发布版本。",
     retry: "重试",
     latest: "最新版本",
     prerelease: "预发布",
@@ -230,7 +223,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     assets: "安装包",
     downloads: "次下载",
     statRepos: "平台",
-    repoLabels: SHARED_REPO_LABELS,
+    universal: "通用版",
   },
   en: {
     title: "Download",
@@ -240,6 +233,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     loading: "Loading releases...",
     unavailable: "Release data is unavailable.",
     noData: "No release data yet.",
+    noRelease: "No releases have been published for this platform yet.",
     retry: "Retry",
     latest: "Latest",
     prerelease: "Pre-release",
@@ -253,7 +247,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     assets: "Assets",
     downloads: "downloads",
     statRepos: "Platforms",
-    repoLabels: SHARED_REPO_LABELS,
+    universal: "Universal",
   },
   ja: {
     title: "ダウンロード",
@@ -263,6 +257,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     loading: "リリース情報を読み込み中...",
     unavailable: "リリースデータを利用できません。",
     noData: "リリースデータはまだありません。",
+    noRelease: "このプラットフォーム向けのバージョンはまだ公開されていません。",
     retry: "再試行",
     latest: "最新バージョン",
     prerelease: "プレリリース",
@@ -276,7 +271,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     assets: "アセット",
     downloads: "ダウンロード",
     statRepos: "プラットフォーム",
-    repoLabels: SHARED_REPO_LABELS,
+    universal: "ユニバーサル版",
   },
   ru: {
     title: "Скачать",
@@ -286,6 +281,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     loading: "Загрузка релизов...",
     unavailable: "Данные релизов недоступны.",
     noData: "Данных о релизах пока нет.",
+    noRelease: "Для этой платформы пока нет выпусков.",
     retry: "Повторить",
     latest: "Последняя версия",
     prerelease: "Предварительный выпуск",
@@ -299,7 +295,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     assets: "Файлы",
     downloads: "загрузок",
     statRepos: "Платформ",
-    repoLabels: SHARED_REPO_LABELS,
+    universal: "Универсальная версия",
   },
   vi: {
     title: "Tải xuống",
@@ -309,6 +305,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     loading: "Đang tải bản phát hành...",
     unavailable: "Dữ liệu bản phát hành không khả dụng.",
     noData: "Chưa có dữ liệu bản phát hành.",
+    noRelease: "Chưa có bản phát hành nào cho nền tảng này.",
     retry: "Thử lại",
     latest: "Phiên bản mới nhất",
     prerelease: "Bản phát hành thử nghiệm",
@@ -322,7 +319,7 @@ const localeText: Record<LocaleKey, LocaleText> = {
     assets: "Tệp",
     downloads: "lượt tải",
     statRepos: "Nền tảng",
-    repoLabels: SHARED_REPO_LABELS,
+    universal: "Bản phổ dụng",
   },
 };
 
@@ -342,7 +339,15 @@ const sectionText: Record<LocaleKey, { platforms: string; platformsHint: string;
 const section = computed(() => sectionText[localeKey.value]);
 const dateLocale = computed(() => lang.value || "en-US");
 
-const repos = computed(() => data.value?.repos ?? []);
+const repos = computed(() => (data.value?.repos ?? []).map(repo => {
+  const platform = PLATFORMS[repo.id] ?? PLATFORMS[repo.platform];
+  return {
+    ...repo,
+    label: platform?.label ?? repo.repo,
+    short: platform?.short ?? repo.repo,
+    icon: platform?.icon ?? "ri-key-2-fill",
+  };
+}));
 const activeRepo = computed(
   () => repos.value.find((repo) => repo.id === activeRepoId.value) ?? repos.value[0] ?? null
 );
@@ -379,18 +384,14 @@ const latestTag = computed(() => {
   return latest?.tag ?? "--";
 });
 
-function repoLabel(repo: RepoEntry): string {
-  const labels = text.value.repoLabels;
-  return labels[repo.id] || labels[repo.platform] || repo.repo;
-}
-
 function releaseDownloads(release: Release | null) {
   const assets = listDownloadAssets(release, deviceArch.value) as ReleaseAsset[];
   return assets.map(asset => {
     const target = describeDownload(asset.name);
     const note = target.unsigned ? text.value.unsignedFirefox : target.helper ? text.value.optionalHelper : "";
     const detail = [target.format, formatBytes(asset.size), note].filter(Boolean).join(" · ");
-    return { ...asset, ...target, detail };
+    const label = target.universal ? [target.label, text.value.universal].join(" · ") : target.label;
+    return { ...asset, ...target, label, detail };
   });
 }
 
@@ -467,34 +468,39 @@ onMounted(load);
               :key="repo.id"
               type="button"
               class="rd-tab m-interactive"
+              :data-platform="repo.platform"
+              :aria-label="repo.label"
               :class="{ 'is-active': activeRepo?.id === repo.id }"
               :aria-pressed="activeRepo?.id === repo.id"
               @click="activeRepoId = repo.id"
             >
-              <span class="m-shape"><i :class="repoPlatformIcon(repo)" aria-hidden="true" /></span>
-              <span class="rd-tab__label">{{ repoLabel(repo) }}</span>
+              <span class="m-shape"><i :class="repo.icon" aria-hidden="true" /></span>
+              <span class="rd-tab__label">{{ repo.label }}</span>
+              <span class="rd-tab__short">{{ repo.short }}</span>
               <i :class="activeRepo?.id === repo.id ? 'ri-check-line' : 'ri-arrow-down-line'" class="rd-tab__arrow" aria-hidden="true" />
             </button>
           </div>
 
           <div>
-            <div v-if="activeRepo && !activeRepo.releases.length" class="rd-state">
-              <p>{{ text.noData }}</p>
+            <div v-if="activeRepo && !activeRepo.releases.length" class="rd-hero rd-empty" :data-platform="activeRepo.platform">
+              <div class="rd-hero-platform m-shape" aria-hidden="true"><i :class="activeRepo.icon" /></div>
+              <div class="rd-hero-tag">{{ activeRepo.label }}</div>
+              <p>{{ text.noRelease }}</p>
               <a class="rd-gh" :href="activeRepo.url" target="_blank" rel="noreferrer noopener">{{ text.viewOnGitHub }}</a>
             </div>
 
             <template v-else>
-              <div v-if="latestRelease" :key="activeRepo?.id" class="rd-hero" :data-platform="activeRepo?.id">
-                <div class="rd-hero-platform m-shape" aria-hidden="true"><i :class="repoPlatformIcon(activeRepo!)" /></div>
+              <div v-if="activeRepo && latestRelease" :key="activeRepo.id" class="rd-hero" :data-platform="activeRepo.platform">
+                <div class="rd-hero-platform m-shape" aria-hidden="true"><i :class="activeRepo.icon" /></div>
                 <span class="rd-badge"><span class="rd-status-dot" />{{ text.latest }}<template v-if="latestRelease.prerelease"> · {{ text.prerelease }}</template></span>
-                <div class="rd-platform-name">{{ activeRepo ? repoLabel(activeRepo) : '' }}</div>
+                <div class="rd-platform-name">{{ activeRepo.label }}</div>
                 <div class="rd-hero-tag">{{ latestRelease.tag }}</div>
                 <div v-if="latestRelease.name !== latestRelease.tag" class="rd-hero-name">{{ latestRelease.name }}</div>
                 <div class="rd-hero-meta">
                   <span>{{ text.published }} {{ formatDate(latestRelease.publishedAt, dateLocale) }}</span>
                   <span v-if="latestDownloadCount">· {{ formatCount(latestDownloadCount, dateLocale) }} {{ text.downloads }}</span>
                 </div>
-                <div v-if="downloadAssets.length" class="rd-hero-actions" :class="{ 'rd-many': downloadAssets.length > 4 }">
+                <div v-if="downloadAssets.length" class="rd-hero-actions" :class="{ 'rd-many': downloadAssets.length > 5, 'rd-five': downloadAssets.length === 5 }">
                   <a
                     v-for="asset in downloadAssets"
                     :key="asset.name"
@@ -765,6 +771,15 @@ onMounted(load);
 }
 
 .rd-hero-actions.rd-many { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (min-width: 901px) {
+  .rd-five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .rd-five .rd-cta { grid-column: span 2; }
+  .rd-five .rd-cta:nth-last-child(-n+2) { grid-column: span 3; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .rd-five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-five .rd-cta:first-child { grid-column: 1 / -1; }
+}
 @media (max-width: 1100px) {
   .rd-hero-actions.rd-many { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -1092,17 +1107,6 @@ onMounted(load);
     padding: 12px;
   }
 
-  .rd-tabs {
-    overflow-x: auto;
-    flex-wrap: nowrap;
-  }
-
-  .rd-tab {
-    flex: 0 0 auto;
-    padding: 8px 12px;
-    font-size: 14.5px;
-  }
-
   .rd-hero {
     padding: 14px;
   }
@@ -1182,19 +1186,18 @@ onMounted(load);
 .rd-section-heading p { margin: 8px 0 0; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.6; }
 .rd-tabs {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(156px, 1fr));
-  gap: 6px;
-  margin-bottom: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
 }
 .rd-tab {
-  position: relative;
   display: flex;
-  flex-direction: column;
+  align-items: center;
   gap: 16px;
   text-align: left;
   min-width: 0;
   padding: 18px;
-  border-radius: 16px;
+  border-radius: 14px;
   font-weight: 650;
   font-size: 15px;
   line-height: 1.4;
@@ -1202,19 +1205,32 @@ onMounted(load);
   background: var(--m-surface);
   transition: background-color var(--m-motion), color var(--m-motion), border-radius var(--m-spring);
 }
-.rd-tab:first-child { border-radius: 36px 16px 16px 36px; }
-.rd-tab:last-child { border-radius: 16px 36px 36px 16px; }
-.rd-tab:nth-child(2), [data-platform="ios"] { --shape: var(--shape-clover); }
-.rd-tab:nth-child(3), [data-platform="windows"] { --shape: var(--shape-sunny); }
-.rd-tab:nth-child(4), [data-platform="browser"] { --shape: var(--shape-flower); }
-.rd-tab:nth-child(5), [data-platform="cli"] { --shape: var(--shape-gem); }
+.rd-tab__short { display: none; }
+.rd-tab:first-child { border-top-left-radius: 36px; }
+.rd-tab:last-child { border-bottom-right-radius: 36px; }
+@media (min-width: 741px) {
+  .rd-tab:nth-child(3) { border-top-right-radius: 36px; }
+  .rd-tab:nth-last-child(3) { border-bottom-left-radius: 36px; }
+}
+[data-platform="ios"] { --shape: var(--shape-clover); }
+[data-platform="wear"] { --shape: var(--shape-pillow); --shape-hover: var(--shape-sunny); }
+[data-platform="windows"] { --shape: var(--shape-sunny); }
+[data-platform="browser"] { --shape: var(--shape-flower); }
+[data-platform="kmp"] { --shape: var(--shape-gem); }
+.rd-watch {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='7.5'/%3E%3Cpath d='M7 6.4 8 2h8l1 4.4M7 17.6 8 22h8l1-4.4M12 8v4l2.5 1.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 .rd-tab:hover { background: var(--m-primary-container); border-radius: 26px; }
 .rd-tab.is-active { background: var(--m-action); color: var(--m-on-action); border-radius: 36px; }
 .rd-tab:active { border-radius: 12px; }
 .rd-tab .m-shape { width: 52px; font-size: 24px; }
 .rd-tab.is-active .m-shape { background: var(--m-on-action); color: var(--m-action); clip-path: var(--shape-flower); }
 .rd-tab.is-active:hover .m-shape { clip-path: var(--shape-cookie); }
-.rd-tab__arrow { position: absolute; right: 18px; top: 20px; font-size: 19px; }
+.rd-tab__arrow { margin-inline-start: auto; font-size: 19px; }
 .rd-hero {
   position: relative;
   display: block;
@@ -1226,6 +1242,7 @@ onMounted(load);
   background: var(--m-surface);
 }
 .rd-hero-platform { position: absolute; right: 5%; top: 32px; width: 138px; font-size: 62px; rotate: 8deg; }
+.rd-empty p { margin: 10px 0 14px; padding-right: 180px; color: var(--vp-c-text-2); }
 .rd-badge { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; font-size: 12px; animation: none; }
 .rd-status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--vp-c-brand-1); }
 .rd-platform-name { margin-top: 26px; color: var(--vp-c-text-2); font-size: 14px; font-weight: 650; }
@@ -1275,12 +1292,26 @@ onMounted(load);
   .rd-hero-platform { animation: platform-in 560ms cubic-bezier(.2,.85,.25,1); }
 }
 @keyframes platform-in { from { clip-path: var(--shape-pillow); scale: .7; rotate: -32deg; } }
+@media (max-width: 1040px) {
+  .rd-tab__label { display: none; }
+  .rd-tab__short { display: inline; }
+  .rd-tab { padding: 14px; gap: 12px; }
+  .rd-tab .m-shape { width: 44px; font-size: 21px; }
+}
 @media (max-width: 900px) {
   .rd-header { grid-template-columns: 1fr; gap: 26px; }
   .rd-stats { max-width: 320px; }
-  .rd-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .rd-tab:first-child, .rd-tab:last-child { border-radius: 16px; }
-  .rd-tab.is-active { border-radius: 30px; }
+}
+@media (max-width: 740px) {
+  .rd-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-tab:nth-child(2) { border-top-right-radius: 32px; }
+  .rd-tab:nth-last-child(2) { border-bottom-left-radius: 32px; }
+  .rd-tab.is-active { border-radius: 32px; }
+}
+@media (max-width: 460px) {
+  .rd-tab { padding: 12px 10px; gap: 8px; font-size: 14px; }
+  .rd-tab .m-shape { width: 38px; font-size: 19px; }
+  .rd-tab__arrow { display: none; }
 }
 @media (max-width: 640px) {
   .release-download { width: auto; margin: 12px 16px 56px; }
@@ -1289,15 +1320,11 @@ onMounted(load);
   .rd-desc { font-size: 14px; }
   .rd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
   .rd-stats div { min-height: 90px; padding: 12px; }
-  .rd-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; }
-  .rd-tab:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; min-height: 0; align-items: center; padding-right: 44px; }
-  .rd-tab .m-shape { width: 44px; font-size: 20px; }
-  .rd-tab { min-height: 120px; gap: 12px; padding: 14px; }
-  .rd-tab__label { font-size: 13px; }
   .rd-hero { padding: 24px 18px; }
   .rd-hero-platform { top: 25px; right: 22px; width: 64px; height: 64px; font-size: 29px; }
   .rd-hero > .rd-badge { max-width: calc(100% - 80px); }
   .rd-hero-tag, .rd-hero-name { padding-right: 0; }
+  .rd-empty .rd-hero-tag, .rd-empty p { padding-right: 72px; }
   .rd-platform-name { margin-top: 32px; padding-right: 65px; }
   .rd-cta, .rd-gh { box-sizing: border-box; min-width: 0; justify-content: flex-start; }
   .rd-hero-body { padding: 18px; }

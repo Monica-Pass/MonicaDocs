@@ -10,9 +10,10 @@ const outputFile = path.join(outputDir, "github-releases.json");
 const DEFAULT_REPOS = [
   { id: "android", owner: "Monica-Pass", repo: "Monica", platform: "android", tagPrefix: "v" },
   { id: "ios", owner: "Monica-Pass", repo: "Monica-for-iOS", platform: "ios" },
+  { id: "wear", owner: "Monica-Pass", repo: "Monica-for-Wear", platform: "wear" },
   { id: "windows", owner: "Monica-Pass", repo: "Monica-by-Avalonia", platform: "windows" },
   { id: "browser", owner: "Monica-Pass", repo: "Monica-for-Extension", platform: "browser" },
-  { id: "cli", owner: "Monica-Pass", repo: "Monica-cli", platform: "cli" },
+  { id: "kmp", owner: "Monica-Pass", repo: "Monica-KMP", platform: "kmp" },
 ];
 
 const API_BASE = process.env.GITHUB_API_BASE || "https://api.github.com";
@@ -39,6 +40,8 @@ function resolveRepos() {
       const lower = repo.toLowerCase();
       let platform = "android";
       if (lower.includes("ios")) platform = "ios";
+      else if (lower.includes("wear")) platform = "wear";
+      else if (lower.includes("kmp")) platform = "kmp";
       else if (lower.includes("avalonia") || lower.includes("windows")) platform = "windows";
       else if (lower.includes("extension") || lower.includes("browser")) platform = "browser";
       else if (lower.includes("cli")) platform = "cli";
