@@ -1,6 +1,6 @@
 const CHECKSUM_PATTERN = /\.(sha256|sha1|sha512|md5|asc|sig|sum|txt)$/i;
 const DEBUG_ASSET_PATTERN = /\b(debug|test|staging)\b|\.pdb|mapping|proguard|symbols|(?:^|[-_. ])sources?(?:[-_. ]|$)|-dbg/i;
-const INSTALLER_EXT_PATTERN = /\.(apk|aab|ipa|exe|msi|msix|dmg|pkg|deb|rpm|appimage|crx|xapk|zip|tar\.gz)$/i;
+const INSTALLER_EXT_PATTERN = /\.(apk|aab|ipa|exe|msi|msix|dmg|pkg|deb|rpm|appimage|crx|xpi|xapk|zip|tar\.gz)$/i;
 
 const ASSET_ARCH_RULES = [
   [/arm64|aarch64|armv8/i, "arm64"],
@@ -46,6 +46,45 @@ export function getAssetBitness(name) {
   if (arch === "arm64" || arch === "x64") return 64;
   if (arch === "arm" || arch === "x86") return 32;
   return null;
+}
+
+const HOST_PATTERN = /(?:^|[-_.])mdbx\d*-host(?:[-_.]|$)/i;
+const DOWNLOAD_TARGETS = [
+  { pattern: /^(?:monica-extension-|monica-browser-|chromium-|chrome-)(?!.*firefox).*\.zip$|\.crx$/i, label: "Chrome / Edge", icon: "ri-chrome-fill" },
+  { pattern: /(?:^|[-_.])firefox(?:[-_.]|$)|\.xpi$/i, label: "Firefox", icon: "ri-firefox-fill" },
+  { pattern: /(?:^|[-_.])win(?:dows|32|64)?(?:[-_.]|$)|\.(?:exe|msi|msix)$/i, label: "Windows", icon: "ri-windows-fill" },
+  { pattern: /linux|\.(?:deb|rpm|appimage)$/i, label: "Linux", icon: "ri-terminal-box-line" },
+  { pattern: /macos|osx|darwin|\.(?:dmg|pkg)$/i, label: "macOS", icon: "ri-apple-fill" },
+  { pattern: /^(?!.*wear).*(?:android|\.(?:apk|aab|xapk)$)/i, label: "Android", icon: "ri-android-fill" },
+  { pattern: /(?:^|[-_.])wear(?:os)?(?:[-_.]|$)/i, label: "Wear OS", icon: "ri-device-line" },
+  { pattern: /\.ipa$/i, label: "iOS", icon: "ri-apple-fill" },
+];
+
+const ARCH_LABELS = { arm64: "ARM64", arm: "ARM32", x64: "x64", x86: "x86" };
+const ARCH_ORDER = ["x64", "arm64", null, "x86", "arm"];
+const RUNTIME_PATTERN = /(?:^|[-_.])(aot|jit)(?:[-_.]|$)/i;
+
+function targetIndex(name) {
+  return DOWNLOAD_TARGETS.findIndex(({ pattern }) => pattern.test(name));
+}
+
+/** Distinguish packages within the same release, including browser companion tools. */
+export function describeDownload(name) {
+  const target = DOWNLOAD_TARGETS[targetIndex(name)];
+  const helper = HOST_PATTERN.test(name);
+  const arch = getAssetArchitecture(name);
+  const runtime = name.match(RUNTIME_PATTERN)?.[1].toUpperCase();
+  const format = name.match(INSTALLER_EXT_PATTERN)?.[1].toUpperCase();
+  const label = [helper && "MDBX Host", target?.label, arch && ARCH_LABELS[arch]]
+    .filter(Boolean)
+    .join(" ");
+  return {
+    label: target || helper ? [label, runtime].filter(Boolean).join(" · ") : name,
+    icon: helper ? "ri-plug-line" : target?.icon ?? "ri-file-zip-line",
+    helper,
+    unsigned: target?.label === "Firefox" && /(?:^|[-_.])unsigned(?:[-_.]|$)/i.test(name),
+    format,
+  };
 }
 
 /**
@@ -126,7 +165,7 @@ function dedupeByNewestVersion(assets) {
 }
 
 /**
- * Return every installable asset. Device architecture changes ordering 
+ * Return every installable asset. Device architecture changes ordering only.
  * @param {{ assets?: ReleaseAsset[] } | null} release
  * @param {DeviceArch | null} userArch
  * @returns {ReleaseAsset[]}
@@ -139,16 +178,26 @@ export function listDownloadAssets(release, userArch = null) {
   );
   const installers = usable.filter((asset) => INSTALLER_EXT_PATTERN.test(asset.name));
 
-  const sorted = [...installers].sort((left, right) => {
-    const score = (asset) => {
-      const arch = getAssetArchitecture(asset.name);
-      const deviceMatch = userArch && arch === userArch ? 100 : 0;
-      const bitnessPreference = getAssetBitness(asset.name) === 64 ? 30 : arch ? 10 : 20;
-      return deviceMatch + bitnessPreference;
+  const ranked = installers.map(asset => {
+    const arch = getAssetArchitecture(asset.name);
+    return {
+      asset,
+      helper: Number(HOST_PATTERN.test(asset.name)),
+      match: Number(userArch && userArch === arch),
+      target: targetIndex(asset.name),
+      arch: ARCH_ORDER.indexOf(arch),
+      runtime: asset.name.match(RUNTIME_PATTERN)?.[1].toLowerCase() ?? "",
     };
-
-    return score(right) - score(left) || (right.size || 0) - (left.size || 0);
   });
+  ranked.sort((left, right) =>
+    // The native host is optional even when its architecture matches the device.
+    left.helper - right.helper ||
+    right.match - left.match ||
+    left.target - right.target ||
+    left.arch - right.arch ||
+    left.runtime.localeCompare(right.runtime) ||
+    (right.asset.size || 0) - (left.asset.size || 0),
+  );
 
-  return dedupeByNewestVersion(sorted);
+  return dedupeByNewestVersion(ranked.map(({ asset }) => asset));
 }

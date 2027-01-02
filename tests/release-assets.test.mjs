@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  describeDownload,
   detectDeviceArch,
   getAssetBitness,
   listDownloadAssets,
@@ -60,9 +61,44 @@ test("keeps different installers and archives while excluding source and checksu
 });
 
 test("maps Android APK architectures to user-facing bitness", () => {
+  assert.equal(describeDownload(arm64Asset.name).label, "Android ARM64");
+  assert.equal(describeDownload(arm32Asset.name).label, "Android ARM32");
   assert.equal(getAssetBitness(arm64Asset.name), 64);
   assert.equal(getAssetBitness(arm32Asset.name), 32);
   assert.equal(getAssetBitness("Monica-Android-universal.APK"), null);
+});
+
+test("lists Chromium and Firefox downloads before the optional native host", () => {
+  const chrome = "monica-extension-1.0.108.zip";
+  const firefox = "monica-extension-1.0.108-firefox-unsigned.xpi";
+  const host = "monica-mdbx2-host-windows-x64-0.1.7.zip";
+  const assets = [host, firefox, chrome, firefox + ".sha256"].map(name => ({ name, url: name }));
+  const downloads = listDownloadAssets({ assets }, "x64").map(asset => describeDownload(asset.name));
+  assert.deepEqual(downloads.map(item => item.label), ["Chrome / Edge", "Firefox", "MDBX Host Windows x64"]);
+  assert.equal(downloads[1].format, "XPI");
+  assert.equal(downloads[1].unsigned, true);
+  assert.equal(downloads[2].helper, true);
+  assert.equal(describeDownload("monica-extension-1.0.109-firefox-signed.xpi").unsigned, false);
+  assert.equal(describeDownload("monica-extension-1.0.107-firefox-unsigned-preview-abc.xpi").unsigned, true);
+  assert.equal(describeDownload("Monica-portable.zip").label, "Monica-portable.zip");
+});
+
+test("groups desktop runtimes by OS and architecture and labels CLI archives", () => {
+  const assets = [
+    "Monica-0.5.2-osx-arm64-jit.dmg",
+    "Monica-0.5.2-linux-x64-aot.deb",
+    "Monica-0.5.2-windows-x64-jit-setup.exe",
+    "Monica-0.5.2-osx-x64-jit.dmg",
+    "Monica-0.5.2-windows-x64-aot-setup.exe",
+    "Monica-0.5.2-osx-arm64-aot.dmg",
+  ].map(name => ({ name, url: name }));
+  assert.deepEqual(listDownloadAssets({ assets }).map(asset => describeDownload(asset.name).label), [
+    "Windows x64 · AOT", "Windows x64 · JIT", "Linux x64 · AOT",
+    "macOS x64 · JIT", "macOS ARM64 · AOT", "macOS ARM64 · JIT",
+  ]);
+  const cli = describeDownload("monica-cli-1.0.101-linux-x86_64.tar.gz");
+  assert.equal(cli.label, "Linux x64");
+  assert.equal(cli.format, "TAR.GZ");
 });
 
 test("maps browser architecture hints and legacy user agents", () => {

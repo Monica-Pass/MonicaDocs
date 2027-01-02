@@ -2,7 +2,7 @@
 import MarkdownIt from "markdown-it";
 import {
   detectDeviceArch,
-  getAssetBitness,
+  describeDownload,
   listDownloadAssets,
   mapUaDataToArch,
 } from "../releaseAssets.mjs";
@@ -53,8 +53,8 @@ type LocaleText = {
   latest: string;
   prerelease: string;
   download: string;
-  download32: string;
-  download64: string;
+  unsignedFirefox: string;
+  optionalHelper: string;
   viewOnGitHub: string;
   published: string;
   changelog: string;
@@ -124,7 +124,7 @@ function repoPlatformIcon(repo: RepoEntry): string {
   const lower = repo.id.toLowerCase();
   if (lower.includes("ios")) return "ri-apple-fill";
   if (lower.includes("browser") || lower.includes("extension")) return "ri-global-line";
-  if (lower.includes("avalonia") || lower.includes("window")) return "ri-windows-fill";
+  if (lower.includes("avalonia") || lower.includes("window")) return "ri-computer-line";
   if (lower.includes("android")) return "ri-android-fill";
   if (lower.includes("cli")) return "ri-terminal-box-line";
   return "ri-key-2-fill";
@@ -221,8 +221,8 @@ const localeText: Record<LocaleKey, LocaleText> = {
     latest: "最新版本",
     prerelease: "预发布",
     download: "下载",
-    download32: "下载 32 位",
-    download64: "下载 64 位",
+    unsignedFirefox: "未签名，仅临时加载",
+    optionalHelper: "可选辅助程序",
     viewOnGitHub: "在 GitHub 上查看",
     published: "发布于",
     changelog: "更新日志",
@@ -244,8 +244,8 @@ const localeText: Record<LocaleKey, LocaleText> = {
     latest: "Latest",
     prerelease: "Pre-release",
     download: "Download",
-    download32: "Download 32-bit",
-    download64: "Download 64-bit",
+    unsignedFirefox: "Unsigned, temporary use only",
+    optionalHelper: "Optional helper",
     viewOnGitHub: "View on GitHub",
     published: "Published",
     changelog: "Changelog",
@@ -267,8 +267,8 @@ const localeText: Record<LocaleKey, LocaleText> = {
     latest: "最新バージョン",
     prerelease: "プレリリース",
     download: "ダウンロード",
-    download32: "32 ビット版をダウンロード",
-    download64: "64 ビット版をダウンロード",
+    unsignedFirefox: "未署名・一時読み込み専用",
+    optionalHelper: "任意の補助ツール",
     viewOnGitHub: "GitHub で見る",
     published: "公開日",
     changelog: "更新履歴",
@@ -290,8 +290,8 @@ const localeText: Record<LocaleKey, LocaleText> = {
     latest: "Последняя версия",
     prerelease: "Предварительный выпуск",
     download: "Скачать",
-    download32: "Скачать 32-битную версию",
-    download64: "Скачать 64-битную версию",
+    unsignedFirefox: "Без подписи, временная загрузка",
+    optionalHelper: "Дополнительная утилита",
     viewOnGitHub: "Смотреть на GitHub",
     published: "Опубликовано",
     changelog: "Журнал изменений",
@@ -313,8 +313,8 @@ const localeText: Record<LocaleKey, LocaleText> = {
     latest: "Phiên bản mới nhất",
     prerelease: "Bản phát hành thử nghiệm",
     download: "Tải xuống",
-    download32: "Tải bản 32-bit",
-    download64: "Tải bản 64-bit",
+    unsignedFirefox: "Chưa ký, chỉ tải tạm thời",
+    optionalHelper: "Công cụ hỗ trợ tùy chọn",
     viewOnGitHub: "Xem trên GitHub",
     published: "Đăng lúc",
     changelog: "Nhật ký thay đổi",
@@ -347,7 +347,6 @@ const activeRepo = computed(
   () => repos.value.find((repo) => repo.id === activeRepoId.value) ?? repos.value[0] ?? null
 );
 const latestRelease = computed(() => activeRepo.value?.releases?.[0] ?? null);
-const olderReleases = computed(() => activeRepo.value?.releases?.slice(1) ?? []);
 const deviceArch = ref<DeviceArch | null>(detectDeviceArch() as DeviceArch | null);
 if (typeof navigator !== "undefined") {
   const navWithHints = navigator as Navigator & {
@@ -364,9 +363,11 @@ if (typeof navigator !== "undefined") {
     .catch(() => {
     });
 }
-const downloadAssets = computed(
-  () => listDownloadAssets(latestRelease.value, deviceArch.value) as ReleaseAsset[],
-);
+const downloadAssets = computed(() => releaseDownloads(latestRelease.value));
+const olderReleases = computed(() => (activeRepo.value?.releases.slice(1) ?? []).map(release => ({
+  ...release,
+  downloads: releaseDownloads(release),
+})));
 const latestDownloadCount = computed(() =>
   downloadAssets.value.reduce((total, asset) => total + asset.downloadCount, 0),
 );
@@ -383,11 +384,14 @@ function repoLabel(repo: RepoEntry): string {
   return labels[repo.id] || labels[repo.platform] || repo.repo;
 }
 
-function downloadAssetLabel(asset: ReleaseAsset): string {
-  const bitness = getAssetBitness(asset.name);
-  if (bitness === 64) return text.value.download64;
-  if (bitness === 32) return text.value.download32;
-  return text.value.download;
+function releaseDownloads(release: Release | null) {
+  const assets = listDownloadAssets(release, deviceArch.value) as ReleaseAsset[];
+  return assets.map(asset => {
+    const target = describeDownload(asset.name);
+    const note = target.unsigned ? text.value.unsignedFirefox : target.helper ? text.value.optionalHelper : "";
+    const detail = [target.format, formatBytes(asset.size), note].filter(Boolean).join(" · ");
+    return { ...asset, ...target, detail };
+  });
 }
 
 async function load() {
@@ -490,27 +494,28 @@ onMounted(load);
                   <span>{{ text.published }} {{ formatDate(latestRelease.publishedAt, dateLocale) }}</span>
                   <span v-if="latestDownloadCount">· {{ formatCount(latestDownloadCount, dateLocale) }} {{ text.downloads }}</span>
                 </div>
-                <div class="rd-hero-actions">
+                <div v-if="downloadAssets.length" class="rd-hero-actions" :class="{ 'rd-many': downloadAssets.length > 4 }">
                   <a
                     v-for="asset in downloadAssets"
                     :key="asset.name"
                     class="rd-cta"
+                    :class="{ 'rd-helper': asset.helper }"
                     :href="asset.url"
                     :title="asset.name"
-                    :aria-label="`${downloadAssetLabel(asset)} — ${asset.name}`"
+                    :aria-label="`${text.download} ${asset.label} — ${asset.detail} — ${asset.name}`"
                   >
-                    <i class="ri-download-2-line" aria-hidden="true"></i>
-                    <span class="rd-cta-text"><span>{{ downloadAssetLabel(asset) }} <small>{{ formatBytes(asset.size) }}</small></span><span class="rd-cta-filename">{{ asset.name }}</span></span>
-                  </a>
-                  <a v-if="!downloadAssets.length" class="rd-cta" :href="latestRelease.htmlUrl" target="_blank" rel="noreferrer noopener">
-                    <i class="ri-external-link-line" aria-hidden="true"></i>
-                    <span>{{ text.viewOnGitHub }}</span>
-                  </a>
-                  <a v-if="downloadAssets.length" class="rd-gh" :href="latestRelease.htmlUrl" target="_blank" rel="noreferrer noopener">
-                    <i class="ri-external-link-line" aria-hidden="true"></i>
-                    {{ text.viewOnGitHub }}
+                    <i :class="asset.icon" aria-hidden="true" />
+                    <span class="rd-cta-text">
+                      <span>{{ asset.label }}</span>
+                      <small>{{ asset.detail }}</small>
+                    </span>
+                    <i class="ri-download-2-line" aria-hidden="true" />
                   </a>
                 </div>
+                <a :class="downloadAssets.length ? 'rd-gh' : 'rd-cta'" :href="latestRelease.htmlUrl" target="_blank" rel="noreferrer noopener">
+                  <i class="ri-external-link-line" aria-hidden="true" />
+                  {{ text.viewOnGitHub }}
+                </a>
 
                 <details v-if="latestRelease.body" class="rd-hero-body">
                   <summary class="rd-assets-label">{{ text.changelog }} <i class="ri-arrow-down-s-line" aria-hidden="true" /></summary>
@@ -530,18 +535,19 @@ onMounted(load);
                   </summary>
                   <div class="rd-release-body">
                     <div class="rd-markdown" v-html="renderMarkdown(release.body)" />
-                    <div v-if="listDownloadAssets(release).length" class="rd-assets">
+                    <div v-if="release.downloads.length" class="rd-assets">
                       <div class="rd-assets-label">{{ text.assets }}</div>
-                      <a v-for="asset in listDownloadAssets(release)" :key="asset.name" class="rd-asset" :href="asset.url">
-                        <i class="ri-download-2-line rd-asset__icon" aria-hidden="true"></i>
+                      <a v-for="asset in release.downloads" :key="asset.name" class="rd-asset" :href="asset.url" :title="asset.name">
+                        <i class="rd-asset__icon" :class="asset.icon" aria-hidden="true"></i>
                         <span class="rd-asset__meta">
+                          <strong>{{ asset.label }}</strong>
                           <span class="rd-asset__name">{{ asset.name }}</span>
                           <span class="rd-asset__desc">
-                            {{ formatBytes(asset.size) }}
+                            {{ asset.detail }}
                             <template v-if="asset.downloadCount">· {{ formatCount(asset.downloadCount, dateLocale) }} {{ text.downloads }}</template>
                           </span>
                         </span>
-                        <i class="ri-external-link-line rd-asset__go" aria-hidden="true"></i>
+                        <i class="ri-download-2-line rd-asset__go" aria-hidden="true"></i>
                       </a>
                     </div>
                     <div v-else class="rd-no-assets">{{ text.noAssets }}</div>
@@ -752,11 +758,18 @@ onMounted(load);
 }
 
 .rd-hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-top: 6px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 8px;
+  margin: 28px 0 12px;
+}
+
+.rd-hero-actions.rd-many { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) {
+  .rd-hero-actions.rd-many { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .rd-hero-actions, .rd-hero-actions.rd-many { grid-template-columns: minmax(0, 1fr); }
 }
 
 .rd-cta {
@@ -1106,11 +1119,6 @@ onMounted(load);
     font-size: 13px;
   }
 
-  .rd-hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
   .rd-cta,
   .rd-gh {
     justify-content: center;
@@ -1224,11 +1232,16 @@ onMounted(load);
 .rd-hero-tag { margin-top: 8px; padding-right: 160px; font-family: var(--vp-font-family-base); font-size: clamp(30px, 4vw, 46px); letter-spacing: -.04em; overflow-wrap: anywhere; }
 .rd-hero-name { margin-top: 5px; padding-right: 160px; font-size: 16px; overflow-wrap: anywhere; }
 .rd-hero-meta { margin-top: 10px; font-size: 13px; }
-.rd-hero-actions { gap: 10px; margin-top: 28px; }
 .rd-cta, .rd-gh { min-height: 52px; text-decoration: none !important; }
-.rd-cta { max-width: 100%; padding: 11px 19px; }
+.rd-cta { max-width: 100%; min-width: 0; padding: 14px 18px; gap: 12px; overflow-wrap: anywhere; }
+.rd-cta > i:first-child { font-size: 23px; }
+.rd-cta > i.ri-download-2-line { margin-inline-start: auto; font-size: 19px; }
+.rd-hero > a { margin-top: 8px; }
 .rd-cta-text { display: grid; min-width: 0; gap: 2px; line-height: 1.3; }
-.rd-cta-filename { overflow-wrap: anywhere; font-family: var(--vp-font-family-mono); font-size: 10px; font-weight: 400; opacity: .8; }
+.rd-cta-text small { font-size: 12px; line-height: 1.45; }
+@media (min-width: 1101px) and (max-width: 1230px) {
+  .rd-many .rd-cta { gap: 8px; padding-inline: 12px; font-size: 14px; }
+}
 .rd-hero-body { margin-top: 30px; padding: 24px; border: 1px solid var(--vp-c-divider); border-radius: 10px; background: var(--vp-c-bg); }
 .rd-markdown { min-width: 0; overflow-wrap: anywhere; }
 .rd-markdown :deep(table) { display: block; max-width: 100%; overflow-x: auto; }
@@ -1248,7 +1261,7 @@ onMounted(load);
 .rd-tab:focus-visible, .rd-cta:focus-visible, .rd-gh:focus-visible, .rd-retry:focus-visible, .rd-release summary:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
 .rd-cta, .rd-gh { transition: border-radius var(--m-spring), scale var(--m-spring); }
 .rd-cta { background: var(--m-action); color: var(--m-on-action); }
-.rd-gh { background: var(--m-primary-container); color: var(--m-on-primary-container); border: none; }
+.rd-cta.rd-helper, .rd-gh { background: var(--m-primary-container); color: var(--m-on-primary-container); border: none; }
 :is(.rd-cta, .rd-gh):hover { border-radius: 14px; }
 :is(.rd-cta, .rd-gh):active { scale: .96; }
 .rd-caret, .rd-hero-body summary i { transition: transform var(--m-spring); }
@@ -1286,7 +1299,6 @@ onMounted(load);
   .rd-hero > .rd-badge { max-width: calc(100% - 80px); }
   .rd-hero-tag, .rd-hero-name { padding-right: 0; }
   .rd-platform-name { margin-top: 32px; padding-right: 65px; }
-  .rd-hero-actions { align-items: stretch; }
   .rd-cta, .rd-gh { box-sizing: border-box; min-width: 0; justify-content: flex-start; }
   .rd-hero-body { padding: 18px; }
   .rd-list { margin-top: 48px; }
