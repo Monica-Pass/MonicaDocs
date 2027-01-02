@@ -1,34 +1,42 @@
 ---
-title: Configuration
-date: 2025-05-01 23:00:00
-permalink: /en/reference
-layout: page
-catalogue: true
-path: en/02.Configuration
-sidebar: false
+title: "Browse by topic"
+permalink: /en/reference/
 article: false
+search: false
 ---
 
-# ⚙️ Configuration Docs
+# Browse by topic
 
-::: note Abstract
-This page centralizes Monica's configuration documentation, including backup format, local encryption, autofill behavior, and MDBX specifications.
-:::
+[Monica User Wiki](/en/reference/catalogue)
 
-## Entry Points
+## Vault management
 
-- [🗺️ Documentation Map](/en/reference/catalogue)
-- [📦 WebDAV Backup Format Specification](/en/reference/webdav-backup-specification)
-- [🔄 Local Storage & Encryption Tech Doc](/en/reference/android-storage-security)
-- [⌨️ Autofill Modes & Fallback Mechanics](/en/reference/autofill)
-- [🧱 MDBX Spec Navigation](/en/reference/mdbx-specs)
-- [📚 MDBX Spec Index](/en/reference/mdbx-spec-index)
-- [🤖 MDBX Agent Rules](/en/reference/mdbx-agent-rules)
-- [📋 MDBX Product Spec](/en/reference/mdbx-product-spec)
-- [💾 MDBX Storage & Sync Spec](/en/reference/mdbx-storage-sync-spec)
-- [🛡️ MDBX Security Spec](/en/reference/mdbx-security-spec)
-- [🗺️ MDBX Roadmap & Acceptance Spec](/en/reference/mdbx-roadmap-acceptance)
-- [🗃️ MDBX SQLite Schema v1](/en/reference/mdbx-sqlite-schema-v1)
-- [📝 MDBX Task Breakdown](/en/reference/mdbx-task-breakdown)
-- [🔧 MDBX Implementation Completion Plan](/en/reference/mdbx-implementation-completion-plan)
-- [💻 Monica Pass CLI Development Doc](/en/reference/monica-pass-cli-development)
+- [Choose an edition and vault](/en/guide/databases)
+- [Bitwarden and Vaultwarden personal vaults](/en/guide/bitwarden)
+- [Compare and selectively merge KDBX offline](/en/guide/kdbx)
+
+## Backup and sync
+
+- [Encrypted backup and a migration rehearsal](/en/guide/backup)
+- [Backup or sync?](/en/guide/sync-options)
+- [Nearby sync and one-way transfers](/en/guide/nearby)
+- [WebRTC across networks](/en/guide/webrtc)
+- [WebDAV encrypted backups and restore](/en/reference/webdav-backup-specification)
+
+## Security and privacy
+
+- [Master password, recovery protection and local encryption](/en/reference/android-storage-security)
+- [Passkeys, PRF and hardware keys](/en/guide/passkeys)
+- [Privacy policy](/en/guide/privacy)
+- [Terms of service](/en/guide/terms)
+
+## Recovery
+
+- [ROM changes, root and Keystore errors](/en/guide/recovery)
+
+## Developer center
+
+- [Reference library](/en/reference/library)
+- [MDBX and data formats](/en/reference/mdbx-specs)
+- [Install Monica CLI](/en/reference/monica-cli-installation)
+- [Local model proxy](/en/reference/monica-cli-model-proxy)

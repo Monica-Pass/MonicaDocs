@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, onMounted, reactive, ref } from "vue";
 import { useData, withBase } from "vitepress";
 import { buildCalendarMonthLabels } from "../githubCalendar.mjs";
 
@@ -68,6 +68,7 @@ const data = ref<GitHubCommitsData | null>(null);
 const loading = ref(true);
 const failed = ref(false);
 const avatarFailed = ref(false);
+const failedAuthors = reactive(new Set<string>());
 const selectedYear = ref<number | "all">("all");
 const { lang } = useData();
 
@@ -324,43 +325,20 @@ function commitTitle(day: CalendarCell) {
 
 <template>
   <section class="github-commits-panel" :class="{ 'github-commits-panel--vi': localeKey === 'vi' }" aria-labelledby="github-commits-title">
-    <div class="github-commits-panel__header">
-      <div>
+    <header class="section-hero github-commits-panel__header">
+      <div class="section-heading">
         <p class="github-commits-panel__eyebrow">{{ text.eyebrow }}</p>
-        <h2 id="github-commits-title">{{ text.title }}</h2>
+        <h1 id="github-commits-title">{{ text.title }}</h1>
+        <span v-if="data?.generatedAt" class="github-commits-panel__updated">
+          {{ text.updated }} {{ formatGeneratedAt(data.generatedAt) }}
+        </span>
       </div>
-      <span v-if="data?.generatedAt" class="github-commits-panel__updated">
-        {{ text.updated }} {{ formatGeneratedAt(data.generatedAt) }}
-      </span>
-    </div>
+    </header>
 
     <div v-if="loading" class="github-commits-panel__state">{{ text.loading }}</div>
     <div v-else-if="failed || !data" class="github-commits-panel__state">{{ text.unavailable }}</div>
 
     <div v-else class="org-wall">
-      <div class="org-wall__chrome">
-        <span class="org-wall__traffic" aria-hidden="true"><i /><i /><i /></span>
-        <span class="org-wall__address">
-          <svg class="org-wall__lock" viewBox="0 0 16 16" aria-hidden="true">
-            <rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor" />
-            <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.5" />
-          </svg>
-          <span>github.com/{{ orgLogin }}</span>
-        </span>
-        <a
-          class="org-wall__chrome-link"
-          :href="orgUrl"
-          target="_blank"
-          rel="noreferrer"
-          :aria-label="text.viewOnGithub"
-          :title="text.viewOnGithub"
-        >
-          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true">
-            <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.64 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-          </svg>
-        </a>
-      </div>
-
       <div class="org-wall__body">
         <header class="org-wall__profile">
           <a class="org-wall__avatar" :href="orgUrl" target="_blank" rel="noreferrer" :aria-label="orgName">
@@ -485,7 +463,8 @@ function commitTitle(day: CalendarCell) {
           rel="noreferrer"
         >
           <img
-            v-if="commit.authorAvatar"
+            v-if="commit.authorAvatar && !failedAuthors.has(commit.authorAvatar)"
+            @error="failedAuthors.add(commit.authorAvatar)"
             class="github-commit__avatar"
             :src="commit.authorAvatar"
             :alt="commit.authorName"
@@ -510,20 +489,10 @@ function commitTitle(day: CalendarCell) {
 <style scoped>
 .github-commits-panel {
   margin: 0 auto 28px;
-  padding: clamp(14px, 2.2vw, 26px);
   width: min(100%, 1120px);
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 24px;
-  background: var(--vp-c-bg-alt);
 }
 
-.github-commits-panel__header {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 2px 4px 16px;
-}
+.github-commits-panel__header { margin-bottom: 8px; }
 
 .github-commits-panel__eyebrow {
   margin: 0 0 3px;
@@ -535,22 +504,13 @@ function commitTitle(day: CalendarCell) {
   text-transform: uppercase;
 }
 
-.github-commits-panel__header h2 {
-  margin: 0;
-  border: 0;
-  padding: 0;
-  font-size: clamp(21px, 2.4vw, 28px);
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-}
-
-
 .github-commits-panel__updated {
   flex: 0 0 auto;
   color: var(--vp-c-text-3);
   font-size: 12px;
   line-height: 1.5;
-  white-space: nowrap;
+  display: block;
+  margin-top: 8px;
 }
 
 .github-commits-panel__state {
@@ -561,77 +521,8 @@ function commitTitle(day: CalendarCell) {
 
 .org-wall {
   overflow: hidden;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 18px;
-  background: var(--vp-c-bg);
-  box-shadow: 0 26px 64px -44px rgba(15, 23, 42, 0.5);
-}
-
-.org-wall__chrome {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  padding: 0 16px;
-  border-bottom: 1px solid var(--vp-c-divider);
-  background: color-mix(in srgb, var(--vp-c-bg-soft) 68%, var(--vp-c-bg));
-  color: var(--vp-c-text-3);
-}
-
-.org-wall__traffic {
-  display: flex;
-  justify-self: start;
-  gap: 6px;
-}
-
-.org-wall__traffic i {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #ff5f57;
-}
-
-.org-wall__traffic i:nth-child(2) { background: #febc2e; }
-.org-wall__traffic i:nth-child(3) { background: #28c840; }
-
-.org-wall__address {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  min-width: 0;
-  max-width: 100%;
-  font-size: 11.5px;
-  line-height: 1;
-}
-
-.org-wall__address span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.org-wall__lock {
-  flex: 0 0 auto;
-  width: 12px;
-  height: 12px;
-}
-
-.org-wall__chrome-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  justify-self: end;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  color: var(--vp-c-text-2);
-  transition: color 0.2s ease, background-color 0.2s ease;
-}
-
-.org-wall__chrome-link:hover {
-  color: var(--vp-c-text-1);
-  background: var(--vp-c-default-soft);
+  border-radius: 24px 24px var(--m-radius) var(--m-radius);
+  background: var(--m-surface);
 }
 
 .org-wall__body {
@@ -652,14 +543,16 @@ function commitTitle(day: CalendarCell) {
   overflow: hidden;
   width: 68px;
   height: 68px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 50%;
+  clip-path: var(--shape-cookie);
+  transition: clip-path var(--m-morph), rotate var(--m-spring);
   background: var(--vp-c-bg-soft);
   color: var(--vp-c-text-2);
   font-size: 24px;
   font-weight: 600;
   text-decoration: none;
 }
+
+.org-wall__avatar:is(:hover, :focus-visible) { clip-path: var(--shape-pillow); rotate: -8deg; }
 
 .org-wall__avatar img {
   position: absolute;
@@ -848,8 +741,8 @@ function commitTitle(day: CalendarCell) {
   display: inline-block;
   width: 12px;
   height: 12px;
-  border-radius: 2px;
-  outline: 1px solid rgba(27, 31, 35, 0.04);
+  border-radius: 32%;
+  transition: border-radius var(--m-spring), scale var(--m-spring);
 }
 
 .github-activity__grid .github-activity__cell {
@@ -858,6 +751,7 @@ function commitTitle(day: CalendarCell) {
   aspect-ratio: 1;
 }
 
+.github-activity__grid .github-activity__cell:hover { border-radius: 50%; scale: 1.3; }
 .github-activity__cell--level-0 { background: var(--vp-c-github-0, #ebedf0); }
 .github-activity__cell--level-1 { background: var(--vp-c-github-1, #9be9a8); }
 .github-activity__cell--level-2 { background: var(--vp-c-github-2, #40c463); }
@@ -913,33 +807,6 @@ function commitTitle(day: CalendarCell) {
 }
 
 @media (max-width: 720px) {
-  .github-commits-panel {
-    padding: 14px;
-    border-radius: 18px;
-  }
-
-  .github-commits-panel__header {
-    display: block;
-    padding-bottom: 12px;
-  }
-
-  .github-commits-panel__updated {
-    display: block;
-    margin-top: 6px;
-    white-space: normal;
-  }
-
-  .org-wall { border-radius: 14px; }
-
-  .org-wall__chrome {
-    gap: 8px;
-    min-height: 40px;
-    padding: 0 10px;
-  }
-
-  .org-wall__traffic { gap: 4px; }
-  .org-wall__traffic i { width: 7px; height: 7px; }
-  .org-wall__address { font-size: 10.5px; }
   .org-wall__body { padding: 18px 16px 14px; }
   .org-wall__profile { flex-wrap: wrap; gap: 12px; }
   .org-wall__avatar { width: 52px; height: 52px; font-size: 20px; }
@@ -1011,11 +878,12 @@ function commitTitle(day: CalendarCell) {
 .org-wall__year-select select {
   appearance: none;
   min-width: 86px;
-  padding: 6px 28px 6px 12px;
-  border: 1px solid var(--vp-c-divider);
+  padding: 11px 32px 11px 16px;
+  border: none;
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
   border-radius: 999px;
   color: var(--vp-c-text-1);
-  background: var(--vp-c-bg);
+  background: var(--m-primary-container);
   font: inherit;
   font-weight: 600;
   line-height: 1.35;
@@ -1024,8 +892,8 @@ function commitTitle(day: CalendarCell) {
 
 .org-wall__year-select select:hover,
 .org-wall__year-select select:focus-visible {
-  border-color: var(--vp-c-brand-1);
-  outline: none;
+  border-radius: 12px;
+  outline: 2px solid var(--m-action);
 }
 
 .org-wall__year-select i {
@@ -1085,24 +953,30 @@ function commitTitle(day: CalendarCell) {
   grid-template-columns: 32px minmax(0, 1fr) auto;
   align-items: center;
   gap: 10px;
-  padding: 9px 10px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
+  padding: 14px 18px;
+  border-radius: 10px;
   color: var(--vp-c-text-1);
-  background: var(--vp-c-bg);
+  background: var(--m-surface);
   text-decoration: none;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
 }
 
-.github-commit:hover {
-  border-color: var(--vp-c-brand-1);
-  background: var(--vp-c-bg-alt);
+.github-commit:first-child { border-radius: 26px 26px 10px 10px; }
+.github-commit:last-child { border-radius: 10px 10px 26px 26px; }
+.github-commit:is(:hover, :focus-visible) {
+  background: var(--m-primary-container);
+  border-radius: 24px;
 }
 
 .github-commit__avatar {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
+  clip-path: var(--shape-pillow);
+  transition: clip-path var(--m-morph);
+}
+
+.github-commit:is(:hover, :focus-visible) .github-commit__avatar {
+  clip-path: var(--shape-cookie);
 }
 
 .github-commit__avatar--fallback {
@@ -1110,7 +984,7 @@ function commitTitle(day: CalendarCell) {
   align-items: center;
   justify-content: center;
   color: var(--vp-c-text-2);
-  background: var(--vp-c-default-soft);
+  background: var(--m-primary-container);
   font-size: 13px;
 }
 

@@ -24,7 +24,7 @@ export default defineConfig({
       { text: "エコシステム", link: "/ja/ecosystem" },
       { text: "ダウンロード", link: "/ja/download" },
       { text: "ガイド", link: "/ja/guide/intro" },
-      { text: "ドキュメント", link: "/ja/reference/catalogue" },
+      { text: "Wiki", link: "/ja/reference/catalogue" },
       {
         text: "機能ページ",
         items: [
@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "リンク", link: "/ja/friends" },
         ],
       },
-      { text: "✨ 支援", link: "/ja/personal/" },
+      { text: "支援", link: "/ja/personal/" },
     ],
     editLink: {
       text: "GitHub でこのページを編集",

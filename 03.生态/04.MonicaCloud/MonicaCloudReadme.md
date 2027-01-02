@@ -1,29 +1,14 @@
 ---
-title: Monica Cloud 介绍
-date: 2026-08-14 00:00:00
+title: "Monica Cloud"
 permalink: /ecosystem/MonicaCloudReadme
+article: false
 ---
 
 # Monica Cloud
 
-> Monica Cloud 旨在为本地优先的客户端提供可选的跨设备同步、备份与恢复。<br>
-> Cloud · Sync · Backup · Recovery
+自托管版提供同步服务与 Web 保险库。官方托管和 Android 客户端接入仍在筹备。手机之间传输数据请查看下方同步指南。
 
-::: navCard
-```yaml
-- name: Monica Cloud
-  desc: 零知识同步服务与 Web 保险库（自托管 v0.1.0 已发布，官方托管筹备中）
-  link: https://github.com/Monica-Pass/Monica-Cloud
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: v0.1.0
-  badgeType: tip
-```
-:::
-
-::: note 摘要
-Monica Cloud 是面向 Monica 生态的零知识同步服务与 Web 保险库：自托管核心已发布 `v0.1.0`，官方托管服务与多端接入正按同一套核心协议同步推进。
-:::
-
+[GitHub Releases · v0.1.0](https://github.com/Monica-Pass/Monica-Cloud/releases/tag/v0.1.0) · [备份还是同步？](/guide/sync-options)
 
 ## 项目定位
 

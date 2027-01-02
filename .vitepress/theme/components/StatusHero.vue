@@ -75,7 +75,20 @@ $namespace: status-hero;
 
   &__avatar-wrapper {
     position: relative;
-    animation: floating 3.5s ease-in-out infinite;
+    isolation: isolate;
+    &::before {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: var(--m-primary-container);
+      content: "";
+      clip-path: var(--shape-cookie);
+      transition: clip-path var(--m-morph), rotate var(--m-spring);
+    }
+    &:hover::before {
+      clip-path: var(--shape-clover);
+      rotate: 12deg;
+    }
   }
 
   &__img,
@@ -116,11 +129,10 @@ $namespace: status-hero;
 
   &__heading {
     margin: 0;
-    background: linear-gradient(135deg, #54d3c2 0%, #a1c4fd 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-family: "Arial Rounded MT Bold", "Segoe UI Rounded", "Nunito", sans-serif;
-    line-height: 1.05;
+    color: var(--m-on-primary-container);
+    letter-spacing: -.05em;
+    overflow-wrap: anywhere;
+    line-height: 1.1;
   }
 
   &__heading--lg {
@@ -143,58 +155,22 @@ $namespace: status-hero;
   }
 
   .acgn-btn {
-    position: relative;
-    width: 130px;
-    height: 38px;
-    overflow: hidden;
-    border: 0;
-    border-radius: 4px;
-    background: #54d3c2;
-    box-shadow: 0 4px 12px rgba(84, 211, 194, 0.3);
-    color: #171a21;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 600;
-    transition: all 0.3s ease;
+    align-self: flex-start;
+    min-height: 48px;
+    padding: 12px 24px;
+    border-radius: var(--monica-cta-radius);
+    background: var(--m-action);
+    color: var(--m-on-action);
+    font-size: 15px;
+    font-weight: 650;
+    transition: border-radius var(--m-spring);
 
-    span {
-      position: relative;
-      z-index: 2;
-    }
-
-    &::before {
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-      content: "";
-      transition: all 0.5s ease;
-    }
-
-    &:hover {
-      background: #6fe0d0;
-      box-shadow: 0 6px 18px rgba(84, 211, 194, 0.4);
-      transform: translateY(-2px);
-
-      &::before {
-        left: 100%;
-      }
-    }
-
-    &:focus-visible {
-      outline: 2px solid var(--vp-c-brand-1);
-      outline-offset: 4px;
-    }
-
-    &:active {
-      transform: translateY(0);
-    }
+    &:is(:hover, :focus-visible) { border-radius: 14px; }
   }
 
   @media (max-width: 768px) {
     flex-direction: column;
+    .acgn-btn { align-self: center; }
     gap: 40px;
     padding: 40px 24px;
     text-align: center;
@@ -219,17 +195,6 @@ $namespace: status-hero;
     &__heading--md {
       font-size: 42px;
     }
-  }
-}
-
-@keyframes floating {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-12px);
   }
 }
 

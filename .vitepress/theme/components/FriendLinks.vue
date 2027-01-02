@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from "vue";
+import { computed, reactive } from "vue";
 import { useData, withBase } from "vitepress";
 
 type LocaleKey = "zh" | "en" | "ja" | "ru" | "vi";
@@ -12,7 +12,6 @@ type LinkItem = {
 };
 
 type FriendLinksCopy = {
-  eyebrow: string;
   title: string;
   lead: string;
   open: string;
@@ -72,7 +71,6 @@ const links: LinkItem[] = [
 
 const copy: Record<LocaleKey, FriendLinksCopy> = {
   zh: {
-    eyebrow: "Friend Links",
     title: "友链",
     lead: "Monica 相关站点与朋友们的链接，欢迎交换友链。",
     open: "访问 ↗",
@@ -81,7 +79,6 @@ const copy: Record<LocaleKey, FriendLinksCopy> = {
     githubCta: "前往 GitHub 提交 →",
   },
   en: {
-    eyebrow: "Friend Links",
     title: "Friend Links",
     lead: "Links to Monica-related sites and friends. Exchanges are welcome.",
     open: "Visit ↗",
@@ -90,7 +87,6 @@ const copy: Record<LocaleKey, FriendLinksCopy> = {
     githubCta: "Open an issue on GitHub →",
   },
   ja: {
-    eyebrow: "Friend Links",
     title: "リンク",
     lead: "Monica 関連サイトや仲間のリンク集です。相互リンク大歓迎。",
     open: "開く ↗",
@@ -99,7 +95,6 @@ const copy: Record<LocaleKey, FriendLinksCopy> = {
     githubCta: "GitHub で送信 →",
   },
   ru: {
-    eyebrow: "Friend Links",
     title: "Дружеские ссылки",
     lead: "Ссылки на сайты, связанные с Monica, и друзей. Обмен ссылками приветствуется.",
     open: "Открыть ↗",
@@ -108,7 +103,6 @@ const copy: Record<LocaleKey, FriendLinksCopy> = {
     githubCta: "Открыть issue на GitHub →",
   },
   vi: {
-    eyebrow: "Friend Links",
     title: "Liên kết bạn bè",
     lead: "Liên kết đến các trang liên quan đến Monica và bạn bè. Hoan nghênh trao đổi liên kết.",
     open: "Mở ↗",
@@ -118,15 +112,17 @@ const copy: Record<LocaleKey, FriendLinksCopy> = {
   },
 };
 
+const brokenAvatars = reactive(new Set<string>());
 const currentCopy = computed(() => copy[localeKey.value]);
 </script>
 
 <template>
   <section class="friend-links" aria-labelledby="friend-links-title">
-    <header class="friend-links__hero">
-      <p class="friend-links__eyebrow">{{ currentCopy.eyebrow }}</p>
-      <h1 id="friend-links-title">{{ currentCopy.title }}</h1>
-      <p class="friend-links__lead">{{ currentCopy.lead }}</p>
+    <header class="section-hero friend-links__hero">
+      <div class="section-heading">
+        <h1 id="friend-links-title">{{ currentCopy.title }}</h1>
+        <p class="friend-links__lead">{{ currentCopy.lead }}</p>
+      </div>
     </header>
 
     <div class="friend-links__grid">
@@ -139,7 +135,8 @@ const currentCopy = computed(() => copy[localeKey.value]);
         rel="noopener noreferrer"
       >
         <img
-          v-if="link.avatar"
+          v-if="link.avatar && !brokenAvatars.has(link.href)"
+          @error="brokenAvatars.add(link.href)"
           class="friend-card__avatar"
           :src="withBase(link.avatar)"
           alt=""
@@ -158,7 +155,7 @@ const currentCopy = computed(() => copy[localeKey.value]);
       <h2>{{ currentCopy.noteTitle }}</h2>
       <p>{{ currentCopy.noteDesc }}</p>
       <a class="friend-links__cta" :href="githubIssuesUrl" target="_blank" rel="noopener noreferrer">
-        {{ currentCopy.githubCta }}
+        <i class="ri-github-fill" aria-hidden="true" /> {{ currentCopy.githubCta }}
       </a>
     </section>
   </section>
@@ -167,32 +164,15 @@ const currentCopy = computed(() => copy[localeKey.value]);
 <style>
 .friend-links {
   display: grid;
-  gap: 32px;
-  max-width: 960px;
+  gap: 14px;
+  width: min(94%, 1180px);
+  overflow-wrap: anywhere;
   margin: 16px auto 72px;
   color: var(--vp-c-text-1);
 }
 
-.friend-links__hero {
-  display: grid;
-  gap: 14px;
-  padding: 12px 0 24px;
-  border-bottom: 1px solid var(--vp-c-divider);
-}
-
-.friend-links__eyebrow {
-  color: var(--vp-c-brand-1);
-  font-size: 0.8rem;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-.friend-links__hero h1 {
-  font-size: clamp(2rem, 4vw, 3rem);
-  line-height: 1.15;
-}
-
 .friend-links__lead {
+  margin-top: 12px;
   max-width: 640px;
   color: var(--vp-c-text-2);
   font-size: 1.05rem;
@@ -201,8 +181,8 @@ const currentCopy = computed(() => copy[localeKey.value]);
 
 .friend-links__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+  gap: 8px;
 }
 
 .friend-card {
@@ -211,18 +191,23 @@ const currentCopy = computed(() => copy[localeKey.value]);
   grid-template-rows: auto auto;
   column-gap: 14px;
   align-items: start;
-  padding: 20px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  transition: translate 160ms ease, border-color 160ms ease, background-color 160ms ease;
+  padding: 26px;
+  background: var(--card-fill, var(--m-mint));
+  color: var(--card-ink, var(--m-mint-ink));
+  border-radius: 32px;
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
 }
-
-.friend-card:hover {
-  border-color: var(--vp-c-brand-1);
-  background: var(--vp-c-bg-soft);
-  translate: 0 -2px;
+.friend-card:nth-child(3n + 2) { --card-fill: var(--m-peach); --card-ink: var(--m-peach-ink); --shape: var(--shape-flower); }
+.friend-card:nth-child(3n) { --card-fill: var(--m-yellow); --card-ink: var(--m-yellow-ink); --shape: var(--shape-clover); }
+.friend-card:is(:hover, :focus-visible) {
+  border-radius: 16px;
+  color: var(--m-on-primary-container);
+  background: var(--m-primary-container);
 }
-
+.friend-card:is(:hover, :focus-visible) .friend-card__avatar {
+  clip-path: var(--shape-pillow);
+  rotate: -8deg;
+}
 .friend-card:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 3px;
@@ -230,17 +215,20 @@ const currentCopy = computed(() => copy[localeKey.value]);
 
 .friend-card__avatar {
   grid-row: 1 / span 2;
-  width: 48px;
-  height: 48px;
-  border-radius: 8px;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  clip-path: var(--shape, var(--shape-cookie));
+  transition: clip-path var(--m-morph), rotate var(--m-spring);
 }
 
 .friend-card__avatar--fallback {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--vp-c-white);
-  background: var(--vp-c-brand-1);
+  background: var(--m-panel);
+  color: var(--m-on-primary-container);
+  font-size: 26px;
   font-weight: 700;
 }
 
@@ -252,22 +240,21 @@ const currentCopy = computed(() => copy[localeKey.value]);
 
 .friend-card__body p {
   margin-top: 6px;
-  color: var(--vp-c-text-2);
   font-size: 0.9rem;
   line-height: 1.6;
 }
 
 .friend-card__arrow {
   grid-column: 2;
-  margin-top: 4px;
-  color: var(--vp-c-brand-1);
+  margin-top: 16px;
   font-size: 0.85rem;
   font-weight: 600;
 }
 
 .friend-links__note {
-  padding-top: 20px;
-  border-top: 1px solid var(--vp-c-divider);
+  padding: clamp(22px, 3vw, 40px);
+  background: var(--m-surface);
+  border-radius: 24px 24px var(--m-radius) var(--m-radius);
 }
 
 .friend-links__note h2 {
@@ -283,25 +270,20 @@ const currentCopy = computed(() => copy[localeKey.value]);
 .friend-links__cta {
   display: inline-flex;
   align-items: center;
-  min-height: 40px;
+  gap: 8px;
+  min-height: 48px;
   margin-top: 12px;
-  padding: 0 14px;
-  border: 1px solid var(--vp-c-brand-1);
+  padding: 8px 22px;
+  background: var(--m-action);
   border-radius: var(--monica-cta-radius, 25px);
-  color: var(--vp-c-brand-1);
+  color: var(--m-on-action);
   font-size: 0.9rem;
   font-weight: 600;
-  transition: background-color 160ms ease, color 160ms ease;
+  transition: border-radius var(--m-spring);
 }
 
-.friend-links__cta:hover {
-  color: var(--vp-c-white);
-  background: var(--vp-c-brand-1);
+.friend-links__cta:is(:hover, :focus-visible) {
+  border-radius: 12px;
 }
 
-@media (max-width: 960px) {
-  .friend-links {
-    padding-inline: 20px;
-  }
-}
 </style>

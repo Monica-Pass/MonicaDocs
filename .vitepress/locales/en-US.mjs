@@ -24,7 +24,7 @@ export default defineConfig({
       { text: "Ecosystem", link: "/en/ecosystem" },
       { text: "Download", link: "/en/download" },
       { text: "Guide", link: "/en/guide/intro" },
-      { text: "Docs", link: "/en/reference/catalogue" },
+      { text: "Wiki", link: "/en/reference/catalogue" },
       {
         text: "Features",
         items: [
@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "Friends", link: "/en/friends" },
         ],
       },
-      { text: "✨ Sponsor", link: "/en/personal/" },
+      { text: "Sponsor", link: "/en/personal/" },
     ],
     editLink: {
       text: "Edit this page on GitHub",

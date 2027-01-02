@@ -24,7 +24,7 @@ export default defineConfig({
       { text: "Tài nguyên", link: "/vi/ecosystem" },
       { text: "Tải xuống", link: "/vi/download" },
       { text: "Hướng dẫn", link: "/vi/guide/intro" },
-      { text: "Tài liệu", link: "/vi/reference/catalogue" },
+      { text: "Wiki", link: "/vi/reference/catalogue" },
       {
         text: "Trang chức năng",
         items: [
@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "Liên kết", link: "/vi/friends" },
         ],
       },
-      { text: "✨ Tài trợ", link: "/vi/personal/" },
+      { text: "Tài trợ", link: "/vi/personal/" },
     ],
     editLink: {
       text: "Chỉnh sửa trang này trên GitHub",

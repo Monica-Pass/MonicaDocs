@@ -126,6 +126,7 @@ function repoPlatformIcon(repo: RepoEntry): string {
   if (lower.includes("browser") || lower.includes("extension")) return "ri-global-line";
   if (lower.includes("avalonia") || lower.includes("window")) return "ri-windows-fill";
   if (lower.includes("android")) return "ri-android-fill";
+  if (lower.includes("cli")) return "ri-terminal-box-line";
   return "ri-key-2-fill";
 }
 
@@ -427,7 +428,7 @@ onMounted(load);
         <p v-if="data?.updatedAt" class="rd-updated">{{ text.updated }} {{ formatDate(data.updatedAt, dateLocale, true) }}</p>
       </div>
 
-      <dl class="rd-stats" aria-label="Release statistics">
+      <dl class="rd-stats" :aria-label="text.title">
         <div>
           <i class="rd-stat__icon ri-stack-line" aria-hidden="true"></i>
           <dt>{{ text.statRepos }}</dt>
@@ -454,21 +455,21 @@ onMounted(load);
 
         <template v-else>
           <div class="rd-section-heading">
-            <div><span class="rd-section-index">01 / PLATFORMS</span><h2>{{ section.platforms }}</h2><p>{{ section.platformsHint }}</p></div>
+            <div><h2>{{ section.platforms }}</h2><p>{{ section.platformsHint }}</p></div>
           </div>
           <div class="rd-tabs" role="group" :aria-label="section.platforms">
             <button
               v-for="repo in repos"
               :key="repo.id"
               type="button"
-              class="rd-tab"
+              class="rd-tab m-interactive"
               :class="{ 'is-active': activeRepo?.id === repo.id }"
               :aria-pressed="activeRepo?.id === repo.id"
               @click="activeRepoId = repo.id"
             >
-              <span class="rd-tab__icon"><i :class="repoPlatformIcon(repo)" aria-hidden="true" /></span>
+              <span class="m-shape"><i :class="repoPlatformIcon(repo)" aria-hidden="true" /></span>
               <span class="rd-tab__label">{{ repoLabel(repo) }}</span>
-              <i class="ri-arrow-right-up-line rd-tab__arrow" aria-hidden="true" />
+              <i :class="activeRepo?.id === repo.id ? 'ri-check-line' : 'ri-arrow-down-line'" class="rd-tab__arrow" aria-hidden="true" />
             </button>
           </div>
 
@@ -479,8 +480,8 @@ onMounted(load);
             </div>
 
             <template v-else>
-              <div v-if="latestRelease" :key="activeRepo?.id" class="rd-hero">
-                <div class="rd-hero-platform" aria-hidden="true"><i :class="repoPlatformIcon(activeRepo!)" /></div>
+              <div v-if="latestRelease" :key="activeRepo?.id" class="rd-hero" :data-platform="activeRepo?.id">
+                <div class="rd-hero-platform m-shape" aria-hidden="true"><i :class="repoPlatformIcon(activeRepo!)" /></div>
                 <span class="rd-badge"><span class="rd-status-dot" />{{ text.latest }}<template v-if="latestRelease.prerelease"> · {{ text.prerelease }}</template></span>
                 <div class="rd-platform-name">{{ activeRepo ? repoLabel(activeRepo) : '' }}</div>
                 <div class="rd-hero-tag">{{ latestRelease.tag }}</div>
@@ -518,7 +519,7 @@ onMounted(load);
               </div>
 
               <div v-if="olderReleases.length" class="rd-list">
-                <div class="rd-section-heading rd-history-heading"><div><span class="rd-section-index">02 / ARCHIVE</span><h2>{{ section.history }}</h2><p>{{ section.historyHint }}</p></div></div>
+                <div class="rd-section-heading rd-history-heading"><div><h2>{{ section.history }}</h2><p>{{ section.historyHint }}</p></div></div>
                 <details v-for="release in olderReleases" :key="release.tag" class="rd-release">
                   <summary>
                     <span class="rd-release-tag">{{ release.tag }}</span>
@@ -562,9 +563,7 @@ onMounted(load);
   animation: rd-fade-in 0.4s ease-out both;
 }
 
-:global(.VPDoc .vp-doc) {
-  padding-top: 0 !important;
-}
+
 
 @keyframes rd-fade-in {
   from {
@@ -696,43 +695,6 @@ onMounted(load);
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
   background: var(--vp-c-bg-alt);
-}
-
-.rd-tabs {
-  display: flex;
-  gap: 4px;
-  margin-bottom: 16px;
-  border-bottom: 1px solid var(--vp-c-divider);
-}
-
-.rd-tab {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: transparent;
-  color: var(--vp-c-text-2);
-  font: inherit;
-  font-size: 15.5px;
-  cursor: pointer;
-}
-
-.rd-tab:hover {
-  color: var(--vp-c-text-1);
-  background: var(--vp-c-bg-alt);
-}
-
-.rd-tab.is-active {
-  color: var(--vp-c-brand-1);
-  border-bottom-color: var(--vp-c-brand-1);
-  font-weight: 600;
-}
-
-.rd-tab__icon {
-  font-size: 15px;
-  line-height: 1;
 }
 
 .rd-hero {
@@ -1179,33 +1141,83 @@ onMounted(load);
 }
 
 /* Download page */
-.release-download { width: min(100%, 1120px); margin: 32px auto 80px; animation: none; }
-.rd-header { position: relative; overflow: hidden; align-items: end; gap: 40px; margin: 0 0 46px; padding: 48px; border-radius: 16px; background: var(--vp-c-bg-soft); }
-.rd-header__main, .rd-stats { position: relative; z-index: 1; }
-.rd-kicker, .rd-section-index { color: var(--vp-c-brand-1); font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
-.rd-kicker::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: currentColor; vertical-align: 1px; }
-.rd-header h1 { margin: 20px 0 0; font-size: clamp(38px, 5vw, 60px); font-weight: 750; letter-spacing: -.045em; }
-.rd-desc { max-width: 540px; margin-top: 16px; font-size: 16px; line-height: 1.8; }
-.rd-updated { margin-top: 20px; }
-.rd-stats { gap: 12px; grid-template-columns: repeat(2, minmax(112px, 1fr)); }
-.rd-stats div { min-height: 112px; padding: 16px; border-color: var(--vp-c-divider); }
-.rd-stat__icon { margin-bottom: 14px; }
-.rd-stats dd { overflow-wrap: anywhere; font-size: 20px; }
+.release-download { width: min(94%, 1180px); margin: 24px auto 80px; overflow-wrap: anywhere; }
+.rd-header {
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 36px;
+  padding: var(--m-inset);
+  border: 0;
+  border-radius: var(--m-radius);
+  background: var(--m-surface);
+}
+.rd-header h1 { margin: 12px 0; font-size: clamp(40px, 5vw, 64px); font-weight: 750; letter-spacing: -.04em; color: var(--m-on-primary-container); }
+.rd-desc { font-size: 16px; }
+.rd-updated { margin-top: 16px; }
+.rd-stats { gap: 6px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.rd-stats div {
+  padding: 22px;
+  background: var(--m-mint);
+  color: var(--m-mint-ink);
+  border: 0;
+  border-radius: 36px 12px 12px 36px;
+  transition: border-radius var(--m-spring);
+}
+.rd-stats div + div { background: var(--m-yellow); color: var(--m-yellow-ink); border-radius: 12px 36px 36px 12px; }
+.rd-stats div:hover { border-radius: 28px; }
+.rd-stat__icon { font-size: 26px; margin-bottom: 12px; color: inherit; }
+.rd-stats dt { color: inherit; font-size: 14px; }
+.rd-stats dd { font-size: clamp(19px, 2vw, 28px); color: inherit; }
 .rd-content { padding: 0; border: 0; background: transparent; }
 .rd-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin: 0 0 20px; }
 .rd-section-heading h2 { margin: 10px 0 0; padding: 0; border: 0; font-size: clamp(23px, 3vw, 30px); letter-spacing: -.03em; }
 .rd-section-heading p { margin: 8px 0 0; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.6; }
-.rd-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; border: 0; }
-.rd-tab { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; min-width: 0; min-height: 134px; padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 10px; color: var(--vp-c-text-1); background: var(--vp-c-bg); text-align: left; }
-.rd-tab:hover { border-color: var(--vp-c-brand-1); background: var(--vp-c-bg-soft); }
-.rd-tab.is-active { border: 1px solid var(--vp-c-brand-1); color: var(--vp-c-text-1); background: var(--vp-c-brand-soft); }
-.rd-tab__icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); font-size: 22px; }
-.rd-tab.is-active .rd-tab__icon { color: white; background: var(--vp-c-brand-3); }
-.rd-tab__label { font-size: 14px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
-.rd-tab__arrow { position: absolute; right: 17px; top: 19px; color: var(--vp-c-text-3); font-size: 18px; }
-.rd-tab.is-active .rd-tab__arrow { color: var(--vp-c-brand-1); }
-.rd-hero { position: relative; display: block; overflow: hidden; margin: 0; padding: 36px; border-radius: 14px; background: var(--vp-c-bg-soft); }
-.rd-hero-platform { position: absolute; top: 37px; right: 46px; display: grid; place-items: center; width: 130px; height: 130px; border: 1px solid var(--vp-c-divider); border-radius: 32px; color: var(--vp-c-brand-1); background: var(--vp-c-bg); font-size: 58px; transform: rotate(7deg); }
+.rd-tabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(156px, 1fr));
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.rd-tab {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+  min-width: 0;
+  padding: 18px;
+  border-radius: 16px;
+  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  background: var(--m-surface);
+  transition: background-color var(--m-motion), color var(--m-motion), border-radius var(--m-spring);
+}
+.rd-tab:first-child { border-radius: 36px 16px 16px 36px; }
+.rd-tab:last-child { border-radius: 16px 36px 36px 16px; }
+.rd-tab:nth-child(2), [data-platform="ios"] { --shape: var(--shape-clover); }
+.rd-tab:nth-child(3), [data-platform="windows"] { --shape: var(--shape-sunny); }
+.rd-tab:nth-child(4), [data-platform="browser"] { --shape: var(--shape-flower); }
+.rd-tab:nth-child(5), [data-platform="cli"] { --shape: var(--shape-gem); }
+.rd-tab:hover { background: var(--m-primary-container); border-radius: 26px; }
+.rd-tab.is-active { background: var(--m-action); color: var(--m-on-action); border-radius: 36px; }
+.rd-tab:active { border-radius: 12px; }
+.rd-tab .m-shape { width: 52px; font-size: 24px; }
+.rd-tab.is-active .m-shape { background: var(--m-on-action); color: var(--m-action); clip-path: var(--shape-flower); }
+.rd-tab.is-active:hover .m-shape { clip-path: var(--shape-cookie); }
+.rd-tab__arrow { position: absolute; right: 18px; top: 20px; font-size: 19px; }
+.rd-hero {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  margin: 0;
+  padding: 36px;
+  border: 0;
+  border-radius: 36px;
+  background: var(--m-surface);
+}
+.rd-hero-platform { position: absolute; right: 5%; top: 32px; width: 138px; font-size: 62px; rotate: 8deg; }
 .rd-badge { display: inline-flex; align-items: center; gap: 7px; padding: 6px 11px; font-size: 12px; animation: none; }
 .rd-status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--vp-c-brand-1); }
 .rd-platform-name { margin-top: 26px; color: var(--vp-c-text-2); font-size: 14px; font-weight: 650; }
@@ -1227,42 +1239,35 @@ onMounted(load);
 .rd-hero-body[open] .rd-assets-label { margin-bottom: 16px; }
 .rd-hero-body[open] .rd-assets-label i { transform: rotate(180deg); }
 .rd-hero-body summary:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 4px; }
-.rd-list { gap: 10px; margin-top: 60px; }
+.rd-list { gap: 4px; margin-top: 48px; grid-template-columns: minmax(0, 1fr); }
 .rd-history-heading { margin-bottom: 10px; }
 .rd-release { border-radius: 10px; }
 .rd-release > summary { min-height: 64px; padding: 16px 20px; }
 .rd-release-body { padding: 10px 20px 20px; }
 .rd-state { padding: 40px 20px; border: 1px solid var(--vp-c-divider); border-radius: 10px; background: var(--vp-c-bg-soft); }
 .rd-tab:focus-visible, .rd-cta:focus-visible, .rd-gh:focus-visible, .rd-retry:focus-visible, .rd-release summary:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
+.rd-cta, .rd-gh { transition: border-radius var(--m-spring), scale var(--m-spring); }
+.rd-cta { background: var(--m-action); color: var(--m-on-action); }
+.rd-gh { background: var(--m-primary-container); color: var(--m-on-primary-container); border: none; }
+:is(.rd-cta, .rd-gh):hover { border-radius: 14px; }
+:is(.rd-cta, .rd-gh):active { scale: .96; }
+.rd-caret, .rd-hero-body summary i { transition: transform var(--m-spring); }
+.rd-section-heading h2 { font-weight: 700; line-height: 1.3; }
+.rd-release { border: 0; border-radius: 8px; background: var(--m-surface); transition: border-radius var(--m-spring); }
+.rd-release:first-of-type { border-top-left-radius: 28px; border-top-right-radius: 28px; }
+.rd-release:last-child { border-bottom-left-radius: 28px; border-bottom-right-radius: 28px; }
+.rd-release[open], .rd-hero-body { border-radius: 24px; }
+.rd-release > summary:focus-visible { outline-offset: -4px; }
 @media (prefers-reduced-motion: no-preference) {
-  .release-download { animation: rd-fade-in .45s ease-out both; }
-  .rd-tab { animation: rd-card-in .45s ease-out both; }
-  .rd-tab:nth-child(2) { animation-delay: 60ms; }
-  .rd-tab:nth-child(3) { animation-delay: 120ms; }
-  .rd-tab:nth-child(4) { animation-delay: 180ms; }
-  .rd-hero { animation: rd-card-in .35s ease-out both; }
-  .rd-hero-platform { animation: rd-icon-float 6s ease-in-out infinite; }
-  .rd-tab, .rd-cta, .rd-gh { transition: transform .2s ease, border-color .2s ease, background-color .2s ease, box-shadow .2s ease; }
-  .rd-tab__icon, .rd-tab__arrow, .rd-hero-body .rd-assets-label i, .rd-caret { transition: transform .2s ease; }
-  @media (hover: hover) {
-    .rd-tab:hover, .rd-cta:hover, .rd-gh:hover { transform: translateY(-3px); }
-    .rd-tab:hover { box-shadow: 0 10px 24px var(--vp-c-brand-soft); }
-    .rd-tab:hover .rd-tab__icon { transform: scale(1.08); }
-    .rd-tab:hover .rd-tab__arrow { transform: translate(3px, -3px); }
-  }
+  .rd-hero-platform { animation: platform-in 560ms cubic-bezier(.2,.85,.25,1); }
 }
-@keyframes rd-card-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes rd-icon-float {
-  0%, 100% { transform: translateY(0) rotate(7deg); }
-  50% { transform: translateY(-7px) rotate(3deg); }
-}
+@keyframes platform-in { from { clip-path: var(--shape-pillow); scale: .7; rotate: -32deg; } }
 @media (max-width: 900px) {
   .rd-header { grid-template-columns: 1fr; gap: 26px; }
   .rd-stats { max-width: 320px; }
-  .rd-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-tab:first-child, .rd-tab:last-child { border-radius: 16px; }
+  .rd-tab.is-active { border-radius: 30px; }
 }
 @media (max-width: 640px) {
   .release-download { width: auto; margin: 12px 16px 56px; }
@@ -1271,11 +1276,13 @@ onMounted(load);
   .rd-desc { font-size: 14px; }
   .rd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
   .rd-stats div { min-height: 90px; padding: 12px; }
-  .rd-tabs { overflow: visible; gap: 8px; }
+  .rd-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; }
+  .rd-tab:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; min-height: 0; align-items: center; padding-right: 44px; }
+  .rd-tab .m-shape { width: 44px; font-size: 20px; }
   .rd-tab { min-height: 120px; gap: 12px; padding: 14px; }
   .rd-tab__label { font-size: 13px; }
   .rd-hero { padding: 24px 18px; }
-  .rd-hero-platform { top: 25px; right: 22px; width: 64px; height: 64px; border-radius: 18px; font-size: 29px; }
+  .rd-hero-platform { top: 25px; right: 22px; width: 64px; height: 64px; font-size: 29px; }
   .rd-hero > .rd-badge { max-width: calc(100% - 80px); }
   .rd-hero-tag, .rd-hero-name { padding-right: 0; }
   .rd-platform-name { margin-top: 32px; padding-right: 65px; }

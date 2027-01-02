@@ -1,30 +1,14 @@
 ---
-title: Monica Cloud — введение
-date: 2026-08-14 00:00:00
-permalink: /ecosystem/MonicaCloudReadme
+title: "Monica Cloud"
+permalink: /ru/ecosystem/MonicaCloudReadme
+article: false
 ---
 
 # Monica Cloud
 
-> Monica Cloud планируется как необязательный сервис синхронизации, резервного копирования и восстановления для локальных клиентов.<br>
-> Cloud · Sync · Backup · Recovery
+Версия для своего сервера включает синхронизацию и веб-хранилище. Облачный сервис и интеграция с Android ещё в разработке. Для переноса между телефонами откройте руководство по синхронизации.
 
-::: navCard
-```yaml
-- name: Monica Cloud
-  desc: Сервер синхронизации с нулевым разглашением и веб-хранилище (self-hosted v0.1.0 выпущен, официальный хостинг готовится)
-  link: https://github.com/Monica-Pass/Monica-Cloud
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: v0.1.0
-  badgeType: tip
-```
-:::
-
-::: note Аннотация
-Monica Cloud — сервер синхронизации с нулевым разглашением и веб-хранилище для экосистемы Monica. Self-hosted ядро `v0.1.0` уже выпущено, а официальный облачный сервис и интеграция всех клиентов развиваются на одном протоколе.
-:::
-
----
+[GitHub Releases · v0.1.0](https://github.com/Monica-Pass/Monica-Cloud/releases/tag/v0.1.0) · [Копия или синхронизация?](/ru/guide/sync-options)
 
 ## Позиционирование
 

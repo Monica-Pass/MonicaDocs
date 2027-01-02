@@ -6,7 +6,8 @@ type LocaleKey = "zh" | "en" | "ja" | "ru" | "vi";
 type CardKey = "android" | "ios" | "windows" | "cloud" | "browser" | "wear";
 type CardConfig = {
   key: CardKey;
-  accent: string;
+  shape: string;
+  tone: string;
   href: string;
   external?: boolean;
 };
@@ -41,12 +42,12 @@ const localePrefix = computed(() => (localeKey.value === "zh" ? "" : `/${localeK
 const pageLink = (path: string) => withBase(`${localePrefix.value}${path}.html`);
 
 const cardConfigs: Record<CardKey, CardConfig> = {
-  android: { key: "android", accent: "#23b3a4", href: "/ecosystem/AndroidReadme" },
-  ios: { key: "ios", accent: "#4f8cff", href: "/ecosystem/iOSReadme" },
-  windows: { key: "windows", accent: "#f0a32f", href: "/ecosystem/WindowsReadme" },
-  cloud: { key: "cloud", accent: "#8b5cf6", href: "/ecosystem/MonicaCloudReadme" },
-  browser: { key: "browser", accent: "#16a34a", href: "/ecosystem/BrowserReadme" },
-  wear: { key: "wear", accent: "#e0527c", href: "https://github.com/Monica-Pass/Monica-for-Wear", external: true },
+  android: { key: "android", shape: "cookie", tone: "mint", href: "/ecosystem/AndroidReadme" },
+  ios: { key: "ios", shape: "clover", tone: "peach", href: "/ecosystem/iOSReadme" },
+  windows: { key: "windows", shape: "pillow", tone: "primary", href: "/ecosystem/WindowsReadme" },
+  cloud: { key: "cloud", shape: "flower", tone: "yellow", href: "/ecosystem/MonicaCloudReadme" },
+  browser: { key: "browser", shape: "sunny", tone: "mint", href: "/ecosystem/BrowserReadme" },
+  wear: { key: "wear", shape: "gem", tone: "peach", href: "https://github.com/Monica-Pass/Monica-for-Wear", external: true },
 };
 
 const cardOrder: CardKey[] = ["android", "ios", "windows", "cloud", "browser", "wear"];
@@ -57,7 +58,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
     title: "一个本地优先的密码管理生态",
     lead: "从 Android、iOS、Wear 到 Windows，Monica 把安全、可迁移和跨端协作放在同一张地图上。这里是所有客户端与技术路线的入口。",
     primaryCta: "查看 Android 客户端",
-    secondaryCta: "阅读技术文档",
+    secondaryCta: "Monica 用户 Wiki",
     metrics: [
       { value: "6", label: "生态方向" },
       { value: "Local", label: "本地优先" },
@@ -77,7 +78,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       windows: {
         title: "Monica by Avalonia",
         kicker: "跨桌面平台",
-        description: "Monica 密码库的桌面端实现。",
+        description: "Windows x64 · Linux x64 · macOS arm64 / x64",
       },
       cloud: {
         title: "Monica Cloud",
@@ -108,7 +109,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
     title: "A local-first password ecosystem",
     lead: "From Android and iOS to Wear and Windows, Monica connects security, portability, and cross-device workflows in one map. This is the gateway to every client and technical track.",
     primaryCta: "Explore Android",
-    secondaryCta: "Read the docs",
+    secondaryCta: "Monica User Wiki",
     metrics: [
       { value: "6", label: "Ecosystem tracks" },
       { value: "Local", label: "First by design" },
@@ -128,7 +129,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       windows: {
         title: "Monica by Avalonia",
         kicker: "Cross-desktop platform",
-        description: "The desktop implementation of the Monica password vault.",
+        description: "Windows x64 · Linux x64 · macOS arm64 / x64",
       },
       cloud: {
         title: "Monica Cloud",
@@ -159,7 +160,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
     title: "ローカルファーストのパスワード管理エコシステム",
     lead: "Android、iOS、Wear、Windows をつなぎ、安全性、移行性、クロスデバイス運用を一枚の地図にまとめます。ここが各クライアントと技術文書への入口です。",
     primaryCta: "Android を見る",
-    secondaryCta: "技術文書を読む",
+    secondaryCta: "Monica ユーザー Wiki",
     metrics: [
       { value: "6", label: "エコシステム" },
       { value: "Local", label: "ローカル優先" },
@@ -179,7 +180,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       windows: {
         title: "Monica by Avalonia",
         kicker: "クロスデスクトッププラットフォーム",
-        description: "Monica パスワード保管庫のデスクトップ実装。",
+        description: "Windows x64 · Linux x64 · macOS arm64 / x64",
       },
       cloud: {
         title: "Monica Cloud",
@@ -210,7 +211,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
     title: "Локальная экосистема управления паролями",
     lead: "Android, iOS, Wear и Windows объединяются вокруг безопасности, переносимости данных и понятных рабочих процессов. Здесь собраны входы во все клиенты и технические направления.",
     primaryCta: "Открыть Android",
-    secondaryCta: "Читать документацию",
+    secondaryCta: "Вики Monica",
     metrics: [
       { value: "6", label: "Экосистема" },
       { value: "Local", label: "Локальный подход" },
@@ -230,7 +231,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       windows: {
         title: "Monica by Avalonia",
         kicker: "Кроссплатформенная настольная платформа",
-        description: "Настольная реализация хранилища паролей Monica.",
+        description: "Windows x64 · Linux x64 · macOS arm64 / x64",
       },
       cloud: {
         title: "Monica Cloud",
@@ -261,7 +262,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
     title: "Hệ sinh thái mật khẩu ưu tiên cục bộ",
     lead: "Từ Android, iOS, Wear đến Windows, Monica kết nối bảo mật, khả năng di chuyển dữ liệu và quy trình đa thiết bị trong cùng một bản đồ.",
     primaryCta: "Xem Android",
-    secondaryCta: "Đọc tài liệu",
+    secondaryCta: "Wiki người dùng Monica",
     metrics: [
       { value: "6", label: "Hệ sinh thái" },
       { value: "Local", label: "Ưu tiên cục bộ" },
@@ -281,7 +282,7 @@ const copy: Record<LocaleKey, EcosystemCopy> = {
       windows: {
         title: "Monica by Avalonia",
         kicker: "Nền tảng đa desktop",
-        description: "Bản triển khai desktop của kho mật khẩu Monica.",
+        description: "Windows x64 · Linux x64 · macOS arm64 / x64",
       },
       cloud: {
         title: "Monica Cloud",
@@ -318,19 +319,27 @@ const cards = computed(() =>
 );
 
 const labels = {
-  zh: { collection: "探索 Monica", products: "为不同场景而生", productIntro: "选择适合你的平台，了解每个项目的功能与进展。", principles: "共同的方向", note: "各项目的功能与进度可能不同，请以详情页为准。", status: ["持续维护", "开发中", "早期开发", "规划与开发", "已发布", "维护中"] },
-  en: { collection: "Explore Monica", products: "Made for different moments", productIntro: "Find your platform and explore each project's capabilities and progress.", principles: "A shared direction", note: "Features and progress vary by project. See each page for details.", status: ["Maintained", "In development", "Early development", "Planning & development", "Released", "Maintained"] },
-  ja: { collection: "Monica を探す", products: "さまざまな場面に", productIntro: "プラットフォームを選び、各プロジェクトの機能と進捗をご覧ください。", principles: "共通の方向性", note: "機能と進捗はプロジェクトによって異なります。詳細ページをご確認ください。", status: ["継続メンテナンス", "開発中", "開発初期", "企画・開発中", "リリース済み", "メンテナンス中"] },
-  ru: { collection: "Откройте Monica", products: "Для разных задач", productIntro: "Выберите платформу и узнайте о возможностях и состоянии каждого проекта.", principles: "Общее направление", note: "Возможности и этапы разработки различаются. Подробности — на страницах проектов.", status: ["Поддерживается", "В разработке", "Ранняя разработка", "Планирование и разработка", "Выпущено", "Поддерживается"] },
-  vi: { collection: "Khám phá Monica", products: "Cho từng nhu cầu", productIntro: "Chọn nền tảng và tìm hiểu tính năng cũng như tiến độ của từng dự án.", principles: "Định hướng chung", note: "Tính năng và tiến độ khác nhau giữa các dự án. Xem trang chi tiết để biết thêm.", status: ["Đang duy trì", "Đang phát triển", "Giai đoạn đầu", "Lên kế hoạch và phát triển", "Đã phát hành", "Đang duy trì"] },
+  zh: { collection: "探索 Monica", products: "为不同场景而生", productIntro: "选择适合你的平台，了解每个项目的功能与进展。", principles: "共同的方向", note: "各项目的功能与进度可能不同，请以详情页为准。", status: ["1.0.335", "开发中", "v0.5.2", "自托管版已发布", "v1.0.108", "预览版"] },
+  en: { collection: "Explore Monica", products: "Made for different moments", productIntro: "Find your platform and explore each project's capabilities and progress.", principles: "A shared direction", note: "Features and progress vary by project. See each page for details.", status: ["1.0.335", "In development", "v0.5.2", "Self-hosted release", "v1.0.108", "Preview"] },
+  ja: { collection: "Monica を探す", products: "さまざまな場面に", productIntro: "プラットフォームを選び、各プロジェクトの機能と進捗をご覧ください。", principles: "共通の方向性", note: "機能と進捗はプロジェクトによって異なります。詳細ページをご確認ください。", status: ["1.0.335", "開発中", "v0.5.2", "セルフホスト版公開済み", "v1.0.108", "プレビュー版"] },
+  ru: { collection: "Откройте Monica", products: "Для разных задач", productIntro: "Выберите платформу и узнайте о возможностях и состоянии каждого проекта.", principles: "Общее направление", note: "Возможности и этапы разработки различаются. Подробности — на страницах проектов.", status: ["1.0.335", "В разработке", "v0.5.2", "Выпущена серверная версия", "v1.0.108", "Предварительная версия"] },
+  vi: { collection: "Khám phá Monica", products: "Cho từng nhu cầu", productIntro: "Chọn nền tảng và tìm hiểu tính năng cũng như tiến độ của từng dự án.", principles: "Định hướng chung", note: "Tính năng và tiến độ khác nhau giữa các dự án. Xem trang chi tiết để biết thêm.", status: ["1.0.335", "Đang phát triển", "v0.5.2", "Đã phát hành bản tự lưu trữ", "v1.0.108", "Bản xem trước"] },
 } satisfies Record<LocaleKey, { collection: string; products: string; productIntro: string; principles: string; note: string; status: string[] }>;
-const relatedProjects = [
+const iconToolName: Record<LocaleKey, string> = {
+  zh: "Monica 图标配色",
+  en: "Monica icon colors",
+  ja: "Monica アイコンの配色",
+  ru: "Цвета значка Monica",
+  vi: "Màu biểu tượng Monica",
+};
+const relatedProjects = computed(() => [
   { name: "Mdbx", url: "https://github.com/Monica-Pass/Mdbx" },
   { name: "Monica CLI", url: "https://github.com/Monica-Pass/Monica-cli" },
   { name: "Monica F-Droid", url: "https://github.com/Monica-Pass/Monica-Fdroid" },
   { name: "Monica Docs", url: "https://github.com/Monica-Pass/MonicaDocs" },
+  { name: iconToolName[localeKey.value], url: "https://joyinjoester.github.io/monica-ico/" },
   { name: "Monica CE (fork)", url: "https://github.com/Monica-Pass/Monica-CE" },
-];
+]);
 const relatedHeading: Record<LocaleKey, string> = {
   zh: "相关开源项目", en: "Related open-source projects", ja: "関連オープンソースプロジェクト",
   ru: "Связанные проекты с открытым кодом", vi: "Các dự án mã nguồn mở liên quan",
@@ -351,134 +360,159 @@ const icons: Record<CardKey, string> = { android: "ri-android-line", ios: "ri-ap
           <a class="eco-button eco-button--secondary" :href="pageLink('/reference/catalogue')">{{ currentCopy.secondaryCta }} <i class="ri-arrow-right-line" aria-hidden="true" /></a>
         </div>
       </div>
-      <div class="eco-hero__aside" aria-hidden="true">
-        <div class="eco-hero__aside-top"><span>MONICA / ECOSYSTEM</span><span>01—06</span></div>
-        <div class="eco-hero__number">06<span>.</span></div>
-        <div class="eco-hero__aside-bottom"><span>{{ currentCopy.metrics[0].label }}</span><i class="ri-grid-line" /></div>
+      <div class="eco-mosaic">
+        <a v-for="card in cards" :key="card.key" class="m-interactive"
+          :href="card.external ? card.href : pageLink(card.href)"
+          :target="card.external ? '_blank' : undefined" :rel="card.external ? 'noopener noreferrer' : undefined" :aria-label="card.title" :title="card.title"
+          :class="['eco-' + card.key, 'tone-' + card.tone]">
+          <span class="m-shape" :style="{ '--shape': 'var(--shape-' + card.shape + ')' }">
+            <i :class="icons[card.key]" aria-hidden="true" />
+          </span>
+        </a>
       </div>
     </header>
 
     <section class="eco-products" aria-labelledby="eco-products-title">
       <div class="eco-section-heading">
-        <div><p class="eco-section-index">01 / {{ currentLabels.collection }}</p><h2 id="eco-products-title">{{ currentLabels.products }}</h2><p>{{ currentLabels.productIntro }}</p></div>
-        <span class="eco-section-count" aria-hidden="true">01 — 06</span>
+        <div><p class="eco-section-index">{{ currentLabels.collection }}</p><h2 id="eco-products-title">{{ currentLabels.products }}</h2><p>{{ currentLabels.productIntro }}</p></div>
       </div>
       <div class="eco-grid">
-        <a v-for="(card, index) in cards" :key="card.key" class="eco-card" :href="card.external ? card.href : pageLink(card.href)" :target="card.external ? '_blank' : undefined" :rel="card.external ? 'noopener noreferrer' : undefined" :style="{ '--eco-card-accent': card.accent, '--eco-delay': `${index * 55}ms` }">
-          <div class="eco-card__top"><span class="eco-card__icon"><i :class="icons[card.key]" aria-hidden="true" /></span><span class="eco-card__index">0{{ index + 1 }}</span></div>
-          <div class="eco-card__body"><div class="eco-card__meta"><span>{{ card.kicker }}</span><span class="eco-card__status">{{ currentLabels.status[index] }}</span></div><h3>{{ card.title }}</h3><p>{{ card.description }}</p></div>
-          <div class="eco-card__footer"><span>{{ currentCopy.readMore }}</span><i class="ri-arrow-right-up-line" aria-hidden="true" /></div>
+        <a v-for="(card, index) in cards" :key="card.key" class="eco-card m-interactive"
+          :class="'tone-' + card.tone" :href="card.external ? card.href : pageLink(card.href)"
+          :target="card.external ? '_blank' : undefined" :rel="card.external ? 'noopener noreferrer' : undefined"
+          :style="{ '--shape': 'var(--shape-' + card.shape + ')' }">
+          <div class="eco-card__top">
+            <span class="m-shape"><i :class="icons[card.key]" aria-hidden="true" /></span>
+            <span class="eco-status">{{ currentLabels.status[index] }}</span>
+          </div>
+          <h3>{{ card.title }}</h3>
+          <p>{{ card.description }}</p>
+          <div class="eco-card__footer">
+            <span>{{ currentCopy.readMore }}</span><i class="ri-arrow-right-up-line" aria-hidden="true" />
+          </div>
         </a>
       </div>
       <p class="eco-note"><i class="ri-information-line" aria-hidden="true" /> {{ currentLabels.note }}</p>
     </section>
 
     <section class="eco-related" aria-labelledby="eco-related-title">
-      <div class="eco-section-heading"><div><p class="eco-section-index">GITHUB / MONICA-PASS</p><h2 id="eco-related-title">{{ relatedHeading[localeKey] }}</h2></div></div>
+      <div class="eco-section-heading"><h2 id="eco-related-title">{{ relatedHeading[localeKey] }}</h2></div>
       <div class="eco-related__links"><a v-for="project in relatedProjects" :key="project.url" :href="project.url" target="_blank" rel="noopener noreferrer">{{ project.name }} <i class="ri-arrow-right-up-line" aria-hidden="true" /></a></div>
     </section>
     <section class="eco-principles" aria-labelledby="eco-principles-title">
-      <div class="eco-section-heading"><div><p class="eco-section-index">02 / PRINCIPLES</p><h2 id="eco-principles-title">{{ currentLabels.principles }}</h2></div></div>
-      <div class="eco-principles__grid"><article v-for="(principle, index) in currentCopy.principles" :key="principle.title"><span class="eco-principles__number">0{{ index + 1 }}</span><h3>{{ principle.title }}</h3><p>{{ principle.description }}</p></article></div>
+      <div class="eco-section-heading"><div><h2 id="eco-principles-title">{{ currentLabels.principles }}</h2></div></div>
+      <div class="eco-principles__grid"><article v-for="(principle, index) in currentCopy.principles" :key="principle.title"><i :class="['ri-lock-2-line', 'ri-swap-line', 'ri-device-line'][index]" aria-hidden="true" /><h3>{{ principle.title }}</h3><p>{{ principle.description }}</p></article></div>
     </section>
   </section>
 </template>
 
 <style scoped>
-.eco { max-width: 1120px; margin: 16px auto 96px; color: var(--vp-c-text-1); }
-.eco h1, .eco h2, .eco h3, .eco p { margin: 0; padding: 0; border: 0; }
+.eco {
+  width: min(1180px, 94%);
+  margin: 24px auto 96px;
+  overflow-wrap: anywhere;
+}
+.eco :is(h1, h2, h3, p) { margin: 0; padding: 0; border: 0; }
 .eco a { text-decoration: none; }
-.eco-hero { display: grid; grid-template-columns: minmax(0, 1fr) 250px; min-height: 360px; border: 1px solid var(--vp-c-divider); border-radius: 8px; overflow: hidden; background: var(--vp-c-bg-soft); }
-.eco-hero__main { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: clamp(28px, 5vw, 58px); }
-.eco-eyebrow, .eco-section-index { color: var(--vp-c-brand-1); font-size: 12px; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
-.eco-eyebrow { display: flex; align-items: center; gap: 10px; }
-.eco-eyebrow__line { width: 24px; height: 2px; background: var(--vp-c-brand-1); }
-.eco-hero h1 { max-width: 17ch; margin-top: 20px; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.14; letter-spacing: -.035em; }
-.eco-hero__lead { max-width: 650px; margin-top: 20px !important; color: var(--vp-c-text-2); font-size: 16px; line-height: 1.8; }
-.eco-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-.eco-button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 44px; padding: 10px 16px; border: 1px solid transparent; border-radius: 8px; font-size: 14px; font-weight: 650; }
-.eco-button--primary { color: var(--vp-c-white); background: var(--vp-c-brand-3); }
-.eco-button--secondary { color: var(--vp-c-text-1); border-color: var(--vp-c-divider); background: var(--vp-c-bg); }
-.eco-hero__aside { display: flex; flex-direction: column; justify-content: space-between; padding: 28px; border-left: 1px solid var(--vp-c-divider); color: var(--vp-c-text-2); background: var(--vp-c-bg); }
-.eco-hero__aside-top, .eco-hero__aside-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
-.eco-hero__aside-bottom { font-size: 12px; letter-spacing: 0; }
-.eco-hero__aside-bottom i { color: var(--vp-c-brand-1); font-size: 21px; }
-.eco-hero__number { color: var(--vp-c-text-1); font-size: clamp(72px, 9vw, 110px); font-weight: 750; line-height: 1; letter-spacing: -.09em; }
-.eco-hero__number span { color: var(--vp-c-brand-1); }
-.eco-products, .eco-principles, .eco-related { margin-top: 76px; }
-.eco-related__links { display: flex; flex-wrap: wrap; gap: 10px; }
-.eco-related__links a { padding: 10px 14px; border: 1px solid var(--vp-c-divider); border-radius: 8px; color: var(--vp-c-brand-1); font-size: 14px; font-weight: 650; }
-.eco-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 26px; }
-.eco-section-heading h2 { margin-top: 10px; font-size: clamp(25px, 3vw, 34px); line-height: 1.3; letter-spacing: -.025em; }
-.eco-section-heading div > p:last-child:not(.eco-section-index) { margin-top: 9px; color: var(--vp-c-text-2); line-height: 1.7; }
-.eco-section-count, .eco-card__index, .eco-principles__number { color: var(--vp-c-text-3); font-family: var(--vp-font-family-mono); font-size: 12px; font-weight: 650; }
-.eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.eco-card { display: flex; flex-direction: column; min-width: 0; min-height: 270px; padding: 24px; border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg); color: var(--vp-c-text-1); }
-.eco-card__top, .eco-card__footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.eco-card__icon { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid var(--vp-c-divider); border-radius: 8px; color: var(--eco-card-accent); background: var(--vp-c-bg); font-size: 23px; }
-.eco-card__body { flex: 1; margin-top: 24px; }
-.eco-card__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--vp-c-text-2); font-size: 12px; font-weight: 650; }
-.eco-card__status { padding: 2px 7px; border-radius: 4px; color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); font-size: 11px; }
-.eco-card__status--paused { color: var(--vp-c-text-2); background: var(--vp-c-default-soft); }
-.eco-card h3 { margin-top: 10px; font-size: 20px; line-height: 1.35; overflow-wrap: anywhere; }
-.eco-card__body p { max-width: 540px; margin-top: 10px; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.7; }
-.eco-card__footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--vp-c-divider); color: var(--vp-c-brand-1); font-size: 13px; font-weight: 700; }
-.eco-card__footer i { font-size: 18px; }
-.eco-note { display: flex; gap: 7px; margin-top: 14px !important; color: var(--vp-c-text-3); font-size: 12px; line-height: 1.6; }
-.eco-principles__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--vp-c-divider); border-radius: 8px; background: var(--vp-c-bg-soft); }
-.eco-principles article { min-width: 0; padding: 25px; }
-.eco-principles article + article { border-left: 1px solid var(--vp-c-divider); }
-.eco-principles h3 { margin-top: 24px; font-size: 16px; }
-.eco-principles article p { margin-top: 9px; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.7; }
-.eco a:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
-@media (prefers-reduced-motion: no-preference) {
-  .eco-hero { animation: eco-appear .5s ease both; }
-  .eco-card { animation: eco-appear .45s ease both; animation-delay: var(--eco-delay); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-  .eco-button { transition: transform .2s ease, background-color .2s ease; }
-  .eco-card__icon, .eco-card__footer i { transition: transform .2s ease; }
-  @media (hover: hover) {
-    .eco-card:hover { transform: translateY(-4px); border-color: var(--eco-card-accent); box-shadow: 0 10px 24px var(--vp-c-default-soft); }
-    .eco-card:hover .eco-card__icon { transform: scale(1.06); }
-    .eco-card:hover .eco-card__footer i { transform: translate(3px, -3px); }
-    .eco-button:hover { transform: translateY(-2px); }
-  }
+.eco-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: center;
+  padding: var(--m-inset);
+  gap: 24px;
+  border-radius: var(--m-radius);
+  background: var(--m-surface);
 }
-@keyframes eco-appear { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-@media (max-width: 850px) { .eco-hero { grid-template-columns: minmax(0, 1fr) 180px; } .eco-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) {
-  .eco { min-width: 0; margin: 10px 16px 64px; }
-  .eco-hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
-  .eco-hero__main { min-width: 0; padding: 26px 20px; }
-  .eco-hero h1 { max-width: none; margin-top: 16px; font-size: clamp(28px, 8vw, 36px); line-height: 1.2; overflow-wrap: anywhere; }
-  .eco-hero__lead { margin-top: 14px !important; font-size: 14px; line-height: 1.7; }
-  .eco-actions { width: 100%; margin-top: 22px; }
-  .eco-button { flex: 1 1 auto; min-width: 0; text-align: center; }
-  .eco-hero__aside { flex-direction: row; align-items: center; gap: 16px; padding: 15px 20px; border-top: 1px solid var(--vp-c-divider); border-left: 0; }
-  .eco-hero__aside-top { display: none; }
-  .eco-hero__number { font-size: 40px; }
-  .eco-hero__aside-bottom { flex: 1; min-width: 0; }
-  .eco-products, .eco-principles, .eco-related { margin-top: 44px; }
-  .eco-section-heading { margin-bottom: 20px; }
-  .eco-section-heading h2 { font-size: 25px; overflow-wrap: anywhere; }
-  .eco-section-heading div > p:last-child:not(.eco-section-index) { font-size: 14px; }
-  .eco-grid, .eco-principles__grid { grid-template-columns: minmax(0, 1fr); }
-  .eco-grid { gap: 10px; }
-  .eco-card { display: grid; grid-template-columns: 42px minmax(0, 1fr); align-content: start; gap: 0 14px; min-height: 0; padding: 18px; }
-  .eco-card__top { align-self: start; flex-direction: column; gap: 12px; }
-  .eco-card__icon { width: 42px; height: 42px; font-size: 21px; }
-  .eco-card__body { min-width: 0; margin-top: 0; }
-  .eco-card h3 { margin-top: 8px; font-size: 18px; }
-  .eco-card__body p { margin-top: 7px; }
-  .eco-card__footer { grid-column: 2; margin-top: 16px; padding-top: 12px; }
-  .eco-principles article { padding: 20px; }
-  .eco-principles h3 { margin-top: 12px; }
-  .eco-principles article + article { border-top: 1px solid var(--vp-c-divider); border-left: 0; }
-  .eco-section-count { display: none; }
+.eco-eyebrow, .eco-section-index {
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+  font-size: 14px;
 }
-@media (max-width: 360px) {
-  .eco { margin-inline: 10px; }
-  .eco-actions { flex-direction: column; }
-  .eco-button { width: 100%; }
-  .eco-card { gap: 0 10px; padding: 16px; }
+.eco h1 {
+  font-size: clamp(36px, 4.2vw, 62px);
+  line-height: 1.14;
+  margin-block: 16px;
+  letter-spacing: -.045em;
+  font-weight: 750;
+  text-wrap: balance;
+  color: var(--m-on-primary-container);
+}
+.eco-hero__lead, .eco-card p, .eco-principles p, .eco-section-heading h2 + p {
+  line-height: 1.75;
+  color: var(--vp-c-text-2);
+}
+.eco-hero__lead { max-width: 55ch; }
+.eco-actions, .eco-related__links { display: flex; flex-wrap: wrap; gap: 10px; }
+.eco-actions { margin-top: 28px; }
+.eco-button, .eco-related__links a {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 13px 22px;
+  background: var(--m-primary-container);
+  color: var(--m-on-primary-container);
+  font-size: 15px;
+  font-weight: 650;
+  border-radius: var(--monica-cta-radius);
+  transition: border-radius var(--m-spring), scale var(--m-spring);
+}
+.eco-button--primary { color: var(--m-on-action); background: var(--m-action); }
+.eco-button:is(:hover,:focus-visible), .eco-related__links a:is(:hover,:focus-visible) { border-radius: 14px; }
+.eco-button:active, .eco-related__links a:active { scale: .96; }
+.eco-mosaic {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  align-items: center;
+  justify-items: center;
+  rotate: -9deg;
+  padding: 4%;
+}
+.eco-mosaic a { width: 100%; grid-column: span 2; border-radius: 50%; }
+.eco-mosaic .m-shape { width: 100%; font-size: clamp(26px, 4vw, 58px); vertical-align: middle; }
+.eco-mosaic .eco-windows, .eco-card:nth-child(3) { --shape-hover: var(--shape-sunny); }
+.eco-mosaic a:is(:hover, :focus-visible) .m-shape { rotate: 14deg; }
+.eco-mosaic .eco-windows .m-shape { background: var(--m-action); color: var(--m-on-action); }
+.eco-products, .eco-related, .eco-principles { margin-top: clamp(44px, 6vw, 84px); }
+.eco-section-heading { margin: 0 8px 22px; }
+.eco-section-heading h2 { margin-block: 8px; font-size: clamp(26px, 3vw, 38px); font-weight: 700; line-height: 1.24; letter-spacing: -.035em; }
+.eco-grid, .eco-principles__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.eco-card, .eco-principles article {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(22px, 2.4vw, 34px);
+  border-radius: 32px;
+  background: var(--m-surface);
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
+}
+.eco-card { background: color-mix(in srgb, var(--shape-fill, var(--m-primary-container)) 35%, var(--vp-c-bg)); }
+.eco-card:is(:hover,:focus-visible) { border-radius: 16px; background: color-mix(in srgb, var(--shape-fill, var(--m-primary-container)) 68%, var(--vp-c-bg)); }
+.eco-card__top, .eco-card__footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.eco-card__top .m-shape { width: 64px; font-size: 28px; }
+.eco-status { padding: 4px 12px; border-radius: 20px; background: var(--m-panel); font-size: 13px; }
+.eco h3 { margin-top: 12px; font-size: 22px; font-weight: 700; line-height: 1.3; }
+.eco-card p { flex: 1; font-size: 15px; }
+.eco-card__footer { margin-top: 14px; font-size: 14px; color: var(--vp-c-brand-1); font-weight: 650; }
+.eco-card__footer i { font-size: 22px; transition: rotate var(--m-spring); }
+.eco-card:hover .eco-card__footer i { rotate: 45deg; }
+.eco .eco-note { margin: 14px 8px; font-size: 13px; color: var(--vp-c-text-2); }
+.eco-principles__grid { gap: 4px; }
+.eco-principles article { border-radius: 8px; }
+.eco-principles article:first-child { border-radius: 32px 8px 8px 32px; }
+.eco-principles article:last-child { border-radius: 8px 32px 32px 8px; }
+.eco-principles article i { font-size: 32px; color: var(--vp-c-brand-1); }
+@media (max-width: 840px) {
+  .eco-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .eco-principles__grid { grid-template-columns: 1fr; }
+  .eco-principles article:first-child { border-radius: 32px 32px 8px 8px; }
+  .eco-principles article:last-child { border-radius: 8px 8px 32px 32px; }
+}
+@media (max-width: 640px) {
+  .eco-hero, .eco-grid { grid-template-columns: 1fr; }
+  .eco-mosaic { grid-template-columns: repeat(3, 1fr); width: min(90%, 280px); margin: auto; padding: 0; rotate: none; }
+  .eco-mosaic a { grid-column: auto; }
+  .eco-mosaic .m-shape { font-size: clamp(24px, 7vw, 36px); }
+  .eco-button { justify-content: center; flex: 1 1 auto; }
+  .eco-card__top .m-shape { width: 54px; }
 }
 </style>

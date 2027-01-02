@@ -1,6 +1,8 @@
 import { defineTeekConfig } from "vitepress-theme-teek/config";
 import { version } from "vitepress-theme-teek/es/version";
 
+export const excludedDocs = ["**/README.md", "**/README.en.md", "**/CLAUDE.md"];
+
 export const teekConfig = defineTeekConfig({
   teekHome: false, // 是否开启博客首页
   vpHome: true, // 是否隐藏 VP 首页
@@ -28,6 +30,7 @@ export const teekConfig = defineTeekConfig({
     },
   },
   vitePlugins: {
+    fileContentLoaderIgnore: excludedDocs,
     sidebarOption: {
       resolveRule: "rewrites",
       initItems: false,

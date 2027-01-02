@@ -1,251 +1,97 @@
 import type { DefaultTheme } from "vitepress";
 
-export type SidebarText = {
-  guide: string;
-  intro: string;
-  overview: string;
-  uiGallery: string;
-  uiDemo: string;
-  quickstart: string;
-  policies: string;
-  privacy: string;
-  terms: string;
-  reference: string;
-  catalogue: string;
-  commonDocs: string;
-  webdav: string;
-  storage: string;
-  autofill: string;
-  mdbx: string;
-  mdbxSpecs: string;
-  mdbxIndex: string;
-  mdbxAgent: string;
-  mdbxProduct: string;
-  mdbxStorage: string;
-  mdbxSecurity: string;
-  mdbxRoadmap: string;
-  mdbxSqlite: string;
-  mdbxTasks: string;
-  mdbxCompletion: string;
-  cli: string;
-  modelProxy: string;
-};
+const locales = ["root", "en", "ja", "ru", "vi"] as const;
+type Locale = typeof locales[number];
+type Labels = [string, string, string, string, string];
 
-const localizedPath = (locale: string, path: string) => `/${locale ? `${locale}/` : ""}${path}`;
-
-export const createSidebar = (locale: string, text: SidebarText): DefaultTheme.Sidebar => ({
-  [localizedPath(locale, "guide/")]: [
+// Labels follow the order in locales. Both URL families use the same Wiki navigation.
+function createSidebar(locale: Locale): DefaultTheme.Sidebar {
+  const index = locales.indexOf(locale);
+  const prefix = locale === "root" ? "/" : `/${locale}/`;
+  const page = (path: string, labels: Labels) => ({ text: labels[index], link: prefix + path });
+  const groups: DefaultTheme.SidebarItem[] = [
+    page("reference/catalogue", ["Monica 用户 Wiki", "Monica User Wiki", "Monica ユーザー Wiki", "Вики Monica", "Wiki người dùng Monica"]),
+    page("reference/library", ["专题资料库", "Reference library", "詳しい資料", "Библиотека материалов", "Thư viện tài liệu"]),
     {
-      text: text.guide,
+      text: ["开始使用", "Get started", "はじめに", "Начало работы", "Bắt đầu"][index],
+      collapsed: false,
       items: [
-        { text: text.intro, link: localizedPath(locale, "guide/intro") },
-        { text: text.overview, link: localizedPath(locale, "guide/overview") },
-        { text: text.quickstart, link: localizedPath(locale, "guide/quickstart") },
+        page("guide/intro", ["项目介绍", "Project introduction", "プロジェクト紹介", "О проекте", "Giới thiệu dự án"]),
+        page("guide/quickstart", ["首次安装", "First steps", "初期設定", "Первый запуск", "Thiết lập lần đầu"]),
+        page("guide/ui-gallery", ["互动演示", "Interactive demo", "操作デモ", "Демонстрация", "Bản trình diễn"]),
       ],
     },
     {
-      text: text.uiGallery,
-      collapsible: true,
-      items: [{ text: text.uiDemo, link: localizedPath(locale, "guide/ui-gallery") }],
-    },
-    {
-      text: text.policies,
+      text: ["日常使用", "Everyday tasks", "日常の操作", "Каждый день", "Sử dụng hằng ngày"][index],
+      collapsed: false,
       items: [
-        { text: text.privacy, link: localizedPath(locale, "guide/privacy") },
-        { text: text.terms, link: localizedPath(locale, "guide/terms") },
-      ],
-    },
-  ],
-  [localizedPath(locale, "reference/")]: [
-    {
-      text: text.reference,
-      items: [{ text: text.catalogue, link: localizedPath(locale, "reference/catalogue") }],
-    },
-    {
-      text: text.commonDocs,
-      items: [
-        { text: text.webdav, link: localizedPath(locale, "reference/webdav-backup-specification") },
-        { text: text.storage, link: localizedPath(locale, "reference/android-storage-security") },
-        { text: text.autofill, link: localizedPath(locale, "reference/autofill") },
+        page("guide/overview", ["条目与回收站", "Entries and trash", "項目とごみ箱", "Записи и корзина", "Mục và thùng rác"]),
+        page("guide/otp", ["OTP 验证器", "OTP authenticators", "OTP 認証", "Коды OTP", "Mã OTP"]),
+        page("guide/keys", ["生成器与密钥", "Generator and keys", "生成器と鍵", "Генератор и ключи", "Trình tạo và khóa"]),
       ],
     },
     {
-      text: text.mdbx,
+      text: ["自动填充", "Autofill", "自動入力", "Автозаполнение", "Tự động điền"][index],
+      collapsed: false,
       items: [
-        { text: text.mdbxSpecs, link: localizedPath(locale, "reference/mdbx-specs") },
-        { text: text.mdbxIndex, link: localizedPath(locale, "reference/mdbx-spec-index") },
-        { text: text.mdbxAgent, link: localizedPath(locale, "reference/mdbx-agent-rules") },
-        { text: text.mdbxProduct, link: localizedPath(locale, "reference/mdbx-product-spec") },
-        { text: text.mdbxStorage, link: localizedPath(locale, "reference/mdbx-storage-sync-spec") },
-        { text: text.mdbxSecurity, link: localizedPath(locale, "reference/mdbx-security-spec") },
-        { text: text.mdbxRoadmap, link: localizedPath(locale, "reference/mdbx-roadmap-acceptance") },
-        { text: text.mdbxSqlite, link: localizedPath(locale, "reference/mdbx-sqlite-schema-v1") },
-        { text: text.mdbxTasks, link: localizedPath(locale, "reference/mdbx-task-breakdown") },
-        { text: text.mdbxCompletion, link: localizedPath(locale, "reference/mdbx-implementation-completion-plan") },
-        { text: text.cli, link: localizedPath(locale, "reference/monica-pass-cli-development") },
-        { text: text.modelProxy, link: localizedPath(locale, "reference/monica-cli-model-proxy") },
+        page("reference/autofill", ["设置与排障", "Setup and troubleshooting", "設定と問題の解決", "Настройка и сбои", "Thiết lập và xử lý lỗi"]),
       ],
     },
-  ],
-});
-
-const sidebarText: Record<"root" | "en" | "ja" | "ru" | "vi", SidebarText> = {
-  root: {
-    guide: "指南",
-    intro: "项目介绍",
-    overview: "界面介绍",
-    uiGallery: "界面速览",
-    uiDemo: "互动演示",
-    quickstart: "快速开始",
-    policies: "政策与条款",
-    privacy: "隐私权政策",
-    terms: "应用服务条款",
-    reference: "文档",
-    catalogue: "文档地图",
-    commonDocs: "相关文档",
-    webdav: "WebDAV 备份格式规范",
-    storage: "本地存储与加密技术文档",
-    autofill: "自动填充与保底机制",
-    mdbx: "Mdbx 相关",
-    mdbxSpecs: "MDBX 规范文档导航",
-    mdbxIndex: "MDBX 规范索引",
-    mdbxAgent: "MDBX 执行模型规则",
-    mdbxProduct: "MDBX 产品规范",
-    mdbxStorage: "MDBX 存储与同步规范",
-    mdbxSecurity: "MDBX 安全规范",
-    mdbxRoadmap: "MDBX 路线图与验收规范",
-    mdbxSqlite: "MDBX SQLite 初版 Schema 规范",
-    mdbxTasks: "MDBX 低端模型任务拆分清单",
-    mdbxCompletion: "MDBX 实现补完计划",
-    cli: "Monica Pass CLI 开发文档",
-    modelProxy: "Android API Key 与模型中转",
-  },
-  en: {
-    guide: "Guide",
-    intro: "Project Introduction",
-    overview: "Interface Overview",
-    uiGallery: "UI Gallery",
-    uiDemo: "Interactive demo",
-    quickstart: "Quick Start",
-    policies: "Policies & Terms",
-    privacy: "Privacy Policy",
-    terms: "Terms of Service",
-    reference: "Docs",
-    catalogue: "Documentation Map",
-    commonDocs: "Related Docs",
-    webdav: "WebDAV Backup Format Specification",
-    storage: "Local Storage & Encryption Tech Doc",
-    autofill: "Autofill Modes & Fallback Mechanics",
-    mdbx: "MDBX Specifications",
-    mdbxSpecs: "MDBX Spec Navigation",
-    mdbxIndex: "MDBX Spec Index",
-    mdbxAgent: "MDBX Agent Rules",
-    mdbxProduct: "MDBX Product Spec",
-    mdbxStorage: "MDBX Storage & Sync Spec",
-    mdbxSecurity: "MDBX Security Spec",
-    mdbxRoadmap: "MDBX Roadmap & Acceptance Spec",
-    mdbxSqlite: "MDBX SQLite Schema v1",
-    mdbxTasks: "MDBX Task Breakdown",
-    mdbxCompletion: "MDBX Implementation Completion Plan",
-    cli: "Monica Pass CLI Development",
-    modelProxy: "Android API Keys and the local model proxy",
-  },
-  ja: {
-    guide: "ガイド",
-    intro: "プロジェクト紹介",
-    overview: "機能総覧",
-    uiGallery: "UI ギャラリー",
-    uiDemo: "インタラクティブ演示",
-    quickstart: "クイックスタート",
-    policies: "ポリシーと規約",
-    privacy: "プライバシーポリシー",
-    terms: "利用規約",
-    reference: "ドキュメント",
-    catalogue: "ドキュメントマップ",
-    commonDocs: "関連ドキュメント",
-    webdav: "WebDAV バックアップ形式仕様",
-    storage: "ローカル保存と暗号化技術ドキュメント",
-    autofill: "自動入力モードとフォールバック",
-    mdbx: "MDBX 仕様",
-    mdbxSpecs: "MDBX 仕様ナビゲーション",
-    mdbxIndex: "MDBX 仕様インデックス",
-    mdbxAgent: "MDBX Agent ルール",
-    mdbxProduct: "MDBX 製品仕様",
-    mdbxStorage: "MDBX 保存・同期仕様",
-    mdbxSecurity: "MDBX セキュリティ仕様",
-    mdbxRoadmap: "MDBX ロードマップと受け入れ基準",
-    mdbxSqlite: "MDBX SQLite Schema v1",
-    mdbxTasks: "MDBX タスク分解",
-    mdbxCompletion: "MDBX 実装補完計画",
-    cli: "Monica Pass CLI 開発文書",
-    modelProxy: "Android API Key とローカルモデルプロキシ",
-  },
-  ru: {
-    guide: "Руководство",
-    intro: "О проекте",
-    overview: "Обзор интерфейса",
-    uiGallery: "Обзор интерфейса (демо)",
-    uiDemo: "Интерактивное демо",
-    quickstart: "Быстрый старт",
-    policies: "Политики и условия",
-    privacy: "Политика конфиденциальности",
-    terms: "Условия использования",
-    reference: "Документация",
-    catalogue: "Карта документации",
-    commonDocs: "Общие технические документы",
-    webdav: "Спецификация резервного копирования WebDAV",
-    storage: "Локальное хранение и шифрование",
-    autofill: "Автозаполнение и резервные механизмы",
-    mdbx: "Спецификации MDBX",
-    mdbxSpecs: "Навигация по спецификациям MDBX",
-    mdbxIndex: "Индекс спецификаций MDBX",
-    mdbxAgent: "Правила исполнения MDBX Agent",
-    mdbxProduct: "Спецификация продукта MDBX",
-    mdbxStorage: "Хранение и синхронизация MDBX",
-    mdbxSecurity: "Безопасность MDBX",
-    mdbxRoadmap: "Дорожная карта MDBX",
-    mdbxSqlite: "MDBX SQLite Schema v1",
-    mdbxTasks: "Декомпозиция задач MDBX",
-    mdbxCompletion: "План завершения MDBX",
-    cli: "Разработка Monica Pass CLI",
-    modelProxy: "Ключи Android и локальный прокси моделей",
-  },
-  vi: {
-    guide: "Hướng dẫn",
-    intro: "Giới thiệu dự án",
-    overview: "Tổng quan giao diện",
-    uiGallery: "Trang giới thiệu UI",
-    uiDemo: "Bản trình diễn tương tác",
-    quickstart: "Khởi động nhanh",
-    policies: "Chính sách & Điều khoản",
-    privacy: "Chính sách quyền riêng tư",
-    terms: "Điều khoản dịch vụ",
-    reference: "Tài liệu",
-    catalogue: "Bản đồ tài liệu",
-    commonDocs: "Tài liệu kỹ thuật chung",
-    webdav: "Đặc tả sao lưu WebDAV",
-    storage: "Lưu trữ cục bộ & mã hóa",
-    autofill: "Tự điền và dự phòng",
-    mdbx: "Bộ đặc tả MDBX",
-    mdbxSpecs: "Điều hướng đặc tả MDBX",
-    mdbxIndex: "Chỉ mục đặc tả MDBX",
-    mdbxAgent: "Quy tắc thực thi MDBX Agent",
-    mdbxProduct: "Đặc tả sản phẩm MDBX",
-    mdbxStorage: "Lưu trữ & đồng bộ MDBX",
-    mdbxSecurity: "Bảo mật MDBX",
-    mdbxRoadmap: "Lộ trình MDBX",
-    mdbxSqlite: "MDBX SQLite Schema v1",
-    mdbxTasks: "Phân rã tác vụ MDBX",
-    mdbxCompletion: "Kế hoạch hoàn thiện MDBX",
-    cli: "Phát triển Monica Pass CLI",
-    modelProxy: "API Key Android và proxy mô hình cục bộ",
-  },
-};
+    {
+      text: ["数据库管理", "Vault management", "データベース管理", "Управление базами", "Quản lý cơ sở dữ liệu"][index],
+      collapsed: false,
+      items: [
+        page("guide/databases", ["版本与选库", "Editions and vaults", "配布版とデータベース", "Редакции и базы", "Phiên bản và kho"]),
+        page("guide/bitwarden", ["Bitwarden / Vaultwarden", "Bitwarden / Vaultwarden", "Bitwarden / Vaultwarden", "Bitwarden / Vaultwarden", "Bitwarden / Vaultwarden"]),
+        page("guide/kdbx", ["比较与合并 KDBX", "Compare KDBX files", "KDBX の比較", "Сравнение KDBX", "So sánh KDBX"]),
+      ],
+    },
+    {
+      text: ["备份与同步", "Backup and sync", "バックアップと同期", "Копии и синхронизация", "Sao lưu và đồng bộ"][index],
+      collapsed: false,
+      items: [
+        page("guide/backup", ["备份与换机", "Moving to a new phone", "バックアップと移行", "Перенос данных", "Đổi điện thoại"]),
+        page("guide/sync-options", ["备份还是同步？", "Backup or sync?", "バックアップと同期の選択", "Копия или синхронизация?", "Sao lưu hay đồng bộ?"]),
+        page("guide/nearby", ["附近设备", "Nearby devices", "近くの端末", "Устройства рядом", "Thiết bị ở gần"]),
+        page("guide/webrtc", ["WebRTC", "WebRTC", "WebRTC", "WebRTC", "WebRTC"]),
+        page("reference/webrtc-deployment", ["WebRTC 服务器部署", "WebRTC deployment", "WebRTC サーバー構築", "Сервер WebRTC", "Máy chủ WebRTC"]),
+        page("reference/webdav-backup-specification", ["WebDAV 备份", "WebDAV backups", "WebDAV バックアップ", "Копии WebDAV", "Sao lưu WebDAV"]),
+      ],
+    },
+    {
+      text: ["安全与隐私", "Security and privacy", "セキュリティとプライバシー", "Безопасность и приватность", "Bảo mật và quyền riêng tư"][index],
+      collapsed: true,
+      items: [
+        page("reference/android-storage-security", ["主密码与恢复保护", "Master password", "マスターパスワード", "Мастер-пароль", "Mật khẩu chính"]),
+        page("guide/passkeys", ["通行密钥与 PRF", "Passkeys and PRF", "パスキーと PRF", "Ключи доступа и PRF", "Passkey và PRF"]),
+        page("guide/privacy", ["隐私政策", "Privacy policy", "プライバシーポリシー", "Конфиденциальность", "Chính sách riêng tư"]),
+        page("guide/terms", ["服务条款", "Terms of service", "利用規約", "Условия использования", "Điều khoản sử dụng"]),
+      ],
+    },
+    {
+      text: ["故障恢复", "Recovery", "トラブル時の復旧", "Восстановление", "Khắc phục sự cố"][index],
+      collapsed: true,
+      items: [
+        page("guide/recovery", ["Root 与 Keystore", "Root and Keystore", "Root と Keystore", "Root и Keystore", "Root và Keystore"]),
+      ],
+    },
+    {
+      text: ["开发者中心", "Developer center", "開発者向け", "Разработчикам", "Dành cho nhà phát triển"][index],
+      collapsed: true,
+      items: [
+        page("reference/mdbx-specs", ["MDBX 与数据格式", "MDBX and data formats", "MDBX とデータ形式", "MDBX и форматы данных", "MDBX và định dạng dữ liệu"]),
+        page("reference/monica-cli-installation", ["安装 Monica CLI", "Install Monica CLI", "Monica CLI の導入", "Установка Monica CLI", "Cài Monica CLI"]),
+        page("reference/monica-cli-model-proxy", ["本地模型中转", "Local model proxy", "ローカルモデルプロキシ", "Локальный прокси моделей", "Proxy mô hình cục bộ"]),
+      ],
+    },
+  ];
+  return { [prefix + "guide/"]: groups, [prefix + "reference/"]: groups };
+}
 
 export const sidebars = {
-  root: createSidebar("", sidebarText.root),
-  en: createSidebar("en", sidebarText.en),
-  ja: createSidebar("ja", sidebarText.ja),
-  ru: createSidebar("ru", sidebarText.ru),
-  vi: createSidebar("vi", sidebarText.vi),
+  root: createSidebar("root"),
+  en: createSidebar("en"),
+  ja: createSidebar("ja"),
+  ru: createSidebar("ru"),
+  vi: createSidebar("vi"),
 };

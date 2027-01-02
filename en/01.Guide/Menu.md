@@ -1,10 +1,12 @@
 ---
-title: Guide
-date: 2025-05-01 23:00:00
-permalink: /guide
-layout: page
-catalogue: true
-path: en/01.Guide
-sidebar: false
+title: "Guide"
+permalink: /en/01.Guide/Menu
 article: false
+search: false
+navbar: false
+sidebar: false
 ---
+
+# Guide
+
+[Monica User Wiki](/en/reference/catalogue) · [First install and first login](/en/guide/quickstart)

@@ -1,211 +1,24 @@
 ---
-title: Android 版 介绍
-date: 2025-06-01 23:00:00
+title: "Monica for Android"
 permalink: /ecosystem/AndroidReadme
+article: false
 ---
 
 # Monica for Android
 
-> Monica 的本地密码库 Android 客户端  
-> Android 8.0+ · Jetpack Compose · MDBX / Bitwarden / KeePass · AutoFill · TOTP · WebDAV
+从 Android 8.0 起可在本机管理密码、验证器和笔记。第一次使用先选安装渠道，已有数据库请先备份。
 
-::: navCard
-```yaml
-- name: Monica for Android
-  desc: 本地优先的 Android 密码库客户端
-  link: https://github.com/Monica-Pass/Monica
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: 仓库
-  badgeType: tip
-```
-:::
+[1.0.335 · -02.APK](https://github.com/Monica-Pass/Monica/releases/tag/V1.0.335-26121712-02) · [F-Droid 1.0.335](https://github.com/Monica-Pass/Monica-Fdroid/releases/tag/v1.0.335)
 
-[![Release](https://img.shields.io/github/v/release/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
+## 开始使用
 
-[![Downloads](https://img.shields.io/github/downloads/Monica-Pass/Monica/total?style=flat-square)](https://github.com/Monica-Pass/Monica/releases)
+- [首次安装与第一条密码](/guide/quickstart)
+- [选择版本与数据库](/guide/databases)
+- [自动填充、键盘与浏览器排障](/reference/autofill)
+- [换机前的加密备份与恢复演练](/guide/backup)
+- [备份还是同步？](/guide/sync-options)
 
-[![Last Commit](https://img.shields.io/github/last-commit/Monica-Pass/Monica?style=flat-square)](https://github.com/Monica-Pass/Monica/commits)
-
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](https://github.com/Monica-Pass/Monica/blob/main/LICENSE)
-
-::: note 摘要
-Monica for Android 是 Monica 密码库生态中的原生 Android 客户端，采用 <mark>本地优先</mark> 的设计理念，专注于在 Android 手机上提供安全、可控、可恢复的密码管理体验。 ✨
-
-主要特性：`本地 Vault`、`Bitwarden 聚合`、`KeePass 兼容`、`AutoFill`、`TOTP`、`WebDAV`。
-:::
-
-Monica for Android 是聚合 **Bitwarden** 与 **KeePass** 的本地密码库（Local Vault）。它以本地存储优先为核心，帮助你在 Android 手机上统一管理账号密码、2FA、私密笔记与敏感附件，同时支持可选的 WebDAV 备份恢复与跨平台数据同步。
-
-项目当前以 **本地优先、Bitwarden 兼容、KeePass 聚合、MDBX 全面化、Android 8.0+** 为核心路线，重点围绕本地加密保险库、原生 AutoFill、TOTP、生物识别、Passkey、WebDAV 备份恢复以及多类型条目管理展开。
-
----
-
-## 适合谁使用 ✅
-
-Monica for Android 适合以下用户：
-
-- 希望使用**本地优先**方案管理密码，不愿将核心凭据托管给第三方云服务。
-- 既使用 Bitwarden，也维护 KeePass (`.kdbx`) 数据，需要统一入口管理。
-- 需要在 Android 日常使用中完成 AutoFill 自动填充、生物识别解锁、TOTP 管理。
-- 希望通过自有 WebDAV 基础设施实现离线或低延迟的跨设备数据备份与恢复。
-
-
-## 当前功能 🎯
-
-### 本地 Vault
-
-- 支持创建、打开、锁定本地加密保险库
-- 采用本地优先策略，降低对外部服务的依赖
-- 支持 MDBX 与传统加密数据库格式
-
-### 多生态聚合
-
-- **Bitwarden 兼容**：支持 Bitwarden API 同步、导入导出、账户关联
-- **KeePass 兼容**：原生支持 `.kdbx` 文件读写与导入迁移
-- **MDBX 本地格式**：Monica 自研的嵌套加密数据库格式，支持版本历史与冲突检测
-
-### 多类型条目管理
-
-- 支持登录项、安全笔记、银行卡、身份证件、TOTP 等基础 CRUD
-- 每条目支持附件存储
-- 支持收藏、标签、文件夹分类
-
-### 收藏与搜索
-
-- 支持收藏优先视图
-- 支持按标题、域名、标签快速检索
-- 支持全文搜索
-
-### TOTP 与二次验证
-
-- 支持 `otpauth://` URI 导入
-- 支持二维码导入（通过相机或图库）
-- 支持验证码生成与实时刷新
-
-### Android 原生集成
-
-- **自动填充（AutoFill）**：系统级密码填充能力，兼容大多数应用与浏览器
-- **生物识别**：Face ID / 指纹解锁，基于 BiometricPrompt 集成
-- **Passkey / Credential Provider**：Android 14+ 通行密钥支持
-- **后台备份**：WorkManager 定时 WebDAV 自动备份
-
-### WebDAV 备份恢复
-
-- 支持上传、下载、完整性校验（SHA-256）
-- 支持恢复预览与版本选择
-- 支持恢复前验证
-
-
-## 当前状态 ⚡
-
-- 项目处于活跃开发与持续维护阶段
-- Android 8.0 - 15 设备广泛支持；某些新特性（如 Passkey）需要 Android 14+
-
-
-## 开发信息 👨‍💻
-
-### 技术架构
-
-```
-UI 层 (Compose)
-    ↓
-ViewModel / ViewModel State
-    ↓
-Repository Pattern
-    ↓
-Room Database + Keystore + Biometric
-    ↓
-Bitwarden API / KeePass Library / MDBX FFI
-    ↓
-WebDAV / Encryption / Security
-```
-
-### 核心技术栈 ⚙️
-
-- **UI 框架**：<mark>Jetpack Compose</mark> + Material 3 + Navigation Compose
-- **数据层**：Room（SQLite ORM）+ DAO + Repository
-- **状态管理**：ViewModel + Kotlin Flow + DataStore Preferences
-- **依赖注入**：Koin（应用启动于 `MonicaApplication`）
-- **安全能力**：Android Keystore、EncryptedSharedPreferences、BiometricPrompt
-- **后台任务**：WorkManager（`AutoBackupWorker` 用于自动 WebDAV 备份）
-- **网络与协议**：Retrofit + OkHttp（Bitwarden API）、kotpass（KeePass）、sardine-android（WebDAV）
-- **异步框架**：Coroutines + Flow
-- **扫描与识别**：CameraX + ML Kit（二维码）、Credentials API（Passkey）
-
-### 项目分层（代码结构） 📁
-
-- `takagi/ru/monica/ui`：Compose 页面与组件
-- `takagi/ru/monica/data`：Room 实体、DAO、数据库迁移
-- `takagi/ru/monica/repository`：数据访问封装与聚合
-- `takagi/ru/monica/security`：加密、密钥与鉴权
-- `takagi/ru/monica/bitwarden`：Bitwarden API、加密、同步、ViewModel
-- `takagi/ru/monica/autofill_ng`：AutoFill 服务与流程
-- `takagi/ru/monica/passkey`：Android 14+ Credential Provider 集成
-- `takagi/ru/monica/workers`：后台任务（如自动 WebDAV 备份）
-
-### 安全与数据保护
-
-- 本地敏感字段使用 AES-256-GCM。Room 数据库采用字段加密，标题、网址、用户名等元数据不保证全部加密；这不是整库加密。
-- 本地主密码校验与 MDK 密码包装密钥使用 PBKDF2-HMAC-SHA256／600,000 次。无 KDF 元数据的历史 100,000 次凭据在原密码验证成功后升级，保留原 MDK 与记录密文；本地 Argon2id 标记和未知参数拒绝读取。Bitwarden、KDBX、MDBX 的格式与 KDF 分别处理。
-- 便携加密 ZIP：兼容 V1 使用 PBKDF2-HMAC-SHA256／100,000 次，增强 V2 使用 600,000 次，两者均使用 AES-256-GCM。V1 为默认，V2 需选择；CSV 是明文。保留独立备份及其密码，并实际验证恢复。
-- Android Keystore 保护相应本地密钥材料，硬件支持取决于设备。解锁后的进程需要处理明文；不能承诺 Root、系统注入或受控设备仍然安全。
-- 本地使用无需云账号，但应用声明网络权限。除配置的同步、备份与更新外，网站图标可向 Google S2 发送域名，泄露检查向 Pwned Passwords 发送 SHA-1 摘要前 5 位；显示页面或自动任务也可能联网。
-- 密钥环境异常时先保留原数据；原主密码和有效恢复材料可能恢复原 MDK。忘记密码的安全问题找回另需本次系统锁屏凭据验证（Android 11+）及可读的原密钥包裹。两条路径都不能补造永久丢失的密钥。
-
-### 构建
-
-构建使用 JDK 17 和仓库 Gradle Wrapper；SDK、插件与依赖版本以 Android 工程的 `app/build.gradle`、`build.gradle` 和 `gradle/wrapper/gradle-wrapper.properties` 为准。
-
-### 快速构建命令
-
-构建调试 APK：
-
-```bash
-./gradlew :app:assembleDebug
-```
-
-运行单元测试：
-
-```bash
-./gradlew test
-```
-
-运行 Android 仪表测试（需连接设备或启动模拟器）：
-
-```bash
-./gradlew connectedAndroidTest
-```
-
----
-
-## 路线图 🚦
-
-### 稳定版重点
-
-- MDBX 本地 Vault 核心能力
-- Bitwarden 兼容导入/同步
-- KeePass `.kdbx` 读写
-- 多类型条目管理
-- Android AutoFill 支持
-- TOTP 与二维码
-- WebDAV 备份恢复
-
-### 持续推进
-
-- 生物识别体验深化（Face / 指纹）
-- Passkey 真机验收（Android 14+）
-- 离线搜索性能优化
-- MDBX 全面迁移与兼容
-
-### 后续能力
-
-- 更多云服务同步（OneDrive、Google Drive 等）
-- 浏览器插件联动
-- iOS 版本数据同步
-- 高级加密与安全审计
-- Widget 与快速访问
-
----
+[Monica for Android · GitHub](https://github.com/Monica-Pass/Monica) · [Monica 用户 Wiki](/reference/catalogue)
 
 ## 致谢 🙏
 
@@ -228,7 +41,7 @@ Monica 的设计、兼容性适配与部分功能方向，受到了以下优秀�
 
 Copyright (c) 2025 JoyinJoester
 
-Monica for Android 基于 [GNU General Public License v3.0](https://github.com/Monica-Pass/Monica/blob/main/LICENSE) 开源发布。
+Monica for Android 基于 [GNU General Public License v3.0](/reference/Monica-LICENSE.txt) 开源发布。
 
 ## 第三方图标标注
 

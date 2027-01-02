@@ -26,7 +26,6 @@ const { lang } = useData();
 
 const localeText = {
   zh: {
-    kicker: "归档",
     title: "文档归档",
     description: "按更新时间浏览所有已发布文档，并优先展示最近更新。",
     statsLabel: "归档统计",
@@ -41,7 +40,6 @@ const localeText = {
     untitled: "未命名文档",
   },
   en: {
-    kicker: "Archives",
     title: "Documentation Archive",
     description: "Browse all published documentation by update time, with recent changes surfaced first.",
     statsLabel: "Archive statistics",
@@ -56,7 +54,6 @@ const localeText = {
     untitled: "Untitled",
   },
   ja: {
-    kicker: "アーカイブ",
     title: "ドキュメントアーカイブ",
     description: "公開済みドキュメントを更新日時順に確認し、最近の更新を先に表示します。",
     statsLabel: "アーカイブ統計",
@@ -71,7 +68,6 @@ const localeText = {
     untitled: "無題",
   },
   vi: {
-    kicker: "Lưu trữ",
     title: "Kho tài liệu",
     description: "Duyệt toàn bộ tài liệu đã xuất bản theo thời gian cập nhật, ưu tiên các thay đổi mới nhất.",
     statsLabel: "Thống kê lưu trữ",
@@ -86,7 +82,6 @@ const localeText = {
     untitled: "Chưa có tiêu đề",
   },
   ru: {
-    kicker: "Архив",
     title: "Архив документации",
     description: "Просматривайте опубликованную документацию по времени обновления, начиная с последних изменений.",
     statsLabel: "Статистика архива",
@@ -184,23 +179,25 @@ function formatShortDate(value?: string) {
 
 <template>
   <section class="archives-dashboard" aria-labelledby="archives-dashboard-title">
-    <header class="archives-dashboard__hero">
-      <div>
-        <span class="archives-dashboard__kicker">{{ text.kicker }}</span>
+    <header class="section-hero archives-dashboard__hero">
+      <div class="section-heading">
         <h1 id="archives-dashboard-title">{{ text.title }}</h1>
         <p>{{ text.description }}</p>
       </div>
 
       <div class="archives-dashboard__stats" :aria-label="text.statsLabel">
-        <div>
+        <div class="tone-mint">
+          <i class="m-shape ri-file-text-line" aria-hidden="true" />
           <strong>{{ totalDocs }}</strong>
           <span>{{ text.documents }}</span>
         </div>
-        <div>
+        <div class="tone-yellow">
+          <i class="m-shape ri-calendar-2-line" aria-hidden="true" />
           <strong>{{ yearCount }}</strong>
           <span>{{ text.years }}</span>
         </div>
-        <div>
+        <div class="tone-peach">
+          <i class="m-shape ri-history-line" aria-hidden="true" />
           <strong>{{ formatDate(latestDate) }}</strong>
           <span>{{ text.latestUpdate }}</span>
         </div>
@@ -225,7 +222,7 @@ function formatShortDate(value?: string) {
 
         <section v-for="group in yearGroups" :key="group.year" class="archives-year">
           <div class="archives-year__header">
-            <h3>{{ group.year }}</h3>
+            <h3><i class="ri-calendar-2-line" aria-hidden="true" /> {{ group.year }}</h3>
             <span>{{ group.count }} {{ text.documentsUnit }}</span>
           </div>
 
@@ -259,73 +256,30 @@ function formatShortDate(value?: string) {
   width: min(100%, 1120px);
 }
 
-.archives-dashboard__hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 22px;
-  align-items: end;
-  margin-bottom: 18px;
-  padding: 24px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: linear-gradient(135deg, var(--vp-c-bg-soft), var(--vp-c-bg));
-}
-
-.archives-dashboard__kicker {
-  display: block;
-  margin-bottom: 8px;
-  color: var(--vp-c-brand-1);
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 1;
-  text-transform: uppercase;
-}
-
-.archives-dashboard__hero h1 {
-  margin: 0;
-  border: 0;
-  padding: 0;
-  font-size: 30px;
-  line-height: 1.2;
-}
-
-.archives-dashboard__hero p {
-  margin: 10px 0 0;
-  max-width: 620px;
-  color: var(--vp-c-text-2);
-  font-size: 14px;
-  line-height: 1.7;
-}
-
+.archives-dashboard__hero { margin-bottom: 16px; }
+.archives-dashboard__hero p { margin-top: 10px; color: var(--vp-c-text-2); }
 .archives-dashboard__stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(92px, 1fr));
-  gap: 10px;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  gap: 5px;
 }
-
 .archives-dashboard__stats div {
-  padding: 12px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg);
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  padding: 16px;
+  border-radius: 9px;
+  background: var(--m-panel);
+  overflow-wrap: anywhere;
 }
-
-.archives-dashboard__stats strong,
-.archives-dashboard__stats span {
-  display: block;
-}
-
-.archives-dashboard__stats strong {
-  color: var(--vp-c-text-1);
-  font-size: 18px;
-  line-height: 1.3;
-}
-
-.archives-dashboard__stats span {
-  margin-top: 2px;
-  color: var(--vp-c-text-3);
-  font-size: 12px;
-}
+.archives-dashboard__stats div:first-child { border-radius: 30px 9px 9px 30px; }
+.archives-dashboard__stats div:last-child { border-radius: 9px 30px 30px 9px; }
+.archives-dashboard__stats .m-shape { width: 42px; font-size: 21px; margin-bottom: 10px; }
+.archives-dashboard__stats .tone-yellow { --shape: var(--shape-sunny); }
+.archives-dashboard__stats .tone-peach { --shape: var(--shape-clover); }
+.archives-dashboard__stats div:hover .m-shape { clip-path: var(--shape-pillow); rotate: -12deg; }
+.archives-dashboard__stats strong { font-size: clamp(18px, 1.8vw, 24px); line-height: 1.3; }
+.archives-dashboard__stats span { color: var(--vp-c-text-2); font-size: 13px; }
 
 .archives-dashboard__grid {
   display: grid;
@@ -336,9 +290,8 @@ function formatShortDate(value?: string) {
 
 .archives-dashboard__latest,
 .archives-dashboard__timeline {
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg-soft);
+  border-radius: 32px;
+  background: var(--m-surface);
 }
 
 .archives-dashboard__latest {
@@ -352,23 +305,29 @@ function formatShortDate(value?: string) {
   margin: 0;
   border: 0;
   padding: 0;
-  font-size: 16px;
+  font-size: 20px;
   line-height: 1.4;
+  padding: 6px 8px 12px;
 }
 
 .archives-latest-item {
   display: block;
-  margin-top: 10px;
-  padding: 10px;
-  border: 1px solid transparent;
+  margin-top: 5px;
+  padding: 12px 16px;
   border-radius: 8px;
   color: var(--vp-c-text-1);
   background: var(--vp-c-bg);
   text-decoration: none;
 }
 
-.archives-latest-item:hover {
-  border-color: var(--vp-c-brand-1);
+.archives-latest-item:first-of-type { border-radius: 20px 20px 8px 8px; }
+.archives-latest-item:last-of-type { border-radius: 8px 8px 20px 20px; }
+.archives-latest-item, .archives-doc {
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
+}
+.archives-latest-item:is(:hover, :focus-visible), .archives-doc:is(:hover, :focus-visible) {
+  background: var(--m-primary-container);
+  border-radius: 20px;
 }
 
 .archives-latest-item span,
@@ -438,8 +397,7 @@ function formatShortDate(value?: string) {
 
 .archives-month {
   padding: 12px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
+  border-radius: 24px;
   background: var(--vp-c-bg);
 }
 
@@ -454,16 +412,16 @@ function formatShortDate(value?: string) {
 
 .archives-doc {
   display: grid;
-  grid-template-columns: 46px minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 10px;
   align-items: baseline;
-  padding: 7px 0;
+  padding: 10px;
   color: var(--vp-c-text-1);
   text-decoration: none;
 }
 
 .archives-doc + .archives-doc {
-  border-top: 1px solid var(--vp-c-divider);
+  margin-top: 2px;
 }
 
 .archives-doc:hover span {
@@ -471,7 +429,10 @@ function formatShortDate(value?: string) {
 }
 
 .archives-doc time {
-  color: var(--vp-c-text-3);
+  color: var(--m-on-primary-container);
+  background: var(--m-surface);
+  border-radius: 20px;
+  padding: 4px 9px;
   font-size: 12px;
   line-height: 1.5;
 }
@@ -495,7 +456,6 @@ function formatShortDate(value?: string) {
 }
 
 @media (max-width: 900px) {
-  .archives-dashboard__hero,
   .archives-dashboard__grid {
     grid-template-columns: 1fr;
   }
@@ -523,12 +483,16 @@ function formatShortDate(value?: string) {
     padding: 18px;
   }
 
-  .archives-dashboard__hero h1 {
-    font-size: 24px;
+  .archives-dashboard__stats { grid-template-columns: 1fr 1fr; }
+  .archives-dashboard__stats div { padding: 12px; }
+  .archives-dashboard__stats div:first-child { border-radius: 24px 8px 8px; }
+  .archives-dashboard__stats div:nth-child(2) { border-radius: 8px 24px 8px 8px; }
+  .archives-dashboard__stats div:last-child {
+    grid-column: 1 / -1;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    border-radius: 8px 8px 24px 24px;
   }
-
-  .archives-dashboard__stats {
-    grid-template-columns: 1fr;
-  }
+  .archives-dashboard__stats div:last-child i { grid-row: span 2; margin: 0; }
 }
 </style>

@@ -24,7 +24,7 @@ export default defineConfig({
       { text: "Эко-система", link: "/ru/ecosystem" },
       { text: "Скачать", link: "/ru/download" },
       { text: "Руководство", link: "/ru/guide/intro" },
-      { text: "Документация", link: "/ru/reference/catalogue" },
+      { text: "Вики", link: "/ru/reference/catalogue" },
       {
         text: "Страницы",
         items: [
@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "Друзья", link: "/ru/friends" },
         ],
       },
-      { text: "✨ Донат", link: "/ru/personal/" },
+      { text: "Донат", link: "/ru/personal/" },
     ],
     editLink: {
       text: "Редактировать эту страницу на GitHub",

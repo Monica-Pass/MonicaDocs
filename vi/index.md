@@ -23,6 +23,6 @@ landingFeatures:
     details: "Android Keystore bảo vệ vật liệu khóa tương ứng; hỗ trợ phần cứng tùy thiết bị. Tiến trình đã mở khóa xử lý văn bản rõ. Không thể đảm bảo bí mật khi có root, mã bị chèn hoặc hệ điều hành bị xâm nhập."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Đồng bộ và sao lưu tùy chọn
-    details: Bạn có thể dùng Bitwarden hoặc WebDAV. Trên bản Android tiêu chuẩn, bạn còn có thể cấp quyền cho Monica dùng Google Drive để sao lưu, khôi phục dữ liệu và đồng bộ tệp cơ sở dữ liệu.
+    details: Đồng bộ kho cá nhân qua Bitwarden và sao lưu ZIP qua WebDAV. Bản Android tiêu chuẩn còn hỗ trợ Google Drive và OneDrive.
     icon: <i class="ri-cloud-off-fill"></i>
 ---

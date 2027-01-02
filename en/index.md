@@ -23,6 +23,6 @@ landingFeatures:
     details: "Android Keystore protects the relevant local key material; hardware backing depends on the device. An unlocked process handles plaintext. Root, injected code and a compromised operating system are outside any reliable confidentiality guarantee."
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: Optional sync and backup
-    details: Choose Bitwarden or WebDAV, or connect Google Drive in the standard Android edition to back up and restore your data and sync database files.
+    details: Sync your personal vault with Bitwarden or back up ZIP files via WebDAV. Standard Android also supports Google Drive and OneDrive.
     icon: <i class="ri-cloud-off-fill"></i>
 ---

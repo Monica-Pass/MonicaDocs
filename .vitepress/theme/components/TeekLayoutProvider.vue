@@ -1,22 +1,27 @@
 <script setup lang="ts" name="TeekLayoutProvider">
 import Teek from "vitepress-theme-teek";
-import { en as teekEn, zhCn as teekZhCn } from "vitepress-theme-teek";
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { en as teekEn, teekConfigContext, zhCn as teekZhCn } from "vitepress-theme-teek";
+import { computed, nextTick, onBeforeUnmount, onMounted, provide, ref, watch } from "vue";
 import { useData } from "vitepress";
 import ArchivesDashboard from "./ArchivesDashboard.vue";
 import NotFound from "./404.vue";
 import MonicaHome from "./MonicaHome.vue";
+import MobileNavigation from "./MobileNavigation.vue";
 import { setupAppearanceTransition } from "../appearanceTransition";
 import { useSpotlightGuard } from "../spotlightGuard";
 
 const storageKey = "monica-docs-custom-theme-color";
 const radiusStorageKey = "monica-docs-cta-radius-v2";
 const genshinEggStorageKey = "monica-docs-genshin-egg";
-const defaultColor = "#3451b2";
+const defaultColor = "#5843bf";
 const defaultRadius = 25;
 const customThemeName = "monica-custom";
 
 const { isDark, lang, frontmatter } = useData();
+// Teek teleports its panel to a browser-only container outside the VitePress app.
+const mounted = ref(false);
+provide(teekConfigContext, computed(() => mounted.value ? {} : { themeEnhance: { enabled: false } }));
+
 const color = ref(defaultColor);
 const radius = ref(defaultRadius);
 const customColorActive = ref(false);
@@ -214,10 +219,14 @@ const teekLocale = computed(() => {
   };
 });
 
-onMounted(() => {
+onMounted(async () => {
+  mounted.value = true;
   setupAppearanceTransition();
   genshinEggEnabled.value = localStorage.getItem(genshinEggStorageKey) === "1";
 
+  // Let the panel apply its preset before restoring the user's custom color.
+  await nextTick();
+  if (!mounted.value) return;
   const storedColor = localStorage.getItem(storageKey);
   if (storedColor) applyCustomColor(storedColor);
   const storedRadius = localStorage.getItem(radiusStorageKey);
@@ -232,7 +241,10 @@ onMounted(() => {
   observer.observe(document.documentElement, { attributes: true, attributeFilter: ["theme-color"] });
 });
 
-onBeforeUnmount(() => observer?.disconnect());
+onBeforeUnmount(() => {
+  mounted.value = false;
+  observer?.disconnect();
+});
 
 watch(isDark, () => {
   if (customColorActive.value) applyCustomColor(color.value);
@@ -243,8 +255,15 @@ useSpotlightGuard();
 
 <template>
   <Teek.Layout :locale="teekLocale">
+    <template #nav-screen-content-before>
+      <MobileNavigation />
+    </template>
     <template #home-hero-before>
       <MonicaHome v-if="frontmatter.landingFeatures" />
+    </template>
+    <template #teek-page-top-before>
+      <!-- Teek links to the overview title without setting an id on its heading. -->
+      <div v-if="frontmatter.articleOverviewPage" :id="frontmatter.title" />
     </template>
     <template #teek-archives-top-before>
       <ArchivesDashboard />

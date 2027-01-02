@@ -61,14 +61,14 @@ const copy: Record<string, HomeCopy> = {
       { title: '密码与自动填充', text: '在一个地方管理密码、账户与登录信息，常用内容触手可及。' },
       { title: '2FA 验证器', text: '内置 TOTP，扫码即可添加；倒计时、复制验证码，一步完成。' },
       { title: '卡片与私密笔记', text: '银行卡、证件与笔记，各有归处。好好保管，也方便随时找到。' },
-      { title: '按你的方式同步', text: '可用 Bitwarden 或 WebDAV 同步；Android 普通版还能按需连接 Google Drive。' },
+      { title: '按你的方式同步', text: '用 Bitwarden 同步个人库，用 WebDAV 备份 ZIP。Android 普通版还支持 Google Drive 和 OneDrive。' },
     ],
     detailKicker: 'EVERYDAY ESSENTIALS',
     detailTitle: '重要的，都放在一起。',
     detailText: '从日常登录到私密资料，让安全管理自然融入每一天。',
     security: 'BUILT FOR PRIVACY',
     securityTitle: '你的数据，\n由你做主。',
-    securityText: '本地加密保护你的保险箱。需要时，你也可以自主选择使用 Bitwarden 或 WebDAV 进行同步与备份。',
+    securityText: '密码库在本地加密。换机前，先在另一台设备上验证加密备份能否恢复。',
     explore: '了解安全与使用指南',
     galleryKicker: 'A CLOSER LOOK',
     galleryTitle: '每一屏，\n都为你而设计。',
@@ -103,14 +103,14 @@ const copy: Record<string, HomeCopy> = {
       { title: 'Passwords & autofill', text: 'Keep passwords, accounts and login details organized in one calm, secure place.' },
       { title: '2FA authenticator', text: 'Built-in TOTP with QR import, a countdown, and one-tap code copying.' },
       { title: 'Cards & private notes', text: 'Bank cards, documents and personal notes — each in its own place, easy to find.' },
-      { title: 'Sync your way', text: 'Use Bitwarden or WebDAV, or connect Google Drive in the standard Android edition.' },
+      { title: 'Sync your way', text: 'Sync your personal vault with Bitwarden or back up ZIP files via WebDAV. Standard Android also supports Google Drive and OneDrive.' },
     ],
     detailKicker: 'EVERYDAY ESSENTIALS',
     detailTitle: 'Everything important, together.',
     detailText: 'From everyday sign-ins to private information, make security part of your routine.',
     security: 'BUILT FOR PRIVACY',
     securityTitle: 'Your data.\nYour choice.',
-    securityText: 'Local encryption protects your vault. When you need it, choose Bitwarden or WebDAV for synchronization and backup.',
+    securityText: 'Your vault is encrypted locally. Try restoring an encrypted backup on another device before switching phones.',
     explore: 'Explore the guide',
     galleryKicker: 'A CLOSER LOOK',
     galleryTitle: 'Every screen,\ndesigned for you.',
@@ -145,14 +145,14 @@ const copy: Record<string, HomeCopy> = {
       { title: 'パスワードと自動入力', text: 'パスワードもアカウントもログイン情報も、ひとつの安全な場所にすっきりと。' },
       { title: '2FA 認証器', text: 'QR コードで追加できる TOTP を内蔵。カウントダウンとワンタップのコピーに対応。' },
       { title: 'カードとプライベートメモ', text: '銀行カードも書類もメモも。それぞれに整理して、いつでもすぐ見つけられます。' },
-      { title: '自分に合う同期方法で', text: 'Bitwarden や WebDAV に対応。Android 通常版では Google Drive も利用できます。' },
+      { title: '自分に合う同期方法で', text: 'Bitwarden で個人保管庫を同期し、WebDAV で ZIP をバックアップ。Android 通常版は Google Drive と OneDrive にも対応。' },
     ],
     detailKicker: 'EVERYDAY ESSENTIALS',
     detailTitle: '大切なものを、ひとつに。',
     detailText: '毎日のログインからプライベートな情報まで、安全な管理をもっと身近に。',
     security: 'BUILT FOR PRIVACY',
     securityTitle: 'あなたのデータは、\nあなたのもの。',
-    securityText: 'ローカル暗号化で保管庫を保護。必要に応じて Bitwarden や WebDAV による同期・バックアップを選べます。',
+    securityText: '保管庫は端末上で暗号化されます。機種変更の前に別端末で暗号化バックアップの復元を試しましょう。',
     explore: 'ガイドを見る',
     galleryKicker: 'A CLOSER LOOK',
     galleryTitle: 'すべての画面が、\nあなたのために。',
@@ -187,14 +187,14 @@ const copy: Record<string, HomeCopy> = {
       { title: 'Пароли и автозаполнение', text: 'Пароли, аккаунты и данные для входа — аккуратно в одном безопасном месте.' },
       { title: 'Аутентификатор 2FA', text: 'Встроенный TOTP с импортом по QR, таймером и копированием кода в один клик.' },
       { title: 'Карты и личные заметки', text: 'Банковские карты, документы и личные заметки — у каждой вещи своё место.' },
-      { title: 'Синхронизация на ваш выбор', text: 'Bitwarden или WebDAV, а в обычной версии для Android — также Google Drive.' },
+      { title: 'Синхронизация на ваш выбор', text: 'Синхронизируйте личное хранилище через Bitwarden и сохраняйте ZIP по WebDAV. В обычной версии Android есть Google Drive и OneDrive.' },
     ],
     detailKicker: 'EVERYDAY ESSENTIALS',
     detailTitle: 'Всё важное — вместе.',
     detailText: 'От ежедневного входа в аккаунты до личных заметок: безопасность становится привычной.',
     security: 'BUILT FOR PRIVACY',
     securityTitle: 'Ваши данные.\nВаш выбор.',
-    securityText: 'Локальное шифрование защищает хранилище. При необходимости вы можете выбрать Bitwarden или WebDAV для синхронизации и резервного копирования.',
+    securityText: 'Хранилище шифруется локально. Перед сменой телефона проверьте восстановление зашифрованной копии на другом устройстве.',
     explore: 'Открыть руководство',
     galleryKicker: 'A CLOSER LOOK',
     galleryTitle: 'Каждый экран —\nдля вас.',
@@ -229,14 +229,14 @@ const copy: Record<string, HomeCopy> = {
       { title: 'Mật khẩu và tự động điền', text: 'Mật khẩu, tài khoản và thông tin đăng nhập được sắp xếp gọn gàng trong một nơi an toàn.' },
       { title: 'Trình xác thực 2FA', text: 'Tích hợp TOTP, quét QR để thêm, tự động đếm ngược và sao chép mã chỉ với một chạm.' },
       { title: 'Thẻ và ghi chú riêng tư', text: 'Thẻ ngân hàng, giấy tờ và ghi chú cá nhân — mỗi thứ một nơi, luôn dễ tìm.' },
-      { title: 'Đồng bộ theo cách của bạn', text: 'Dùng Bitwarden hoặc WebDAV; bản Android tiêu chuẩn còn có thể kết nối Google Drive.' },
+      { title: 'Đồng bộ theo cách của bạn', text: 'Đồng bộ kho cá nhân qua Bitwarden và sao lưu ZIP qua WebDAV. Bản Android tiêu chuẩn còn hỗ trợ Google Drive và OneDrive.' },
     ],
     detailKicker: 'EVERYDAY ESSENTIALS',
     detailTitle: 'Mọi điều quan trọng, cùng một nơi.',
     detailText: 'Từ đăng nhập hàng ngày đến thông tin riêng tư, bảo mật trở nên thật tự nhiên.',
     security: 'BUILT FOR PRIVACY',
     securityTitle: 'Dữ liệu của bạn.\nLựa chọn của bạn.',
-    securityText: 'Mã hóa cục bộ bảo vệ kho dữ liệu. Khi cần, bạn có thể chọn Bitwarden hoặc WebDAV để đồng bộ và sao lưu.',
+    securityText: 'Kho được mã hóa cục bộ. Trước khi đổi máy, hãy thử khôi phục bản sao mã hóa trên thiết bị khác.',
     explore: 'Xem hướng dẫn',
     galleryKicker: 'A CLOSER LOOK',
     galleryTitle: 'Mọi màn hình,\nđều dành cho bạn.',
@@ -256,7 +256,6 @@ const copy: Record<string, HomeCopy> = {
 const t = computed(() => copy[lang.value] ?? copy['en-US']);
 const prefix = computed(() => ({ 'zh-CN': '', 'en-US': '/en', 'ja-JP': '/ja', 'ru-RU': '/ru', 'vi-VN': '/vi' }[lang.value] ?? '/en'));
 const gallery = computed(() => getScreenGallery(lang.value));
-const gallerySlides = computed(() => gallery.value.screens.map((shot, index) => ({ ...shot, number: String(index + 1).padStart(2, '0') })));
 const featureFiles = ['PasswordView.webp', 'AuthenticatorPage.webp', 'NotePage.webp', 'DataPage.webp'];
 const featureSlides = computed(() => t.value.features.map((feature, index) => ({
   ...feature,
@@ -266,6 +265,7 @@ const activeFeature = ref(0);
 const activeSlide = computed(() => featureSlides.value[activeFeature.value] ?? featureSlides.value[0]);
 const heroShots = computed(() => [gallery.value.screens[0], gallery.value.screens[1], gallery.value.screens[7]]);
 const galleryTrack = ref<HTMLElement | null>(null);
+const featureIcons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-cloud-line'];
 const trustIcons = ['ri-lock-password-line', 'ri-smartphone-line', 'ri-code-s-slash-line', 'ri-fingerprint-line'];
 const detailIcons = ['ri-key-2-line', 'ri-timer-line', 'ri-bank-card-line', 'ri-palette-line', 'ri-shield-keyhole-line', 'ri-cloud-off-line'];
 
@@ -300,8 +300,7 @@ function imageUrl(folder: string, file: string) {
   <div class="monica-home">
     <section class="mh-hero">
       <div class="mh-wrap mh-hero__copy">
-        <p class="mh-eyebrow" aria-hidden="true"><span class="mh-eyebrow__dot" aria-hidden="true"></span>{{ t.eyebrow }}</p>
-        <h1>{{ t.heroTitle }}</h1>
+        <h1><span v-for="line in t.heroTitle.split('\n')" :key="line">{{ line }}</span></h1>
         <p class="mh-hero__text">{{ t.heroText }}</p>
         <div class="mh-actions">
           <a class="mh-button mh-button--primary" :href="withBase(prefix + '/download.html')">
@@ -316,7 +315,7 @@ function imageUrl(folder: string, file: string) {
 
       <div class="mh-wrap mh-stage-wrap">
         <div class="mh-stage">
-          <span class="mh-stage__grid" aria-hidden="true"></span>
+          <span class="mh-stage__bloom" aria-hidden="true"></span>
           <figure class="mh-float mh-float--left" aria-hidden="true">
             <img
               :src="imageUrl(gallery.folder, heroShots[0].file)"
@@ -356,8 +355,8 @@ function imageUrl(folder: string, file: string) {
 
     <section class="mh-trust">
       <div class="mh-wrap mh-trust__grid">
-        <div v-for="(item, index) in t.trust" :key="item.title" class="mh-trust__item">
-          <span class="mh-trust__icon" aria-hidden="true"><i :class="trustIcons[index]"></i></span>
+        <div v-for="(item, index) in t.trust" :key="item.title" class="mh-trust__item m-interactive">
+          <span class="mh-trust__icon m-shape" aria-hidden="true"><i :class="trustIcons[index]"></i></span>
           <span class="mh-trust__copy">
             <span class="mh-trust__title">{{ item.title }}</span>
             <span class="mh-trust__text">{{ item.text }}</span>
@@ -382,7 +381,7 @@ function imageUrl(folder: string, file: string) {
               v-for="(slide, index) in featureSlides"
               :id="'mh-feature-tab-' + index"
               :key="slide.title"
-              class="mh-tab"
+              class="mh-tab m-interactive"
               :class="{ 'is-active': activeFeature === index }"
               type="button"
               role="tab"
@@ -392,7 +391,7 @@ function imageUrl(folder: string, file: string) {
               @click="activeFeature = index"
               @keydown="onTabKeydown($event, index)"
             >
-              <span class="mh-tab__index" aria-hidden="true">0{{ index + 1 }}</span>
+              <span class="mh-tab__icon m-shape" aria-hidden="true"><i :class="featureIcons[index]" /></span>
               <span class="mh-tab__body">
                 <span class="mh-tab__title">{{ slide.title }}</span>
                 <span v-show="activeFeature === index" class="mh-tab__text">{{ slide.text }}</span>
@@ -401,9 +400,9 @@ function imageUrl(folder: string, file: string) {
             </button>
           </div>
 
-          <div id="mh-feature-panel" class="mh-shot" role="tabpanel" :aria-labelledby="'mh-feature-tab-' + activeFeature">
+          <div id="mh-feature-panel" class="mh-shot" :data-feature="activeFeature" role="tabpanel" :aria-labelledby="'mh-feature-tab-' + activeFeature">
             <div class="mh-shot__bar">
-              <span class="mh-shot__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mh-shot__mark m-shape" aria-hidden="true"><i :class="featureIcons[activeFeature]" /></span>
               <span class="mh-shot__label">Monica · {{ activeSlide.title }}</span>
             </div>
             <div class="mh-shot__screen">
@@ -432,11 +431,8 @@ function imageUrl(folder: string, file: string) {
           <p class="mh-heading__text">{{ t.detailText }}</p>
         </header>
         <div class="mh-detail-grid">
-          <article v-for="(feature, index) in frontmatter.landingFeatures" :key="feature.title" class="mh-detail">
-            <div class="mh-detail__top">
-              <span class="mh-detail__icon" aria-hidden="true"><i :class="detailIcons[index]"></i></span>
-              <span class="mh-detail__num" aria-hidden="true">0{{ index + 1 }}</span>
-            </div>
+          <article v-for="(feature, index) in frontmatter.landingFeatures" :key="feature.title" class="mh-detail m-interactive">
+            <span class="mh-detail__icon m-shape" aria-hidden="true"><i :class="detailIcons[index]"></i></span>
             <h3>{{ feature.title }}</h3>
             <p>{{ feature.details }}</p>
           </article>
@@ -446,7 +442,7 @@ function imageUrl(folder: string, file: string) {
 
     <section class="mh-security">
       <div class="mh-wrap">
-        <div class="mh-security__panel">
+        <div class="mh-security__panel m-interactive">
           <div class="mh-security__copy">
             <p class="mh-kicker mh-kicker--light">{{ t.security }}</p>
             <h2>{{ t.securityTitle }}</h2>
@@ -456,11 +452,7 @@ function imageUrl(folder: string, file: string) {
             </a>
           </div>
           <div class="mh-security__art" aria-hidden="true">
-            <span class="mh-ring mh-ring--one"></span>
-            <span class="mh-ring mh-ring--two"></span>
-            <span class="mh-ring mh-ring--three"></span>
-            <span class="mh-security__stamp">PRIVATE BY DESIGN</span>
-            <span class="mh-shield"><i class="ri-shield-keyhole-line"></i></span>
+            <span class="mh-shield m-shape"><i class="ri-shield-keyhole-line"></i></span>
             <span class="mh-security__pill mh-security__pill--a"><i class="ri-lock-2-line"></i>AES-256-GCM</span>
             <span class="mh-security__pill mh-security__pill--b"><i class="ri-smartphone-line"></i>Android Keystore</span>
           </div>
@@ -486,7 +478,7 @@ function imageUrl(folder: string, file: string) {
           </div>
         </div>
         <div ref="galleryTrack" class="mh-gallery__track" role="region" tabindex="0" :aria-label="t.galleryLabel">
-          <figure v-for="shot in gallerySlides" :key="shot.file" class="mh-gallery__item">
+          <figure v-for="shot in gallery.screens" :key="shot.file" class="mh-gallery__item">
             <div class="mh-gallery__frame">
               <img
                 :src="imageUrl(gallery.folder, shot.file)"
@@ -498,7 +490,6 @@ function imageUrl(folder: string, file: string) {
               />
             </div>
             <figcaption class="mh-gallery__caption">
-              <span class="mh-gallery__num" aria-hidden="true">{{ shot.number }}</span>
               <span>{{ shot.title }}</span>
             </figcaption>
           </figure>
@@ -542,9 +533,8 @@ function imageUrl(folder: string, file: string) {
 <style scoped>
 .monica-home {
   --mh-wrap-size: 1180px;
+  overflow-wrap: anywhere;
   --mh-line: color-mix(in srgb, var(--vp-c-text-1) 12%, transparent);
-  --mh-line-strong: color-mix(in srgb, var(--vp-c-text-1) 22%, transparent);
-  --mh-brand-soft: color-mix(in srgb, var(--vp-c-brand-1) 8%, transparent);
   position: relative;
   overflow: hidden;
   color: var(--vp-c-text-1);
@@ -587,141 +577,38 @@ function imageUrl(folder: string, file: string) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  min-height: 52px;
-  padding: 0 25px;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.3;
-  text-decoration: none;
-  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  gap: 12px;
+  min-height: 56px;
+  padding: 12px 26px;
+  border-radius: var(--monica-cta-radius);
+  font-size: 16px;
+  font-weight: 680;
+  line-height: 1.4;
+  color: var(--m-on-primary-container);
+  background: var(--m-primary-container);
+  transition: border-radius var(--m-spring), scale var(--m-spring);
 }
+.mh-button--primary { background: var(--m-action); color: var(--m-on-action); }
+.mh-button--white { background: #fff; color: #352276; }
+.mh-button--ghost { background: #ffffff24; color: white; }
+.mh-button:is(:hover, :focus-visible) { border-radius: 15px; }
+.mh-button:active { scale: .96; border-radius: 10px; }
+.mh-button i { font-size: 20px; transition: translate var(--m-spring); }
+.mh-button:hover i { translate: 4px; }
 
-.mh-button:hover {
-  text-decoration: none;
-  transform: translateY(-1px);
-}
-
-.mh-button i {
-  font-size: 18px;
-  line-height: 1;
-}
-
-.mh-button--primary {
-  color: #fff;
-  background: var(--vp-c-brand-3);
-  box-shadow: 0 16px 34px -18px color-mix(in srgb, var(--vp-c-brand-2) 80%, transparent);
-}
-
-.mh-button--primary:hover {
-  color: #fff;
-  background: var(--vp-c-brand-2);
-}
-
-.mh-button--secondary {
-  color: var(--vp-c-text-1);
-  background: color-mix(in srgb, var(--vp-c-bg) 82%, transparent);
-  border-color: var(--mh-line-strong);
-}
-
-.mh-button--secondary:hover {
-  color: var(--vp-c-brand-1);
-  border-color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
-}
-
-.mh-button--white {
-  color: var(--vp-c-brand-1);
-  background: #fff;
-  box-shadow: 0 18px 32px -20px rgba(3, 14, 44, 0.7);
-}
-
-.mh-button--white:hover {
-  color: var(--vp-c-brand-2);
-  background: #f5f8ff;
-}
-
-.mh-button--ghost {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.42);
-}
-
-.mh-button--ghost:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.75);
-}
-
-/* Hero */
-.mh-hero {
-  position: relative;
-  isolation: isolate;
-  padding: clamp(42px, 6vw, 70px) 0 16px;
-}
-
-.mh-hero::before {
-  position: absolute;
-  z-index: -1;
-  top: 0;
-  left: 50%;
-  width: 1400px;
-  height: 900px;
-  transform: translateX(-50%);
-  background:
-    radial-gradient(ellipse 56% 37% at 50% 12%, color-mix(in srgb, var(--vp-c-brand-1) 17%, transparent), transparent 72%),
-    radial-gradient(ellipse 28% 28% at 12% 35%, color-mix(in srgb, var(--vp-c-brand-2) 8%, transparent), transparent 72%),
-    radial-gradient(ellipse 25% 26% at 88% 40%, color-mix(in srgb, var(--vp-c-brand-3) 10%, transparent), transparent 72%);
-  content: "";
-  pointer-events: none;
-}
-
-.mh-hero__copy {
-  text-align: center;
-}
-
-.mh-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0;
-  padding: 8px 15px;
-  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 22%, transparent);
-  border-radius: 999px;
-  color: var(--vp-c-text-1);
-  background: color-mix(in srgb, var(--vp-c-brand-1) 6%, var(--vp-c-bg));
-  font-size: 13px;
-  font-weight: 650;
-  line-height: 1.45;
-  /* Keep the badge in flow so skipping it does not move the hero. */
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.mh-eyebrow__dot {
-  width: 7px;
-  height: 7px;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: var(--vp-c-brand-1);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--vp-c-brand-1) 14%, transparent);
-}
-
+.mh-hero { padding: clamp(42px, 5vw, 72px) 0 0; }
+.mh-hero__copy { text-align: center; }
 .mh-hero h1 {
-  max-width: 1080px;
-  margin: 28px auto 0;
-  color: transparent;
-  background: linear-gradient(110deg, var(--vp-c-text-1) 28%, var(--vp-c-brand-1) 95%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  font-size: clamp(42px, 5.9vw, 78px);
-  font-weight: 500;
-  letter-spacing: -0.055em;
-  line-height: 1.12;
-  white-space: pre-line;
+  margin: 0 auto;
+  font-size: clamp(42px, 5.6vw, 76px);
+  font-weight: 760;
+  letter-spacing: -.05em;
+  line-height: 1.13;
+  text-wrap: balance;
   overflow-wrap: anywhere;
 }
+.mh-hero h1 span { display: block; }
+.mh-hero h1 span:last-child { color: var(--vp-c-brand-1); }
 
 .mh-hero__text {
   max-width: 750px;
@@ -754,52 +641,51 @@ function imageUrl(folder: string, file: string) {
 
 .mh-stage {
   position: relative;
-  height: clamp(440px, 48vw, 590px);
+  container-type: inline-size;
+  aspect-ratio: 2;
   overflow: hidden;
   isolation: isolate;
-  border-radius: clamp(24px, 3vw, 38px);
-  background:
-    radial-gradient(60% 90% at 12% 0%, rgba(255, 255, 255, 0.23), transparent 58%),
-    linear-gradient(135deg, color-mix(in srgb, var(--vp-c-brand-1) 68%, #06133a), var(--vp-c-brand-2) 56%, color-mix(in srgb, var(--vp-c-brand-3) 78%, #77a6ff));
-  box-shadow: 0 36px 80px -42px color-mix(in srgb, var(--vp-c-brand-2) 60%, transparent);
+  border-radius: var(--m-radius);
+  background: color-mix(in srgb, var(--vp-c-brand-1) 26%, var(--vp-c-bg));
 }
-
-.mh-stage__grid {
+.mh-stage__bloom, .mh-stage::before, .mh-stage::after {
   position: absolute;
-  z-index: 0;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.075) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.075) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 92%);
-  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 92%);
-  pointer-events: none;
+  content: '';
+  aspect-ratio: 1;
+  transition: clip-path 800ms cubic-bezier(.2,.85,.22,1), rotate var(--m-spring);
 }
-
-.mh-stage::before,
-.mh-stage::after {
-  position: absolute;
-  z-index: 0;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 50%;
-  content: "";
-  pointer-events: none;
+.mh-stage__bloom {
+  width: 63%;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  background: color-mix(in srgb, var(--vp-c-brand-3) 86%, #301674);
+  clip-path: var(--shape-cookie);
+  rotate: -12deg;
 }
-
 .mh-stage::before {
-  top: -45%;
-  right: -8%;
-  width: min(72vw, 780px);
-  aspect-ratio: 1;
+  width: 42%;
+  left: -10%;
+  bottom: -35%;
+  background: var(--m-mint);
+  clip-path: var(--shape-clover);
 }
-
 .mh-stage::after {
-  bottom: -62%;
-  left: -6%;
-  width: min(58vw, 620px);
-  aspect-ratio: 1;
-  border-color: rgba(255, 255, 255, 0.1);
+  width: 32%;
+  right: -8%;
+  top: -27%;
+  background: var(--m-yellow);
+  clip-path: var(--shape-sunny);
+}
+.mh-stage:hover .mh-stage__bloom { clip-path: var(--shape-flower); rotate: 14deg; }
+.mh-stage:hover::before { clip-path: var(--shape-gem); rotate: -20deg; }
+.mh-stage:hover::after { clip-path: var(--shape-cookie); rotate: 22deg; }
+.mh-stage:hover .mh-float { rotate: 0deg; translate: 0 5%; }
+@media (prefers-reduced-motion: no-preference) {
+  .mh-stage__bloom { animation: stage-open 900ms cubic-bezier(.2,.85,.22,1); }
+}
+@keyframes stage-open {
+  from { clip-path: var(--shape-pillow); scale: .65; rotate: -52deg; }
 }
 
 .mh-float {
@@ -807,7 +693,7 @@ function imageUrl(folder: string, file: string) {
   z-index: 1;
   margin: 0;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  transition: rotate var(--m-spring), translate var(--m-spring);
   border-radius: 20px;
   background: #fff;
   box-shadow: 0 28px 55px -18px rgba(2, 12, 46, 0.62);
@@ -823,14 +709,14 @@ function imageUrl(folder: string, file: string) {
   top: 14%;
   left: 4.3%;
   width: 37%;
-  transform: rotate(-2.6deg);
+  rotate: -3deg;
 }
 
 .mh-float--right {
   top: 17%;
   right: 4.3%;
   width: 34%;
-  transform: rotate(2.6deg);
+  rotate: 3deg;
 }
 
 .mh-phone {
@@ -838,9 +724,9 @@ function imageUrl(folder: string, file: string) {
   z-index: 3;
   top: 5.5%;
   left: 50%;
-  width: clamp(170px, 20.5vw, 242px);
-  padding: 7px;
-  border-radius: 35px;
+  width: 20.5%;
+  padding: .6cqw;
+  border-radius: 3cqw;
   background: #090f20;
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 35px 70px -20px rgba(3, 10, 40, 0.68);
   transform: translateX(-50%);
@@ -850,16 +736,16 @@ function imageUrl(folder: string, file: string) {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 28px;
+  border-radius: 2.4cqw;
 }
 
 .mh-phone__island {
   position: absolute;
   z-index: 2;
-  top: 16px;
+  top: 1.4cqw;
   left: 50%;
   width: 31%;
-  height: 15px;
+  height: 1.25cqw;
   border-radius: 999px;
   background: #090f20;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
@@ -928,16 +814,21 @@ function imageUrl(folder: string, file: string) {
   padding-right: 0;
 }
 
-.mh-trust__icon {
-  display: grid;
-  width: 40px;
-  height: 40px;
-  flex: 0 0 auto;
-  place-items: center;
-  border-radius: 12px;
-  color: var(--vp-c-brand-1);
-  background: var(--mh-brand-soft);
-  font-size: 20px;
+.mh-trust__icon, .mh-tab__icon { width: 48px; font-size: 22px; }
+:is(.mh-trust__item, .mh-tab, .mh-detail):nth-child(2), .mh-shot[data-feature="1"] {
+  --shape: var(--shape-clover);
+  --shape-fill: var(--m-mint);
+  --shape-ink: var(--m-mint-ink);
+}
+:is(.mh-trust__item, .mh-tab, .mh-detail):nth-child(3), .mh-shot[data-feature="2"] {
+  --shape: var(--shape-flower);
+  --shape-fill: var(--m-peach);
+  --shape-ink: var(--m-peach-ink);
+}
+:is(.mh-trust__item, .mh-tab, .mh-detail):nth-child(4), .mh-shot[data-feature="3"] {
+  --shape: var(--shape-sunny);
+  --shape-fill: var(--m-yellow);
+  --shape-ink: var(--m-yellow-ink);
 }
 
 .mh-trust__copy {
@@ -1021,77 +912,28 @@ function imageUrl(folder: string, file: string) {
   align-items: start;
 }
 
-.mh-tabs {
-  padding-left: 19px;
-  border-bottom: 1px solid var(--mh-line);
-}
-
+.mh-tabs { display: grid; gap: 5px; }
 .mh-tab {
-  position: relative;
   display: grid;
-  grid-template-columns: 40px minmax(0, 1fr) 24px;
-  gap: 7px;
-  align-items: start;
-  width: 100%;
-  padding: 20px 0;
-  border: 0;
-  border-top: 1px solid var(--mh-line);
-  color: var(--vp-c-text-2);
-  background: transparent;
-  font: inherit;
+  grid-template-columns: auto minmax(0, 1fr) 22px;
+  gap: 14px;
+  align-items: center;
+  padding: 18px 20px;
+  border-radius: 10px;
+  background: var(--vp-c-bg);
   text-align: left;
-  cursor: pointer;
-  transition: color 180ms ease;
+  transition: background-color var(--m-motion), border-radius var(--m-spring);
 }
-
-.mh-tab:first-child {
-  border-top: 0;
-}
-
-.mh-tab::before {
-  position: absolute;
-  top: 21px;
-  bottom: 21px;
-  left: -19px;
-  width: 3px;
-  border-radius: 999px;
-  background: transparent;
-  content: "";
-  transition: background-color 180ms ease;
-}
-
-.mh-tab:hover {
-  color: var(--vp-c-text-1);
-}
-
-.mh-tab:focus-visible {
-  border-radius: 8px;
-  outline: 2px solid var(--vp-c-brand-1);
-  outline-offset: 4px;
-}
-
+.mh-tab:first-child { border-radius: 30px 30px 10px 10px; }
+.mh-tab:last-child { border-radius: 10px 10px 30px 30px; }
+.mh-tab:is(:hover, :focus-visible) { border-radius: 24px; }
 .mh-tab.is-active {
-  color: var(--vp-c-text-1);
+  border-radius: 34px;
+  background: color-mix(in srgb, var(--shape-fill, var(--m-primary-container)) 63%, var(--vp-c-bg));
 }
-
-.mh-tab.is-active::before {
-  background: var(--vp-c-brand-1);
-}
-
-.mh-tab__index {
-  padding-top: 3px;
-  color: var(--vp-c-text-3);
-  font-size: 12px;
-  font-weight: 760;
-  letter-spacing: 0.08em;
-  line-height: 1.7;
-  font-variant-numeric: tabular-nums;
-}
-
-.mh-tab.is-active .mh-tab__index,
-.mh-tab.is-active .mh-tab__title,
-.mh-tab.is-active .mh-tab__arrow {
-  color: var(--vp-c-brand-1);
+.mh-tab.is-active .mh-tab__icon {
+  color: var(--shape-fill, var(--m-on-action));
+  background: var(--shape-ink, var(--m-action));
 }
 
 .mh-tab__title {
@@ -1128,41 +970,25 @@ function imageUrl(folder: string, file: string) {
 
 .mh-shot {
   overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 16%, transparent);
-  border-radius: 25px;
-  background: #fff;
-  box-shadow: 0 30px 68px -34px color-mix(in srgb, var(--vp-c-brand-1) 42%, transparent);
+  padding: 0 12px 12px;
+  border-radius: 36px;
+  background: var(--shape-fill, var(--m-primary-container));
+  color: var(--shape-ink, var(--m-on-primary-container));
+  transition: background-color var(--m-morph), color var(--m-motion);
 }
-
 .mh-shot__bar {
   display: flex;
   align-items: center;
-  gap: 12px;
-  min-height: 44px;
-  padding: 10px 17px;
-  border-bottom: 1px solid rgba(22, 42, 91, 0.09);
-  color: #425172;
-  background: #f3f7ff;
-  font-size: 12px;
-  font-weight: 670;
-  line-height: 1.4;
+  gap: 10px;
+  padding: 12px 8px;
+  font-size: 14px;
+  font-weight: 680;
 }
-
-.mh-shot__dots {
-  display: flex;
-  gap: 5px;
-}
-
-.mh-shot__dots i {
-  display: block;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #aebbd6;
-}
-
-.mh-shot__dots i:first-child {
-  background: var(--vp-c-brand-2);
+.mh-shot__mark {
+  width: 40px;
+  font-size: 20px;
+  background: var(--shape-ink, var(--m-on-primary-container));
+  color: var(--shape-fill, var(--m-primary-container));
 }
 
 .mh-shot__label {
@@ -1174,7 +1000,9 @@ function imageUrl(folder: string, file: string) {
 
 .mh-shot__screen {
   display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   aspect-ratio: 4 / 3;
+  border-radius: 24px;
   place-items: center;
   overflow: hidden;
   padding: 14px;
@@ -1215,44 +1043,18 @@ function imageUrl(folder: string, file: string) {
 }
 
 .mh-detail {
-  padding: 25px 24px 26px;
-  border: 1px solid var(--mh-line);
-  border-radius: 22px;
-  background: var(--vp-c-bg);
-  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  padding: clamp(22px, 2.5vw, 36px);
+  border-radius: 32px;
+  background: color-mix(in srgb, var(--shape-fill, var(--m-primary-container)) 40%, var(--vp-c-bg));
+  transition: border-radius var(--m-spring), background-color var(--m-motion);
 }
-
+.mh-detail:nth-child(5) { --shape: var(--shape-gem); }
+.mh-detail:nth-child(6) { --shape: var(--shape-pillow); --shape-hover: var(--shape-cookie); }
 .mh-detail:hover {
-  border-color: color-mix(in srgb, var(--vp-c-brand-1) 28%, transparent);
-  box-shadow: 0 22px 44px -30px color-mix(in srgb, var(--vp-c-brand-1) 40%, transparent);
-  transform: translateY(-2px);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--shape-fill, var(--m-primary-container)) 72%, var(--vp-c-bg));
 }
-
-.mh-detail__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 17px;
-}
-
-.mh-detail__icon {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border-radius: 13px;
-  color: var(--vp-c-brand-1);
-  background: var(--mh-brand-soft);
-  font-size: 20px;
-}
-
-.mh-detail__num {
-  color: var(--vp-c-text-3);
-  font-size: 12px;
-  font-weight: 720;
-  letter-spacing: 0.08em;
-  font-variant-numeric: tabular-nums;
-}
+.mh-detail__icon { width: 66px; font-size: 30px; margin-bottom: 18px; }
 
 .mh-detail h3 {
   margin: 0;
@@ -1345,63 +1147,17 @@ function imageUrl(folder: string, file: string) {
   min-width: 0;
 }
 
-.mh-ring {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: block;
-  border: 1px solid rgba(166, 194, 255, 0.2);
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.mh-ring--one {
-  width: 165px;
-  height: 165px;
-}
-
-.mh-ring--two {
-  width: 255px;
-  height: 255px;
-  border-color: rgba(166, 194, 255, 0.14);
-}
-
-.mh-ring--three {
-  width: 350px;
-  height: 350px;
-  border-color: rgba(166, 194, 255, 0.09);
-}
-
 .mh-shield {
+  --shape: var(--shape-flower);
+  --shape-hover: var(--shape-cookie);
   position: absolute;
+  left: 50%;
   top: 50%;
-  left: 50%;
-  display: grid;
-  width: 118px;
-  height: 118px;
-  place-items: center;
-  border-radius: 34px;
-  color: #fff;
-  background: linear-gradient(145deg, color-mix(in srgb, var(--vp-c-brand-2) 75%, #d1e0ff), var(--vp-c-brand-1));
-  box-shadow: 0 28px 55px -18px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-  font-size: 52px;
-  transform: translate(-50%, -50%) rotate(-6deg);
-}
-
-.mh-shield i {
-  transform: rotate(6deg);
-}
-
-.mh-security__stamp {
-  position: absolute;
-  top: 1%;
-  left: 50%;
-  color: rgba(190, 211, 255, 0.68);
-  font-size: 10px;
-  font-weight: 720;
-  letter-spacing: 0.17em;
-  white-space: nowrap;
-  transform: translateX(-50%);
+  translate: -50% -50%;
+  width: min(86%, 310px);
+  color: var(--m-mint-ink);
+  background: var(--m-mint);
+  font-size: clamp(70px, 8vw, 112px);
 }
 
 .mh-security__pill {
@@ -1470,26 +1226,20 @@ function imageUrl(folder: string, file: string) {
 }
 
 .mh-gallery__controls button {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  padding: 0;
-  border: 1px solid var(--mh-line-strong);
+  width: 52px;
+  height: 52px;
   border-radius: 50%;
-  color: var(--vp-c-text-1);
-  background: transparent;
-  font-size: 20px;
-  cursor: pointer;
-  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+  color: var(--m-on-primary-container);
+  background: var(--m-primary-container);
+  font-size: 22px;
+  transition: border-radius var(--m-spring), scale var(--m-spring), background-color var(--m-motion);
 }
-
-.mh-gallery__controls button:hover {
-  border-color: var(--vp-c-brand-1);
-  color: #fff;
-  background: var(--vp-c-brand-1);
-  transform: translateY(-1px);
+.mh-gallery__controls button:is(:hover, :focus-visible) {
+  border-radius: 16px;
+  color: var(--m-on-action);
+  background: var(--m-action);
 }
+.mh-gallery__controls button:active { border-radius: 10px; scale: .9; }
 
 .mh-gallery__controls button:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
@@ -1560,15 +1310,8 @@ function imageUrl(folder: string, file: string) {
   line-height: 1.4;
 }
 
-.mh-gallery__num {
-  color: var(--vp-c-text-3);
-  font-size: 11px;
-  font-weight: 730;
-  letter-spacing: 0.06em;
-  font-variant-numeric: tabular-nums;
-}
+/* Download */
 
-/* Closing CTA */
 .mh-cta {
   padding: clamp(65px, 8vw, 100px) 0 22px;
 }
@@ -1576,38 +1319,25 @@ function imageUrl(folder: string, file: string) {
 .mh-cta__panel {
   position: relative;
   overflow: hidden;
-  padding: clamp(44px, 6.5vw, 80px) clamp(24px, 5vw, 72px);
-  border-radius: clamp(26px, 3vw, 36px);
-  color: #fff;
-  background:
-    radial-gradient(70% 110% at 16% 10%, rgba(255, 255, 255, 0.17), transparent 55%),
-    linear-gradient(135deg, color-mix(in srgb, var(--vp-c-brand-1) 68%, #07143c), var(--vp-c-brand-2) 56%, color-mix(in srgb, var(--vp-c-brand-3) 73%, #7ba8ff));
-  box-shadow: 0 30px 70px -38px color-mix(in srgb, var(--vp-c-brand-2) 68%, transparent);
+  border-radius: var(--m-radius);
+  padding: clamp(38px, 6vw, 80px) 24px;
+  background: color-mix(in srgb, var(--vp-c-brand-3) 75%, #21134d);
   text-align: center;
 }
-
-.mh-cta__panel::before,
-.mh-cta__panel::after {
+.mh-cta__panel::before, .mh-cta__panel::after {
+  content: '';
   position: absolute;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 50%;
-  content: "";
-  pointer-events: none;
+  width: 38%;
+  aspect-ratio: 1;
+  background: #ffffff16;
+  clip-path: var(--shape-sunny);
+  transition: clip-path var(--m-morph), rotate var(--m-spring);
 }
-
-.mh-cta__panel::before {
-  bottom: -330px;
-  left: -160px;
-  width: 540px;
-  height: 540px;
-}
-
-.mh-cta__panel::after {
-  top: -310px;
-  right: -130px;
-  width: 470px;
-  height: 470px;
-  border-color: rgba(255, 255, 255, 0.1);
+.mh-cta__panel::before { left: -21%; top: -15%; }
+.mh-cta__panel::after { right: -22%; bottom: -16%; }
+.mh-cta__panel:is(:hover, :focus-within)::before, .mh-cta__panel:is(:hover, :focus-within)::after {
+  clip-path: var(--shape-clover);
+  rotate: 23deg;
 }
 
 .mh-cta h2 {
@@ -1753,30 +1483,13 @@ function imageUrl(folder: string, file: string) {
     padding-top: 38px;
   }
 
-  .mh-stage {
-    height: 440px;
-  }
-
-  .mh-float--left {
-    top: 18%;
-    left: 4%;
-    width: 38%;
-  }
-
-  .mh-float--right {
-    top: 21%;
-    right: 4%;
-    width: 35%;
-  }
-
-  .mh-phone {
-    width: clamp(168px, 29vw, 220px);
-  }
-
-  .mh-stage-chip--bottom {
-    right: 4%;
-    bottom: 22px;
-  }
+  .mh-stage { aspect-ratio: 1.45; }
+  .mh-phone { width: 28%; padding: .9cqw; border-radius: 4cqw; }
+  .mh-phone img { border-radius: 3.1cqw; }
+  .mh-float--left, .mh-float--right { top: 30%; border-radius: 12px; }
+  .mh-stage-chip { padding: 6px 9px; font-size: 10px; gap: 4px; }
+  .mh-stage-chip--top { left: 3%; top: 5%; }
+  .mh-stage-chip--bottom { right: 3%; bottom: 5%; }
 
   .mh-gallery__head {
     grid-template-columns: 1fr;
@@ -1798,15 +1511,8 @@ function imageUrl(folder: string, file: string) {
 }
 
 @media (max-width: 640px) {
-  .mh-hero h1 {
-    font-size: clamp(38px, 10vw, 56px);
-    letter-spacing: -0.045em;
-  }
-
-  .mh-eyebrow {
-    font-size: 12px;
-    padding: 7px 12px;
-  }
+  .mh-hero h1 { font-size: clamp(28px, 9.2vw, 52px); }
+  .mh-actions { gap: 8px; }
 
   .mh-button {
     min-height: 49px;
@@ -1861,36 +1567,16 @@ function imageUrl(folder: string, file: string) {
 }
 
 @media (max-width: 520px) {
-  .mh-stage {
-    height: 412px;
-  }
-
-  .mh-float {
-    display: none;
-  }
-
-  .mh-phone {
-    top: 25px;
-    width: clamp(176px, 46vw, 210px);
-  }
-
-  .mh-stage-chip--top {
-    top: 20px;
-    left: 13px;
-  }
-
-  .mh-stage-chip--bottom {
-    right: 13px;
-    bottom: 20px;
-  }
-
-  .mh-tabs {
-    padding-left: 15px;
-  }
-
-  .mh-tab {
-    grid-template-columns: 33px minmax(0, 1fr) 20px;
-  }
+  .mh-stage { aspect-ratio: 1.05; }
+  .mh-stage__bloom { width: 100%; }
+  .mh-phone { width: 36%; top: 10%; padding: 1.2cqw; border-radius: 5cqw; }
+  .mh-phone img { border-radius: 4cqw; }
+  .mh-phone__island { top: 2.6cqw; height: 2cqw; }
+  .mh-float { width: 52%; }
+  .mh-float--left { left: 3%; }
+  .mh-float--right { right: 3%; }
+  .mh-tab { gap: 8px; padding: 14px 12px; }
+  .mh-tab__icon { width: 38px; font-size: 19px; }
 
   .mh-tab__title {
     font-size: 18px;
@@ -1910,14 +1596,4 @@ function imageUrl(folder: string, file: string) {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .monica-home *,
-  .monica-home *::before,
-  .monica-home *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-  }
-}
 </style>

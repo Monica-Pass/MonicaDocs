@@ -1,30 +1,14 @@
 ---
-title: Giới thiệu Monica Cloud
-date: 2026-08-14 00:00:00
-permalink: /ecosystem/MonicaCloudReadme
+title: "Monica Cloud"
+permalink: /vi/ecosystem/MonicaCloudReadme
+article: false
 ---
 
 # Monica Cloud
 
-> Monica Cloud hướng tới đồng bộ, sao lưu và khôi phục tùy chọn giữa các thiết bị cho ứng dụng ưu tiên cục bộ.<br>
-> Cloud · Sync · Backup · Recovery
+Bản tự lưu trữ có dịch vụ đồng bộ và kho trên web. Dịch vụ do dự án vận hành và tích hợp Android vẫn đang được chuẩn bị. Xem hướng dẫn đồng bộ để chuyển giữa hai điện thoại.
 
-::: navCard
-```yaml
-- name: Monica Cloud
-  desc: Máy chủ đồng bộ zero-knowledge & web vault (bản tự lưu trữ v0.1.0 đã phát hành, bản đám mây chính thức đang chuẩn bị)
-  link: https://github.com/Monica-Pass/Monica-Cloud
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: v0.1.0
-  badgeType: tip
-```
-:::
-
-::: note Tóm tắt
-Monica Cloud là máy chủ đồng bộ zero-knowledge và web vault cho hệ sinh thái Monica: nhân tự lưu trữ `v0.1.0` đã phát hành, trong khi dịch vụ lưu trữ chính thức và tích hợp đa thiết bị đang tiến triển trên cùng một giao thức.
-:::
-
----
+[GitHub Releases · v0.1.0](https://github.com/Monica-Pass/Monica-Cloud/releases/tag/v0.1.0) · [Sao lưu hay đồng bộ?](/vi/guide/sync-options)
 
 ## Vị trí dự án
 

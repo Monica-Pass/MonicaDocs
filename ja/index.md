@@ -23,6 +23,6 @@ landingFeatures:
     details: "Android Keystore は対応する鍵情報を保護しますが、ハードウェア保護は端末に依存します。解錠後のプロセスは平文を扱います。Root、コード注入、侵害された OS での機密性は保証できません。"
     icon: <i class="ri-shield-keyhole-fill"></i>
   - title: 選べる同期とバックアップ
-    details: Bitwarden や WebDAV を利用できます。Android 通常版では、Google Drive へのアクセスを許可すると、データのバックアップと復元、データベースファイルの同期もできます。
+    details: Bitwarden で個人保管庫を同期し、WebDAV で ZIP をバックアップ。Android 通常版は Google Drive と OneDrive にも対応。
     icon: <i class="ri-cloud-off-fill"></i>
 ---

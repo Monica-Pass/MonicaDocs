@@ -1,34 +1,42 @@
 ---
-title: reference
-date: 2025-05-01 23:00:00
-permalink: /vi/reference
-layout: page
-catalogue: true
-path: vi/02.Configuration
-sidebar: false
+title: "Theo chủ đề"
+permalink: /vi/reference/
 article: false
+search: false
 ---
 
-# ⚙️ Tài liệu cấu hình
+# Theo chủ đề
 
-::: note
-Trang này tập hợp các tài liệu cấu hình của Monica.
-:::
+[Wiki người dùng Monica](/vi/reference/catalogue)
 
-## Lối vào tài liệu
+## Quản lý cơ sở dữ liệu
 
-- [🗺️ Documentation Map](/vi/reference/catalogue)
-- [📦 WebDAV Backup Format Specification](/vi/reference/webdav-backup-specification)
-- [🔄 Local Storage & Encryption Tech Doc](/vi/reference/android-storage-security)
-- [⌨️ Autofill Modes & Fallback Mechanics](/vi/reference/autofill)
-- [🧱 MDBX Spec Navigation](/vi/reference/mdbx-specs)
-- [📚 MDBX Spec Index](/vi/reference/mdbx-spec-index)
-- [🤖 MDBX Agent Rules](/vi/reference/mdbx-agent-rules)
-- [📋 MDBX Product Spec](/vi/reference/mdbx-product-spec)
-- [💾 MDBX Storage & Sync Spec](/vi/reference/mdbx-storage-sync-spec)
-- [🛡️ MDBX Security Spec](/vi/reference/mdbx-security-spec)
-- [🗺️ MDBX Roadmap & Acceptance Spec](/vi/reference/mdbx-roadmap-acceptance)
-- [🗃️ MDBX SQLite Schema v1](/vi/reference/mdbx-sqlite-schema-v1)
-- [📝 MDBX Task Breakdown](/vi/reference/mdbx-task-breakdown)
-- [🔧 MDBX Implementation Completion Plan](/vi/reference/mdbx-implementation-completion-plan)
-- [💻 Monica Pass CLI Development Doc](/vi/reference/monica-pass-cli-development)
+- [Chọn phiên bản và cơ sở dữ liệu](/vi/guide/databases)
+- [Kho cá nhân Bitwarden và Vaultwarden](/vi/guide/bitwarden)
+- [So sánh và hợp nhất chọn lọc KDBX ngoại tuyến](/vi/guide/kdbx)
+
+## Sao lưu và đồng bộ
+
+- [Sao lưu mã hóa và thử khôi phục khi đổi máy](/vi/guide/backup)
+- [Sao lưu hay đồng bộ?](/vi/guide/sync-options)
+- [Ghép nối gần và chọn chiều đồng bộ](/vi/guide/nearby)
+- [Đồng bộ khác mạng bằng WebRTC](/vi/guide/webrtc)
+- [Sao lưu mã hóa và khôi phục WebDAV](/vi/reference/webdav-backup-specification)
+
+## Bảo mật và quyền riêng tư
+
+- [Mật khẩu chính, bảo vệ khôi phục và mã hóa](/vi/reference/android-storage-security)
+- [Passkey, PRF và khóa phần cứng](/vi/guide/passkeys)
+- [Chính sách riêng tư](/vi/guide/privacy)
+- [Điều khoản sử dụng](/vi/guide/terms)
+
+## Khắc phục sự cố
+
+- [Flash ROM, Root và lỗi Keystore](/vi/guide/recovery)
+
+## Dành cho nhà phát triển
+
+- [Thư viện tài liệu](/vi/reference/library)
+- [MDBX và định dạng dữ liệu](/vi/reference/mdbx-specs)
+- [Cài Monica CLI](/vi/reference/monica-cli-installation)
+- [Proxy mô hình cục bộ](/vi/reference/monica-cli-model-proxy)

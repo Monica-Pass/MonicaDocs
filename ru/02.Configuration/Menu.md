@@ -1,34 +1,42 @@
 ---
-title: reference
-date: 2025-05-01 23:00:00
-permalink: /ru/reference
-layout: page
-catalogue: true
-path: ru/02.Configuration
-sidebar: false
+title: "Разделы"
+permalink: /ru/reference/
 article: false
+search: false
 ---
 
-# ⚙️ Документация по настройке
+# Разделы
 
-::: note
-На этой странице собраны документы Monica по настройке.
-:::
+[Вики Monica](/ru/reference/catalogue)
 
-## Точки входа
+## Управление базами
 
-- [🗺️ Documentation Map](/ru/reference/catalogue)
-- [📦 WebDAV Backup Format Specification](/ru/reference/webdav-backup-specification)
-- [🔄 Local Storage & Encryption Tech Doc](/ru/reference/android-storage-security)
-- [⌨️ Autofill Modes & Fallback Mechanics](/ru/reference/autofill)
-- [🧱 MDBX Spec Navigation](/ru/reference/mdbx-specs)
-- [📚 MDBX Spec Index](/ru/reference/mdbx-spec-index)
-- [🤖 MDBX Agent Rules](/ru/reference/mdbx-agent-rules)
-- [📋 MDBX Product Spec](/ru/reference/mdbx-product-spec)
-- [💾 MDBX Storage & Sync Spec](/ru/reference/mdbx-storage-sync-spec)
-- [🛡️ MDBX Security Spec](/ru/reference/mdbx-security-spec)
-- [🗺️ MDBX Roadmap & Acceptance Spec](/ru/reference/mdbx-roadmap-acceptance)
-- [🗃️ MDBX SQLite Schema v1](/ru/reference/mdbx-sqlite-schema-v1)
-- [📝 MDBX Task Breakdown](/ru/reference/mdbx-task-breakdown)
-- [🔧 MDBX Implementation Completion Plan](/ru/reference/mdbx-implementation-completion-plan)
-- [💻 Monica Pass CLI Development Doc](/ru/reference/monica-pass-cli-development)
+- [Выбор редакции и базы](/ru/guide/databases)
+- [Личные хранилища Bitwarden и Vaultwarden](/ru/guide/bitwarden)
+- [Сравнение и выборочное слияние KDBX офлайн](/ru/guide/kdbx)
+
+## Копии и синхронизация
+
+- [Зашифрованная копия и пробное восстановление](/ru/guide/backup)
+- [Копия или синхронизация?](/ru/guide/sync-options)
+- [Сопряжение и направление локальной синхронизации](/ru/guide/nearby)
+- [WebRTC между сетями](/ru/guide/webrtc)
+- [Шифрованные копии WebDAV и восстановление](/ru/reference/webdav-backup-specification)
+
+## Безопасность и приватность
+
+- [Мастер-пароль, защита восстановления и шифрование](/ru/reference/android-storage-security)
+- [Ключи доступа, PRF и аппаратные ключи](/ru/guide/passkeys)
+- [Конфиденциальность](/ru/guide/privacy)
+- [Условия использования](/ru/guide/terms)
+
+## Восстановление
+
+- [Прошивка, Root и сбои Keystore](/ru/guide/recovery)
+
+## Разработчикам
+
+- [Библиотека материалов](/ru/reference/library)
+- [MDBX и форматы данных](/ru/reference/mdbx-specs)
+- [Установка Monica CLI](/ru/reference/monica-cli-installation)
+- [Локальный прокси моделей](/ru/reference/monica-cli-model-proxy)

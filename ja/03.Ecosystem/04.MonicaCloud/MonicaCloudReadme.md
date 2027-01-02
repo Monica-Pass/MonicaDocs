@@ -1,30 +1,14 @@
 ---
-title: Monica Cloud 紹介
-date: 2026-08-14 00:00:00
-permalink: /ecosystem/MonicaCloudReadme
+title: "Monica Cloud"
+permalink: /ja/ecosystem/MonicaCloudReadme
+article: false
 ---
 
 # Monica Cloud
 
-> Monica Cloud は、ローカルファーストのクライアントに任意の同期・バックアップ・復旧を提供することを目指しています。<br>
-> Cloud · Sync · Backup · Recovery
+セルフホスト版は同期サービスと Web 保管庫を提供します。公式ホスティングと Android 連携は準備中です。端末間の転送には同期ガイドを参照してください。
 
-::: navCard
-```yaml
-- name: Monica Cloud
-  desc: ゼロ知識同期サーバー & Web 保管庫（セルフホスト v0.1.0 公開済み、公式マネージド準備中）
-  link: https://github.com/Monica-Pass/Monica-Cloud
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: v0.1.0
-  badgeType: tip
-```
-:::
-
-::: note 概要
-Monica Cloud は Monica エコシステム向けのゼロ知識同期サーバー・Web 保管庫です。セルフホスト版コア `v0.1.0` を公開済みで、公式マネージドサービスとマルチクライアント連携を同じプロトコルで推進しています。
-:::
-
----
+[GitHub Releases · v0.1.0](https://github.com/Monica-Pass/Monica-Cloud/releases/tag/v0.1.0) · [バックアップと同期の選択](/ja/guide/sync-options)
 
 ## プロジェクトの位置づけ
 

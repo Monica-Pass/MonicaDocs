@@ -1,43 +1,23 @@
 ---
-title: Browser Introduction
-date: 2026-08-14 00:00:00
-permalink: /ecosystem/BrowserReadme
+title: "Monica for Extension"
+permalink: /en/ecosystem/BrowserReadme
+article: false
 ---
 
-# Monica for Browser
+# Monica for Extension
 
-> Monica's browser extension: smart autofill and quick access to your credentials on the web.  
-> Browser · AutoFill · Extension
+[GitHub Releases · v1.0.108](https://github.com/Monica-Pass/Monica-for-Extension/releases/tag/v1.0.108)
 
-::: navCard
-```yaml
-- name: Monica for Extension
-  desc: Browser extension with smart autofill and quick access to credentials on the web
-  link: https://github.com/Monica-Pass/Monica-for-Extension
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: Repository
-  badgeType: tip
-```
-:::
+## Chrome / Edge 128+
 
-::: note Summary
-Monica for Browser is the browser extension in the Monica password ecosystem. It focuses on password autofill on web pages, letting you quickly use the login credentials in your local vault while browsing.
-:::
+1. Download and extract the extension ZIP to a permanent location. Find the folder containing manifest.json.
+2. Open chrome://extensions or edge://extensions, enable Developer mode, click Load unpacked and select that folder.
+3. Open the extension, set up its own vault and save a test login. Verify suggestions on the matching site. Back up before upgrading and keep the same browser profile.
 
----
+## Firefox 153+
 
-## Project positioning
+Load the unsigned XPI temporarily via about:debugging. Reload it after restarting Firefox. Permanent installation on standard Firefox requires a Mozilla signature.
 
-- Smart autofill on the web
-- Quick access to login credentials in your local vault
+[Firefox](https://github.com/Monica-Pass/Monica-for-Extension/blob/main/docs/FIREFOX.md) · [Backup and sync](https://github.com/Monica-Pass/Monica-for-Extension/blob/main/docs/SYNC_COMPATIBILITY.md)
 
-## Current status
-
-- The [Monica for Extension](https://github.com/Monica-Pass/Monica-for-Extension) browser extension has published releases; see [GitHub Releases](https://github.com/Monica-Pass/Monica-for-Extension/releases) and the repository README for the latest version.
-- Chrome/Edge 128+ are supported. Firefox 153+ uses a separate unsigned build; permanent installation requires Mozilla signing. See the [Firefox instructions](https://github.com/Monica-Pass/Monica-for-Extension/blob/main/docs/FIREFOX.md).
-- The extension has its own encrypted local vault; data can be exchanged with Android through supported sync methods, subject to the [sync compatibility limits](https://github.com/Monica-Pass/Monica-for-Extension/blob/main/docs/SYNC_COMPATIBILITY.md).
-
-## Relationship to the ecosystem
-
-- Monica: provides the local vault and credential management
-- Monica for Browser: handles the browser entry point and autofill
+[Monica for Extension · GitHub](https://github.com/Monica-Pass/Monica-for-Extension) · [Monica User Wiki](/en/reference/catalogue)

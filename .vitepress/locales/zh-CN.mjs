@@ -24,7 +24,7 @@ export default defineConfig({
       { text: "生态", link: "/ecosystem" },
       { text: "下载", link: "/download" },
       { text: "指南", link: "/guide/intro" },
-      { text: "文档", link: "/reference/catalogue" },
+      { text: "Wiki", link: "/reference/catalogue" },
       {
         text: "功能页",
         items: [
@@ -34,7 +34,7 @@ export default defineConfig({
           { text: "友链", link: "/friends" },
         ],
       },
-      { text: "✨ 赞赏", link: "/personal/" },
+      { text: "赞赏", link: "/personal/" },
     ],
     editLink: {
       text: "在 GitHub 上编辑此页",

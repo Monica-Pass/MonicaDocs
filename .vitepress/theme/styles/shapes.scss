@@ -1,0 +1,54 @@
+@use 'sass:list';
+@use 'sass:math';
+
+// Keep the same origin, winding and vertex count so the browser can interpolate
+// every outline, including when the pointer changes direction mid-transition.
+@function silhouette($lobes, $depth, $phase: 0deg, $exponent: 2) {
+  $points: ();
+  @for $i from 0 to 120 {
+    $angle: $i * 3deg;
+    $x: math.cos($angle);
+    $y: math.sin($angle);
+    $wave: 1 - $depth * (1 - math.cos($angle * $lobes + $phase)) * .5;
+    $norm: math.pow(math.pow(math.abs($x), $exponent) + math.pow(math.abs($y), $exponent), math.div(1, $exponent));
+    $r: math.div(50 * $wave, $norm);
+    $left: math.div(math.round((50 + $x * $r) * 100), 100) * 1%;
+    $top: math.div(math.round((50 + $y * $r) * 100), 100) * 1%;
+    $points: list.append($points, $left $top, comma);
+  }
+  @return polygon($points);
+}
+
+:root {
+  --shape-cookie: #{silhouette(9, .105, 90deg)};
+  --shape-flower: #{silhouette(6, .215)};
+  --shape-clover: #{silhouette(4, .23, 180deg, 2.4)};
+  --shape-pillow: #{silhouette(4, 0, 0deg, 4.6)};
+  --shape-sunny: #{silhouette(12, .15)};
+  --shape-gem: #{silhouette(4, 0, 0deg, 1.45)};
+}
+
+.m-shape {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  aspect-ratio: 1;
+  clip-path: var(--shape, var(--shape-cookie));
+  background: var(--shape-fill, var(--m-primary-container));
+  color: var(--shape-ink, var(--m-on-primary-container));
+  transition: clip-path var(--m-morph), rotate var(--m-spring), background-color var(--m-motion), color var(--m-motion);
+}
+
+.m-shape > i { line-height: 1; }
+.m-interactive:is(:hover, :focus-visible) .m-shape {
+  clip-path: var(--shape-hover, var(--shape-pillow));
+  rotate: -8deg;
+}
+.m-interactive:active .m-shape {
+  clip-path: var(--shape-gem);
+  rotate: 0deg;
+}
+
+.tone-mint { --shape-fill: var(--m-mint); --shape-ink: var(--m-mint-ink); }
+.tone-peach { --shape-fill: var(--m-peach); --shape-ink: var(--m-peach-ink); }
+.tone-yellow { --shape-fill: var(--m-yellow); --shape-ink: var(--m-yellow-ink); }

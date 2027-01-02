@@ -1,0 +1,395 @@
+// Teek generates the navigation, Markdown headings and overview tables.
+// Use the same shape tokens for their icons as for the Vue components.
+@mixin symbol($size) {
+  &::before {
+    content: var(--symbol) / '';
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: $size;
+    aspect-ratio: 1;
+    font: normal calc(#{$size} * .48) / 1 remixicon;
+    background: var(--shape-fill, var(--m-action));
+    color: var(--shape-ink, var(--m-on-action));
+    clip-path: var(--shape, var(--shape-cookie));
+    transition: clip-path var(--m-morph), rotate var(--m-spring), scale var(--m-spring);
+  }
+  &:is(:hover, :focus-visible, :focus-within)::before {
+    clip-path: var(--shape-pillow);
+    rotate: -10deg;
+    scale: 1.06;
+  }
+  &:active::before { clip-path: var(--shape-gem); scale: .92; }
+}
+
+@mixin tone($name, $shape) {
+  --shape-fill: var(--m-#{$name});
+  --shape-ink: var(--m-#{$name}-ink);
+  --shape: var(--shape-#{$shape});
+}
+
+.VPNavBar .VPNavBarMenuGroup {
+  > .button .text { font-weight: 650; }
+  > .button[aria-expanded='true'] { background: var(--m-primary-container); border-radius: 14px; }
+  .VPMenu {
+    min-width: 212px;
+    padding: 8px;
+    border: 0;
+    border-radius: 30px;
+    background: var(--m-panel);
+    box-shadow: 0 8px 32px #10092c26;
+    transform-origin: top right;
+    transition: scale var(--m-spring), border-radius var(--m-morph);
+  }
+  &:not(:hover, :focus-within) > button[aria-expanded='false'] + .menu .VPMenu { scale: .88; border-radius: 48px; }
+  .items { display: grid; gap: 4px; }
+  .VPMenuLink .link {
+    @include symbol(38px);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 18px 8px 10px;
+    border-radius: 8px;
+    background: var(--m-surface);
+    font-weight: 600;
+    transition: border-radius var(--m-spring), background-color var(--m-motion);
+    &[href$='/archives.html'] { --symbol: '\ea48'; }
+    &[href$='/commits.html'] { --symbol: '\edbf'; @include tone(mint, clover); }
+    &[href$='/articleOverview.html'] { --symbol: '\eeb9'; @include tone(yellow, sunny); }
+    &[href$='/friends.html'] { --symbol: '\eeb8'; @include tone(peach, flower); }
+  }
+  .VPMenuLink:first-child .link { border-radius: 22px 22px 8px 8px; }
+  .VPMenuLink:last-child .link { border-radius: 8px 8px 22px 22px; }
+  .VPMenuLink .link:is(:hover, :focus-visible, .active) {
+    background: var(--m-primary-container);
+    color: var(--m-on-primary-container);
+    border-radius: 26px;
+  }
+}
+
+// Give each destination a recognizable silhouette, also used in the menu.
+.archives-dashboard__hero { --symbol: '\ea48'; }
+.github-commits-panel__header { --symbol: '\edbf'; @include tone(mint, clover); }
+.friend-links__hero { --symbol: '\eeb8'; @include tone(peach, flower); }
+.tk-article-overview .tk-doc > div > h1 { --symbol: '\eeb9'; @include tone(yellow, sunny); }
+.vp-doc[class*='_ecosystem_'] { --symbol: '\eeb8'; overflow-wrap: anywhere; @include tone(mint, flower); }
+.vp-doc[class*='_guide_'] { --symbol: '\ebbe'; }
+.vp-doc[class*='_reference_'] { --symbol: '\eadb'; }
+.vp-doc[class$='_reference_catalogue'] { --symbol: '\ef06'; }
+.vp-doc[class$='_reference_library'] { --symbol: '\eadb'; @include tone(mint, flower); }
+.vp-doc[class$='_personal_'] { --symbol: '\edf2'; }
+
+.section-hero, .tk-article-overview .tk-doc > div > h1,
+.VPDoc .vp-doc:is([class*='_guide_'], [class*='_reference_'], [class*='_ecosystem_'], [class$='_personal_']) > div > h1:first-of-type {
+  @include symbol(var(--emblem));
+  --emblem: clamp(72px, 8vw, 110px);
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2vw, 32px);
+  padding: clamp(24px, 3vw, 44px);
+  background: var(--m-primary-container);
+  color: var(--m-on-primary-container);
+  border-radius: var(--m-radius) var(--m-radius) 22px 22px;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.section-heading { flex: 1; min-width: 0; }
+.section-hero .section-heading h1, .tk-article-overview .tk-doc > div > h1 {
+  margin: 0;
+  font-size: clamp(32px, 3.8vw, 56px);
+  font-weight: 780;
+  letter-spacing: -.035em;
+  line-height: 1.13;
+}
+.section-hero:not(.archives-dashboard__hero) {
+  flex-direction: row-reverse;
+  --emblem: clamp(90px, 11vw, 148px);
+  &::before { rotate: 10deg; }
+  &:hover::before { rotate: -12deg; }
+}
+.VPDoc .vp-doc:is([class*='_guide_'], [class*='_reference_'], [class*='_ecosystem_'], [class$='_personal_']) > div > h1:first-of-type {
+  --emblem: clamp(62px, 6vw, 84px);
+  margin: 0 0 8px;
+  padding: clamp(20px, 2vw, 32px);
+  border-radius: 36px 36px 16px 16px;
+  font-size: clamp(28px, 2.7vw, 40px);
+  font-weight: 760;
+  .header-anchor { top: 50%; transform: translateY(-50%); }
+  &:has(+ blockquote, + .note) {
+    margin-bottom: 4px;
+    border-radius: 36px 36px 10px 10px;
+  }
+  & + :is(blockquote, .note) {
+    margin-top: 0;
+    border: 0;
+    border-radius: 10px 10px 32px 32px;
+    background: var(--m-surface);
+  }
+  & + blockquote {
+    padding: 14px clamp(18px, 2vw, 32px);
+    p {
+      margin: 0;
+      color: var(--vp-c-text-2);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .version-note { display: inline-block; text-wrap: balance; }
+  }
+}
+.VPDoc .vp-doc[class$='_personal_'] > div > h1:first-of-type { @include tone(peach, flower); }
+.VPDoc .vp-doc[class$='_reference_catalogue'] > div > h1:first-of-type { --shape: var(--shape-clover); }
+.VPDoc .vp-doc[class$='_guide_intro'] > div > h1:first-of-type { --shape: var(--shape-cookie); }
+
+.VPDoc .vp-doc .guide-intro, .VPDoc .vp-doc[class$='_reference_catalogue'] .note {
+  margin: 0 0 10px;
+  padding: 20px clamp(20px, 2vw, 32px);
+  background: var(--m-surface);
+  border-radius: 16px 16px 32px 32px;
+  color: var(--vp-c-text-2);
+  p { margin: 0; }
+  p + p { margin-top: 6px; }
+  .guide-intro__name { font-size: clamp(23px, 2vw, 30px); font-weight: 750; line-height: 1.25; color: var(--vp-c-text-1); }
+  p:last-child { font-size: 14px; line-height: 1.6; }
+}
+.VPDoc .vp-doc[class$='_guide_intro'] {
+  :is(.share-card-container, .nav-card-container) { margin: 8px 0; }
+  :is(.share-card, .nav-card) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+    gap: 8px;
+  }
+  :is(.share-card__item, .nav-card__item) {
+    @include symbol(50px);
+    --symbol: '\edca';
+    @include tone(mint, cookie);
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 6px 14px;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 18px;
+    border: 0;
+    border-radius: 26px;
+    background: var(--m-surface);
+    box-shadow: none;
+    color: var(--vp-c-text-1);
+    transition: background-color var(--m-motion), border-radius var(--m-spring);
+    &::before { grid-row: 1 / span 2; }
+    &:is(:hover, :focus-visible) { background: var(--m-primary-container); border-radius: 14px; transform: none; }
+    .name, .desc { color: inherit; white-space: normal; text-align: left; margin: 0; }
+    .name { font-weight: 700; }
+    .nav-card__item__info + .desc { grid-column: 2; }
+    .desc { font-size: 13px; line-height: 1.55; color: var(--vp-c-text-2); }
+    .badge { position: static; grid-column: 2; justify-self: start; margin: 0; }
+    &[href*='afdian.com'] { --symbol: '\ed3c'; @include tone(peach, flower); }
+    &[href*='linux.do'] { --symbol: '\edcf'; @include tone(yellow, sunny); }
+    &[href*='qq.com'] { --symbol: '\f03a'; --shape: var(--shape-clover); --shape-fill: var(--m-primary-container); --shape-ink: var(--m-on-primary-container); }
+    &[href*='t.me'] { --symbol: '\f1ef'; }
+  }
+  .share-card__item__content { grid-row: span 2; padding: 0; }
+  .nav-card__item__info { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+}
+
+.VPDoc .vp-doc[class$='_reference_catalogue'] > div {
+  > ol:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 242px), 1fr));
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+    > li {
+      @include symbol(46px);
+      --symbol: '\eadb';
+      position: relative;
+      padding: 18px 20px;
+      margin: 0;
+      border-radius: 26px;
+      background: var(--m-surface);
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--vp-c-text-2);
+      transition: background-color var(--m-motion), border-radius var(--m-spring);
+      &::before { display: grid; margin-bottom: 12px; }
+      &:nth-child(2) { --symbol: '\ea42'; @include tone(mint, clover); }
+      &:nth-child(3) { --symbol: '\f094'; @include tone(peach, flower); }
+      &:nth-child(4) { --symbol: '\f0e6'; @include tone(yellow, sunny); }
+      strong { font-size: 17px; color: var(--vp-c-text-1); }
+      &:is(:hover, :focus-within) { background: var(--m-primary-container); border-radius: 14px; }
+      a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+    }
+  }
+}
+
+.VPDoc .vp-doc {
+  &[class$='_reference_catalogue'] > div > h3 + ul,
+  &[class$='_reference_library'] > div > h2 + ul {
+    padding: 0;
+    list-style: none;
+    li {
+      position: relative;
+      margin: 4px 0;
+      padding: 14px 20px;
+      border-radius: 7px;
+      background: var(--m-surface);
+      transition: border-radius var(--m-spring), background-color var(--m-motion);
+      &:first-child { border-top-left-radius: 24px; border-top-right-radius: 24px; }
+      &:last-child { border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; }
+      &:is(:hover, :focus-within) { border-radius: 22px; background: var(--m-primary-container); }
+    }
+    em { display: block; color: var(--vp-c-text-2); font-size: 14px; font-style: normal; }
+    a { text-decoration: none; }
+    a::after { content: ''; position: absolute; inset: 0; }
+  }
+  &[class*='_reference_'] :is(p, li, td, th) { overflow-wrap: anywhere; }
+}
+.VPDoc .vp-doc:is([class*='_guide_'], [class*='_reference_'], [class*='_ecosystem_']) > div > h2,
+.tk-article-overview .tk-doc > div > h2 {
+  @include symbol(36px);
+  --symbol: '\eae4';
+  @include tone(mint, cookie);
+  &::before { margin-right: 10px; vertical-align: middle; }
+  &:nth-of-type(3n + 2) { @include tone(peach, flower); }
+  &:nth-of-type(3n) { @include tone(yellow, sunny); }
+  margin: 30px 0 14px;
+  padding: 0;
+  border: 0;
+  line-height: 1.4;
+  .header-anchor { top: 0; }
+}
+.VPDocAsideOutline.has-outline .content, .tk-article-overview .tk-aside-outline__content {
+  border: 0;
+  background: var(--m-surface);
+  border-radius: 24px;
+  padding: 16px;
+  :is(.outline-link, .tk-aside-outline-item--link) {
+    padding-inline: 10px;
+    border-radius: 18px;
+    transition: background-color var(--m-motion), border-radius var(--m-spring);
+    &.active { background: var(--m-primary-container); color: var(--m-on-primary-container); }
+    &:hover { background: var(--vp-c-brand-soft); border-radius: 9px; }
+  }
+  :is(.outline-marker, .tk-aside-outline--marker) { display: none; }
+}
+
+.tk-article-overview .tk-doc.vp-doc > div {
+  min-width: 0;
+  // Teek inserts a duplicate category link even when the category route is disabled.
+  > h2 + a[href*="/categories.html?"] { display: none; }
+  > table {
+    display: table;
+    border-collapse: separate;
+    border-spacing: 0 4px;
+    width: 100%;
+    margin: 10px 0 24px;
+    font-size: 14px;
+    tr { background: none; border: 0; }
+    :is(th, td) { padding: 12px; border: 0; background: var(--m-surface); transition: background-color var(--m-motion); }
+    th { background: var(--m-primary-container); color: var(--m-on-primary-container); }
+    :is(th, td):first-child { border-radius: 18px 0 0 18px; }
+    :is(th, td):last-child { border-radius: 0 18px 18px 0; }
+    tr:is(:hover, :focus-within) td { background: var(--m-primary-container); }
+    a { text-decoration: none; font-weight: 650; }
+  }
+}
+
+.VPDoc:has(.support-panel) {
+  .container > .content, .content .content-container { max-width: 1024px; min-width: 0; }
+  .support-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 40%);
+    gap: 8px;
+  }
+  .support-copy, .support-qr {
+    background: var(--m-surface);
+    border-radius: 16px 16px 32px 32px;
+    padding: clamp(16px, 2vw, 30px);
+  }
+  .support-copy h2 { margin: 0; padding: 0; line-height: 1.3; }
+  .support-copy p { margin: 12px 0 20px; line-height: 1.65; }
+  .support-actions {
+    display: grid;
+    gap: 5px;
+    a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 16px 10px 10px;
+      background: var(--vp-c-bg);
+      color: var(--vp-c-text-1);
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 650;
+      transition: background-color var(--m-motion), border-radius var(--m-spring);
+      &:first-child { border-radius: 28px 28px 8px 8px; }
+      &:nth-child(2) { --shape: var(--shape-sunny); }
+      &:last-child { --shape: var(--shape-flower); border-radius: 8px 8px 28px 28px; }
+      &:is(:hover, :focus-visible) { background: var(--m-primary-container); border-radius: 32px; }
+      &::after { display: none; }
+      > i { margin-left: auto; }
+    }
+    .m-shape { width: 44px; font-size: 21px; }
+  }
+  .support-qr {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 14px;
+    margin: 0;
+    background: var(--m-primary-container);
+    img { background: white; padding: 10px; border-radius: 22px; width: min(100%, 320px); }
+    figcaption { font-size: 14px; text-align: center; color: var(--m-on-primary-container); }
+  }
+  .support-panel + p { font-size: 19px; font-weight: 650; margin-top: 30px; }
+  .support-panel + p + ul {
+    padding: 0;
+    display: grid;
+    gap: 5px;
+    list-style: none;
+    li { margin: 0; padding: 14px 20px; background: var(--m-surface); border-radius: 8px; }
+    li:first-child { border-radius: 24px 24px 8px 8px; }
+    li:last-child { border-radius: 8px 8px 24px 24px; }
+  }
+  .vp-doc table:has(sub) {
+    display: block;
+    tbody { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 5px; }
+    tr { display: contents; }
+    td { width: auto; border: 0; padding: 14px 8px; border-radius: 20px; background: var(--m-surface); overflow-wrap: anywhere; }
+    img { display: inline-block; border-radius: 50%; }
+  }
+}
+@media (max-width: 1000px) {
+  .section-hero.archives-dashboard__hero { display: grid; grid-template-columns: auto minmax(0, 1fr); }
+  .archives-dashboard__stats { grid-column: 1 / -1; }
+  .tk-article-overview .tk-doc.vp-doc > div > table { display: block; overflow-x: auto; }
+}
+@media (max-width: 740px) {
+  .tk-article-page.tk-article-overview .tk-doc { padding-inline: 10px; }
+  .VPDoc:has(.support-panel) .support-panel { grid-template-columns: minmax(0, 1fr); }
+  .section-hero:not(.archives-dashboard__hero) { --emblem: 68px; }
+  .section-hero, .tk-article-overview .tk-doc > div > h1 { padding: 20px; gap: 14px; --emblem: 56px; }
+  .section-hero .section-heading h1, .tk-article-overview .tk-doc > div > h1 { font-size: 30px; }
+  .tk-article-overview .tk-doc.vp-doc > div > table {
+    thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+    tbody { display: grid; gap: 5px; }
+    tr { display: flex; flex-wrap: wrap; align-items: baseline; padding: 12px 16px; gap: 3px 12px; background: var(--m-surface); border-radius: 18px; }
+    td:nth-child(n) { width: auto; min-width: 0; border-radius: 0; padding: 0; font-size: 12px; color: var(--vp-c-text-2); background: transparent; }
+    td:nth-child(2) { order: -1; flex-basis: 100%; font-size: 16px; overflow-wrap: anywhere; }
+    tr:is(:hover, :focus-within) { background: var(--m-primary-container); }
+  }
+}
+
+@media (max-width: 959px) {
+  // Drop the desktop offset immediately when the sidebar becomes a drawer.
+  html .tk-layout.has-sidebar-trigger .VPContent.has-sidebar.sidebar-trigger-transition { transition-property: none; }
+}
+@media (max-width: 400px) {
+  .VPDoc .vp-doc:is([class*='_guide_'], [class*='_reference_'], [class*='_ecosystem_'], [class$='_personal_']) > div > h1:first-of-type {
+    --emblem: 52px;
+    padding: 18px;
+    gap: 12px;
+    font-size: 25px;
+  }
+  .section-hero:not(.archives-dashboard__hero) { --emblem: 54px; }
+  .section-hero .section-heading h1, .tk-article-overview .tk-doc > div > h1 { font-size: 26px; }
+}

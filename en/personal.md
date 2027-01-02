@@ -6,35 +6,36 @@ article: false
 outline: false
 ---
 
+<div class="support-panel">
+<div class="support-copy">
+
 ## Support & Donation
 
 If Monica has been helpful to you, your support for its continuous development and security investment is highly appreciated.
 
-<div align="center">
-<img src="/image/support_author.jpg" alt="Support Monica" width="320"/>
-<br/>
-<sub>Scan with WeChat / Alipay to support</sub>
+<div class="support-actions">
+    <a class="m-interactive tone-mint" href="https://www.paypal.com/ncp/payment/BHSYWK73CA8FW">
+      <span class="m-shape" aria-hidden="true"><i class="ri-paypal-fill"></i></span>
+      <span>Support Monica via PayPal</span>
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+    </a>
+    <a class="m-interactive tone-yellow" href="https://afdian.com/a/JoyinJoester">
+      <span class="m-shape" aria-hidden="true"><i class="ri-flashlight-fill"></i></span>
+      <span>Support Monica via Afdian</span>
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+    </a>
+    <a class="m-interactive tone-peach" href="https://ko-fi.com/joyinjoester">
+      <span class="m-shape" aria-hidden="true"><i class="ri-cup-line"></i></span>
+      <span>Support Monica via Ko-fi</span>
+      <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+    </a>
 </div>
-
-<br/>
-
-<p align="center">
-  <a href="https://www.paypal.com/ncp/payment/BHSYWK73CA8FW">
-    <img src="https://img.shields.io/badge/PayPal-Support%20Monica-FFD140?style=for-the-badge&amp;logo=paypal&amp;logoColor=003087" alt="Support Monica via PayPal" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://afdian.com/a/JoyinJoester">
-    <img src="https://img.shields.io/badge/Afdian-Support%20Monica-946CE6?style=for-the-badge&amp;logo=afdian&amp;logoColor=white" alt="Support Monica via Afdian" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://ko-fi.com/joyinjoester">
-    <img src="https://img.shields.io/badge/Ko--fi-Support%20Monica-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support Monica via Ko-fi" />
-  </a>
-</p>
+</div>
+<figure class="support-qr">
+  <img src="/image/support_author.jpg" alt="Support Monica" width="320" />
+  <figcaption>Scan with WeChat / Alipay to support</figcaption>
+</figure>
+</div>
 
 Your support will be prioritized for:
 - Security audits and cryptographic scheme enhancements.

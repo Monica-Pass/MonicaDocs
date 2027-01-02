@@ -1,30 +1,14 @@
 ---
-title: Monica Cloud Introduction
-date: 2026-08-14 00:00:00
-permalink: /ecosystem/MonicaCloudReadme
+title: "Monica Cloud"
+permalink: /en/ecosystem/MonicaCloudReadme
+article: false
 ---
 
 # Monica Cloud
 
-> Monica Cloud aims to provide optional cross-device sync, backup, and recovery for local-first clients.<br>
-> Cloud · Sync · Backup · Recovery
+The self-hosted release provides a sync service and web vault. Hosted service and Android integration are still in progress. For phone transfers, see the sync guide.
 
-::: navCard
-```yaml
-- name: Monica Cloud
-  desc: Zero-knowledge sync server and web vault (self-hosted v0.1.0 released; managed hosting in preparation)
-  link: https://github.com/Monica-Pass/Monica-Cloud
-  img: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
-  badge: v0.1.0
-  badgeType: tip
-```
-:::
-
-::: note Summary
-Monica Cloud is the zero-knowledge sync server and web vault for the Monica ecosystem. Self-hosted core `v0.1.0` is released, while managed hosting and full multi-client integration are moving forward on the same protocol.
-:::
-
----
+[GitHub Releases · v0.1.0](https://github.com/Monica-Pass/Monica-Cloud/releases/tag/v0.1.0) · [Backup or sync?](/en/guide/sync-options)
 
 ## Project positioning
 

@@ -14,17 +14,15 @@ import "vitepress-theme-teek/theme-chalk/tk-code-block-mobile.css"; // 移动端
 import "vitepress-theme-teek/theme-chalk/tk-sidebar.css"; // 侧边栏优化
 import "vitepress-theme-teek/theme-chalk/tk-nav.css"; // 导航栏优化
 import "vitepress-theme-teek/theme-chalk/tk-aside.css"; // 右侧目栏录文字悬停和激活样式
-import "vitepress-theme-teek/theme-chalk/tk-doc-h1-gradient.css"; // 一级标题渐变色
 import "vitepress-theme-teek/theme-chalk/tk-table.css"; // 表格样式调整，去掉单元格之间的线条
 import "vitepress-theme-teek/theme-chalk/tk-mark.css"; // <mark></mark> 样式
 import "vitepress-theme-teek/theme-chalk/tk-blockquote.css"; // > 引用块样式
-import "vitepress-theme-teek/theme-chalk/tk-index-rainbow.css"; // 首页图片彩虹动画
 //import "vitepress-theme-teek/theme-chalk/tk-banner-desc-gradient.css"; // 博客风格 Banner 描述渐变样式
-import "vitepress-theme-teek/theme-chalk/tk-home-card-hover.css"; // 首页卡片悬停效果
-import "vitepress-theme-teek/theme-chalk/tk-fade-up-animation.css"; // 首次加载的动画效果
 import "remixicon/fonts/remixicon.css";
 
 import "./style.css";
+import "./styles/shapes.scss";
+import "./styles/sections.scss";
 import "./styles/code-bg.scss";
 import "./styles/iframe.scss";
 import {
@@ -68,7 +66,7 @@ const writeLocalePreference = (locale: LocaleCode) => {
 };
 
 const setupRootLocaleNavigation = () => {
-  const selector = ".VPNavBarTranslations a, .VPNavBarExtra a";
+  const selector = ".VPNavBarTranslations a, .VPNavBarExtra a, #mobile-language-list a";
 
   const isRootLocaleLink = (link: HTMLAnchorElement) =>
     link.textContent?.trim() === "简体中文" && link.origin === window.location.origin;
